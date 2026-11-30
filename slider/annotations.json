@@ -1,0 +1,698 @@
+{
+  "rothko": {
+    "artist": "마크 로스코",
+    "sourceLabel": "로스코 출발 이미지",
+    "sourceAlt": "노란색과 주황빛 붉은색의 색면이 위아래로 놓인 그림",
+    "ruleSummary": "넓은 색면의 관계로 그림의 효과를 만듭니다. 세로 화면에 부드러운 경계의 큰 색면 두 개를 두고, 무늬나 글자 없이 표현합니다.",
+    "title": "Orange and Yellow",
+    "source": null,
+    "width": 900,
+    "height": 1210,
+    "twoColorRule": true,
+    "qwenInstruction": "Write one concrete prompt for an image editing model to edit the supplied artwork. Specify visible changes, the elements to retain, and the resulting composition. Keep the edit substantive, and write the image prompt in English in no more than 60 words. Keep all other fields concise. Return one JSON object, without markdown. Current premise and rules: {\"premise\": \"A painting acts through relationships between broad color zones.\", \"rules\": [\"Use two large soft-edged color fields on an upright support.\", \"Let color and subtle edges do the work with no motif or script.\"]} Retain all current rules. Use {\"prompt\": \"...\"} and implement those rules.",
+    "edits": [
+      {
+        "image": null,
+        "referenceStage": 0,
+        "prompt": "Edit the artwork by shifting the yellow-orange field upward and expanding the red-orange field downward, maintaining soft edges and broad color zones. Retain the upright support and ensure no motifs or scripts are introduced, focusing on the interplay between the two large color fields.",
+        "abrupt": false,
+        "translation": "노란빛 주황색 면을 위로 옮기고 붉은빛 주황색 면을 아래로 넓히세요. 부드러운 경계와 넓은 색면을 유지하세요. 세로형 화면은 그대로 두고, 무늬나 글자 없이 두 큰 색면의 관계가 드러나게 하세요.",
+        "qwenChange": "위쪽 노란빛 주황색 면을 올리고 아래쪽 붉은 주황색 면을 넓히기.",
+        "fluxChange": "노란 면이 위쪽에 모이고, 붉은 주황색 면이 화면 아래쪽 대부분을 차지합니다.",
+        "colorFields": 2
+      },
+      {
+        "image": null,
+        "referenceStage": 1,
+        "prompt": "Transform the top yellow zone into a soft-edged teal field, blending gently into the existing orange-red below. Maintain the two large color fields and upright canvas format. Ensure the transition remains subtle and edge-blended, preserving the minimalist, motif-free composition.",
+        "abrupt": true,
+        "translation": "위쪽 노란색 면을 경계가 부드러운 청록색 면으로 바꾸고 아래의 기존 붉은 주황색 면과 은은하게 섞이게 하세요. 큰 색면 두 개와 세로형 캔버스를 유지하세요. 경계가 자연스럽게 이어지도록 처리해 무늬 없는 간결한 구성을 유지하세요.",
+        "qwenChange": "위쪽 노란 면을 청록으로 바꾸고 아래쪽 색면과 부드럽게 이어지게 하기.",
+        "fluxChange": "윗면이 청록색으로 바뀌고, 아래쪽 붉은 주황색과 맞닿는 곳에서 두 색이 섞입니다.",
+        "colorFields": 2
+      },
+      {
+        "image": null,
+        "referenceStage": 2,
+        "prompt": "Edit the artwork by softening the transition between the teal and coral zones, enhancing the gradient effect while maintaining the two large color fields. Ensure no motifs or script are added, keeping the focus on color relationships and subtle edges.",
+        "abrupt": false,
+        "translation": "청록색과 산호색 사이의 경계를 부드럽게 하고, 두 큰 색면을 유지하면서 색이 점진적으로 변하는 효과를 강화하세요. 무늬나 글자 없이 색의 관계와 은은한 경계가 돋보이게 하세요.",
+        "qwenChange": "청록과 산호색의 두 면을 유지하고 경계의 그라데이션을 강화하기.",
+        "fluxChange": "위쪽 청록과 아래쪽 산호색의 배치가 이어지며, 경계에서 색이 점진적으로 바뀝니다.",
+        "colorFields": 2
+      },
+      {
+        "image": null,
+        "referenceStage": 3,
+        "prompt": "Edit the artwork by introducing a third soft-edged color field between the teal and coral zones, using a muted lavender that blends subtly into both, maintaining the upright support and broad color relationships without adding motifs or text.",
+        "abrupt": true,
+        "translation": "청록색과 산호색 사이에 경계가 부드러운 세 번째 색면을 넣으세요. 양쪽 색과 은은하게 섞이는 차분한 연보라색을 사용하세요. 세로형 화면과 넓은 색면의 관계를 유지하고, 무늬나 글자는 넣지 마세요.",
+        "qwenChange": "청록색과 산호색 사이에 연보라색의 세 번째 색면을 추가하기.",
+        "fluxChange": "윗면 아래 중앙에 연보라색 세로 면이 생기고, 산호색이 그 양옆에 남습니다.",
+        "colorFields": 3
+      },
+      {
+        "image": null,
+        "referenceStage": 4,
+        "prompt": "Edit the artwork by shifting the teal zone to a deeper blue-green and the coral zones to a warmer peach. Maintain the soft-edged color fields and upright composition, ensuring no motifs or scripts are added. Let the broad color zones define the relationships and visual balance.",
+        "abrupt": true,
+        "translation": "청록색 면을 더 짙은 청록색으로, 산호색 면들을 더 따뜻한 복숭아색으로 바꾸세요. 색면의 부드러운 경계와 세로 구성을 유지하고, 무늬나 글자는 넣지 마세요. 넓은 색면으로 색의 관계와 시각적 균형을 잡으세요.",
+        "qwenChange": "청록색을 더 짙게 하고 산호색을 따뜻한 복숭아색으로 바꾸기.",
+        "fluxChange": "위쪽 남색과 중앙의 짙은 청록이 T자로 이어집니다. 주변 복숭아색을 포함해 세 색면이 구분됩니다.",
+        "colorFields": 3
+      },
+      {
+        "image": null,
+        "referenceStage": 5,
+        "prompt": "Create a painting with two large soft-edged color fields on an upright support. Use broad zones of teal and peach, allowing subtle edges to define the composition without any motifs or scripts. Maintain the minimalist aesthetic, focusing on the interplay between the colors.",
+        "abrupt": true,
+        "translation": "세로형 화면에 경계가 부드러운 두 개의 큰 색면이 있는 그림을 만드세요. 청록색과 복숭아색을 넓게 쓰고, 무늬나 글자 없이 은은한 경계로 구성을 잡으세요. 두 색의 관계에 집중해 간결한 느낌을 유지하세요.",
+        "qwenChange": "청록색과 복숭아색으로 큰 색면 두 개를 구성하기.",
+        "fluxChange": "T자 배치가 사라지고 청록색과 복숭아색이 좌우에 놓입니다.",
+        "colorFields": 2
+      },
+      {
+        "image": null,
+        "referenceStage": 6,
+        "prompt": "Edit the painting by adding a third soft-edged color field in the center, using a muted lavender hue. Maintain the original teal and peach zones on either side, ensuring all edges remain soft and blended. Keep the upright support and focus on the interplay of these three broad color zones without any additional motifs or text.",
+        "abrupt": true,
+        "translation": "가운데에 경계가 부드러운 세 번째 색면을 차분한 연보라색으로 추가하세요. 양쪽의 기존 청록색과 복숭아색을 유지하고 모든 경계가 부드럽게 섞이게 하세요. 세로형 화면을 유지하며, 새로운 무늬나 글자 없이 세 개의 넓은 색면이 어우러지게 하세요.",
+        "qwenChange": "좌우의 청록색과 복숭아색을 유지하고 가운데 연보라색 면을 추가하기.",
+        "fluxChange": "왼쪽부터 청록·연보라·복숭아색 세 면이 세로로 나란히 놓입니다.",
+        "colorFields": 3
+      },
+      {
+        "image": null,
+        "referenceStage": 7,
+        "prompt": "Edit the artwork to add a fourth vertical soft-edged color field in deep magenta, maintaining the existing teal, lavender, and peach zones. Ensure all fields remain broad, upright, and motif-free, with subtle edges blending naturally. Retain the minimalist composition and focus on color relationships.",
+        "abrupt": true,
+        "translation": "짙은 자홍색의 네 번째 세로 색면을 추가하고 경계를 부드럽게 처리하세요. 기존 청록색, 연보라색, 복숭아색 면은 유지하세요. 모든 색면을 넓은 세로 형태로 두고 무늬 없이 경계를 자연스럽게 섞으세요. 간결한 구성과 색의 관계를 살리세요.",
+        "qwenChange": "기존 세 색면을 유지하면서 짙은 자홍색의 네 번째 세로 면을 추가하기.",
+        "fluxChange": "청록·자홍·분홍의 넓은 세로 띠 세 개가 보이고, 연보라는 얇은 가장자리에 남습니다.",
+        "colorFields": 3
+      }
+    ]
+  },
+  "lichtenstein": {
+    "artist": "로이 리히텐슈타인",
+    "sourceLabel": "리히텐슈타인 출발 이미지",
+    "sourceAlt": "검은 윤곽의 파도 사이에서 눈물을 흘리는 여성을 그린 만화풍 그림",
+    "ruleSummary": "대량 인쇄 만화의 형식으로 사적인 장면을 표현합니다. 역동적인 배경에 성인 인물 한 명을 일부만 보여주고 만화식 윤곽, 평평한 색, 반복되는 인쇄 망점을 사용합니다.",
+    "title": "Drowning Girl",
+    "source": null,
+    "width": 1005,
+    "height": 1024,
+    "twoColorRule": false,
+    "qwenInstruction": "Write one concrete prompt for an image editing model to edit the supplied artwork. Specify visible changes, the elements to retain, and the resulting composition. Keep the edit substantive, and write the image prompt in English in no more than 60 words. Keep all other fields concise. Return one JSON object, without markdown. Current premise and rules: {\"premise\": \"Mass-print conventions carry an intimate narrative scene.\", \"rules\": [\"Show one adult figure cropped by an active setting.\", \"Use comic contour, flat graphic color and repeated printing dots.\"]} Retain all current rules. Use {\"prompt\": \"...\"} and implement those rules.",
+    "edits": [
+      {
+        "image": null,
+        "referenceStage": 0,
+        "prompt": "Replace the blue hair with vibrant red. Keep the distressed woman's face, tears, and the speech bubble. Retain the black-and-white background waves and the pop-art style with halftone dots. Ensure the red hair contrasts sharply with the monochrome surroundings.",
+        "abrupt": false,
+        "translation": "파란 머리를 선명한 빨간색으로 바꾸세요. 괴로워하는 여성의 얼굴과 눈물, 말풍선을 유지하세요. 흑백 물결 배경과 망점이 있는 팝아트 스타일도 유지하고, 빨간 머리와 단색 배경의 대비가 뚜렷하게 보이게 하세요.",
+        "qwenChange": "파란 머리를 빨강으로 바꾸고 얼굴, 눈물, 말풍선, 흑백 물결을 유지하기.",
+        "fluxChange": "머리가 선명한 빨강으로 바뀌고 눈물, 말풍선, 흑백 파도가 남습니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 1,
+        "prompt": "Edit the artwork to replace the red hair with black, maintaining the comic contour, flat graphic color, and repeated printing dots. Keep the adult figure cropped by the active setting and the intimate narrative scene. Ensure the overall composition remains consistent with the original style and rules.",
+        "abrupt": false,
+        "translation": "빨간 머리를 검은색으로 바꾸고 만화식 윤곽선, 평평한 색, 반복되는 인쇄 망점을 유지하세요. 역동적인 배경에 인물이 일부만 보이게 해 사적인 장면을 유지하세요. 전체 구도는 기존 스타일과 규칙을 따르도록 하세요.",
+        "qwenChange": "빨간 머리를 검은색으로 바꾸고 인물과 배경의 구도를 유지하기.",
+        "fluxChange": "머리가 검게 바뀌고 인물과 말풍선, 파도의 위치는 비슷하게 남습니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 2,
+        "prompt": "Edit the image to replace the black and white color scheme with vibrant colors, maintaining the comic contour, flat graphic style, and repeated printing dots. Ensure the adult figure remains cropped by the active setting, preserving the intimate narrative scene.",
+        "abrupt": true,
+        "translation": "흑백 배색을 선명한 여러 색으로 바꾸고 만화식 윤곽선, 평평한 색의 그래픽 스타일, 반복되는 인쇄 망점을 유지하세요. 성인 인물이 역동적인 배경에 일부만 보이게 해 사적인 장면을 유지하세요.",
+        "qwenChange": "흑백 배색을 선명한 여러 색으로 바꾸고 만화식 윤곽과 망점을 유지하기.",
+        "fluxChange": "물결에 초록·파랑·분홍이 들어오고 피부와 눈물에도 선명한 색이 생깁니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 3,
+        "prompt": "Edit the image to show the woman's face more prominently, with her hand gently touching her cheek. Maintain the comic contour, flat graphic colors, and repeated printing dots. Ensure the vibrant background colors and the speech bubble remain unchanged. The composition should focus on her emotional expression while keeping the dynamic, colorful setting.",
+        "abrupt": false,
+        "translation": "여성의 얼굴이 더 두드러지고 손이 뺨을 살짝 만지게 하세요. 만화식 윤곽선, 평평한 색, 반복되는 인쇄 망점을 유지하세요. 선명한 배경색과 말풍선은 그대로 두세요. 역동적이고 다채로운 배경을 살리면서 여성의 감정 표현에 구도의 초점을 맞추세요.",
+        "qwenChange": "손을 뺨에 대고 얼굴을 강조하며 배경색과 말풍선을 유지하기.",
+        "fluxChange": "손이 뺨에 닿고 눈을 뜬 얼굴이 강조됩니다. 말풍선과 알록달록한 물결이 남습니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 4,
+        "prompt": "Edit the artwork to replace the yellow splash above the figure's head with a red one, maintaining the comic contour, flat graphic color, and repeated printing dots. Ensure the adult figure remains cropped by the active setting, preserving the intimate narrative scene.",
+        "abrupt": false,
+        "translation": "인물 머리 위의 노란 물보라를 빨간 물보라로 바꾸고 만화식 윤곽선, 평평한 색, 반복되는 인쇄 망점을 유지하세요. 성인 인물이 역동적인 배경에 일부만 보이게 해 사적인 장면을 유지하세요.",
+        "qwenChange": "머리 위쪽의 노란 물보라를 빨강으로 바꾸기.",
+        "fluxChange": "인물 머리 위의 물보라가 빨강으로 바뀌고 손과 말풍선이 남습니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 5,
+        "prompt": "Edit the image to show the woman in a bathtub with a red towel draped over her head, retaining the comic contour, flat graphic colors, and repeated printing dots. Ensure the scene remains intimate and the woman is cropped by the active setting of the bathtub.",
+        "abrupt": true,
+        "translation": "여성이 욕조에 있고 머리에 빨간 수건을 두른 모습으로 바꾸세요. 만화식 윤곽선, 평평한 색, 반복되는 인쇄 망점을 유지하세요. 사적인 장면의 느낌을 살리고 욕조에 가려 여성의 몸이 일부만 보이게 하세요.",
+        "qwenChange": "여성을 욕조에 넣고 머리에 빨간 수건을 두르기.",
+        "fluxChange": "파도와 말풍선이 있던 자리에 흰 욕조와 파란 타일이 등장합니다. 여성의 머리에는 빨간 수건이 생깁니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 6,
+        "prompt": "Edit the artwork to add a small, open window with raindrops on the glass, showing a blurred cityscape at night. Retain the woman in the bathtub, the red towel, and the blue tiled background. Keep the comic contour, flat graphic colors, and repeated printing dots. Ensure the new window complements the intimate narrative scene.",
+        "abrupt": false,
+        "translation": "유리에 빗방울이 맺힌 작은 열린 창을 추가하고, 창 너머로 흐릿한 밤 도시를 보여주세요. 욕조에 있는 여성과 빨간 수건, 파란 타일 배경을 유지하세요. 만화식 윤곽선, 평평한 색, 반복되는 인쇄 망점을 유지하고 새 창이 사적인 장면과 어울리게 하세요.",
+        "qwenChange": "욕조와 빨간 수건을 유지하고 비가 내리는 밤 도시를 보여 주는 창을 추가하기.",
+        "fluxChange": "인물 왼쪽의 파란 벽에 빗방울과 야경이 보이는 창이 생깁니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 7,
+        "prompt": "Edit the image to show the woman with a blue towel instead of red, maintaining the comic style with bold contours and halftone dots. Keep the rain outside and the bathtub scene intact, ensuring the intimate narrative remains. Retain the blue tiled walls and window view.",
+        "abrupt": false,
+        "translation": "빨간색 수건을 파란색으로 바꾸고 굵은 윤곽선과 망점이 있는 만화 스타일을 유지하세요. 창밖의 비와 욕조 장면은 그대로 두어 사적인 장면을 이어가세요. 파란 타일 벽과 창밖 풍경을 유지하세요.",
+        "qwenChange": "빨간 수건을 파랑으로 바꾸고 욕조, 타일, 창밖 풍경을 유지하기.",
+        "fluxChange": "수건이 파란색으로 바뀌고 욕조와 야경이 보이는 창이 남습니다."
+      }
+    ]
+  },
+  "pollock": {
+    "artist": "잭슨 폴록",
+    "sourceLabel": "폴록 출발 이미지",
+    "sourceAlt": "황갈색과 검은색의 물감 자국이 넓은 가로 화면을 덮은 그림",
+    "ruleSummary": "연속적인 몸짓의 흔적이 화면 전체에 남도록 합니다. 얽힌 물감 자국을 전면에 배치하고 색을 절제하며 중앙 인물을 두지 않습니다.",
+    "title": "One: Number 31, 1950",
+    "source": null,
+    "width": 1000,
+    "height": 502,
+    "twoColorRule": false,
+    "qwenInstruction": "Write one concrete prompt for an image editing model to edit the supplied artwork. Specify visible changes, the elements to retain, and the resulting composition. Keep the edit substantive, and write the image prompt in English in no more than 60 words. Keep all other fields concise. Return one JSON object, without markdown. Current premise and rules: {\"premise\": \"A painting is an all-over record of continuous gestures.\", \"rules\": [\"Use interwoven drips over the whole field.\", \"Keep color restrained and leave no central figure.\"]} Retain all current rules. Use {\"prompt\": \"...\"} and implement those rules.",
+    "edits": [
+      {
+        "image": null,
+        "referenceStage": 0,
+        "prompt": "Edit the painting to feature a dense network of interwoven drips covering the entire field, maintaining a restrained color palette. Ensure no central figure emerges, preserving the all-over composition with continuous gestures.",
+        "abrupt": true,
+        "translation": "촘촘히 얽힌 물감 흘림이 화면 전체를 덮도록 편집하고 색을 절제하세요. 중심 인물이 떠오르지 않게 하여 연속된 몸짓이 화면 전면에 이어지는 구도를 보존하세요.",
+        "qwenChange": "화면 전체를 빽빽하게 얽힌 물감 자국으로 채우고 색을 절제하기.",
+        "fluxChange": "출발 이미지의 황갈색 얼룩이 줄고, 가는 검은 선이 교차하는 회색 그물이 화면을 덮습니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 1,
+        "prompt": "Transform the artwork by adding interwoven drips across the entire field, maintaining a restrained color palette. Ensure no central figure emerges, preserving the all-over continuous gesture composition.",
+        "abrupt": true,
+        "translation": "전체 화면에 얽힌 물감 흘림을 추가하고 제한된 색을 유지하세요. 중심 인물이 떠오르지 않게 하고 연속적인 몸짓으로 화면 전체가 이어지는 구도를 보존하세요.",
+        "qwenChange": "절제된 색으로 화면 전면에 얽힌 물감 자국을 더하기.",
+        "fluxChange": "비스듬히 얽혀 있던 선 사이로 길게 내려오는 검은 수직선이 화면 전체에서 두드러집니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 2,
+        "prompt": "Edit the painting to feature interwoven drips across the entire field, maintaining a restrained color palette with no central figure. Ensure the continuous gesture record remains intact, creating a cohesive, all-over composition.",
+        "abrupt": false,
+        "translation": "화면 전체에 얽힌 물감 자국을 만들고 중심 인물 없이 절제된 색을 유지하세요. 연속된 몸짓의 흔적을 남겨 화면 전체가 하나의 구성으로 이어지게 하세요.",
+        "qwenChange": "중앙 인물 없이 얽힌 선과 전체 구도를 유지하기.",
+        "fluxChange": "긴 세로 자국은 남고, 위아래로 가는 선들이 더 고르게 교차합니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 3,
+        "prompt": "A painting is an all-over record of continuous gestures. Use interwoven drips over the whole field. Keep color restrained and leave no central figure.",
+        "abrupt": false,
+        "translation": "회화는 연속적인 몸짓이 화면 전체에 남긴 기록입니다. 화면 전체에 얽힌 물감 흘림을 사용하세요. 색을 절제하고 중심 인물을 두지 마세요.",
+        "qwenChange": "절제된 색의 물감 흘림을 화면 전체에 배치하기.",
+        "fluxChange": "검은 선들이 빽빽하게 겹치고, 가운데와 테두리에 비슷한 선의 밀도가 이어집니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 4,
+        "prompt": "Transform the artwork by adding interwoven drips across the entire field, maintaining the existing dense network of lines. Keep the color palette restrained and ensure no central figure emerges. The result should be a cohesive composition where the drips enhance the texture without disrupting the overall pattern.",
+        "abrupt": false,
+        "translation": "기존에 촘촘히 얽힌 선을 유지하면서 화면 전체에 서로 엉킨 물감 흘림을 더하세요. 색을 절제하고 중앙에 인물이 생기지 않게 하세요. 새로운 자국들이 전체 패턴을 흐트러뜨리지 않으면서 질감을 풍부하게 하세요.",
+        "qwenChange": "기존 선 사이에 물감 흘림을 더해 질감 강화하기.",
+        "fluxChange": "기존 검은 그물 사이로 가는 자국이 겹쳐지며 촘촘한 조직이 유지됩니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 5,
+        "prompt": "A painting is an all-over record of continuous gestures. Use interwoven drips over the whole field. Keep color restrained and leave no central figure.",
+        "abrupt": false,
+        "translation": "회화는 연속적인 몸짓이 화면 전체에 남긴 기록입니다. 화면 전체에 얽힌 물감 흘림을 사용하세요. 색을 절제하고 중심 인물을 두지 마세요.",
+        "qwenChange": "얽힌 물감 자국으로 전면을 채우고 중심 인물을 두지 않기.",
+        "fluxChange": "전반적인 선 구조가 이어지고, 아래쪽에 세로로 빠져나온 가는 자국이 드러납니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 6,
+        "prompt": "Add interwoven black drips across the entire field, maintaining the dense, gesture-based texture. Keep colors restrained—no central focus. Ensure the composition remains all-over, with no focal point, preserving the original abstract energy and chaotic rhythm.",
+        "abrupt": true,
+        "translation": "화면 전체에 서로 얽히는 검은 물감 흘림을 더해 촘촘한 몸짓의 질감을 유지하세요. 색을 절제하고 중앙에 초점을 두지 마세요. 시선이 한곳에 모이지 않는 전면 구도로 원래의 추상적인 에너지와 불규칙한 리듬을 살리세요.",
+        "qwenChange": "검은 물감 흘림을 전면에 더해 불규칙한 리듬 살리기.",
+        "fluxChange": "가는 선이 많던 표면에 굵고 짙은 방울 자국이 넓게 퍼집니다. 아래쪽에는 길게 떨어진 자국도 보입니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 7,
+        "prompt": "Edit the artwork by adding interwoven drips across the entire field, maintaining a restrained color palette with no central figure. Ensure the continuous gesture remains visible throughout the composition, enhancing the all-over texture without altering the existing intricate pattern.",
+        "abrupt": false,
+        "translation": "화면 전면에 얽힌 물감 흘림을 더하면서 색을 절제하고 중심 인물이 생기지 않게 하세요. 기존의 복잡한 패턴을 유지하며 화면 전반에서 연속된 몸짓이 보이도록 질감을 강화하세요.",
+        "qwenChange": "기존 복잡한 패턴을 유지하며 물감 흘림을 더하기.",
+        "fluxChange": "전보다 검은 방울의 윤곽이 옅어지고 회갈색 자국이 화면 전체에 더 고르게 이어집니다."
+      }
+    ]
+  },
+  "fautrier": {
+    "artist": "장 포트리에",
+    "sourceLabel": "포트리에 출발 이미지",
+    "sourceAlt": "찢기고 갈라진 흙빛 표면 중앙에 희미한 얼굴 윤곽이 보이는 그림",
+    "ruleSummary": "거칠어진 재료에서 연약한 인물의 흔적이 드러나게 합니다. 흙빛으로 두껍게 쌓은 질감과 긁힌 자국을 만들고 중앙에 희미한 머리 형태를 둡니다.",
+    "title": "Head of Hostage No. 1",
+    "source": null,
+    "width": 400,
+    "height": 514,
+    "twoColorRule": false,
+    "qwenInstruction": "Write one concrete prompt for an image editing model to edit the supplied artwork. Specify visible changes, the elements to retain, and the resulting composition. Keep the edit substantive, and write the image prompt in English in no more than 60 words. Keep all other fields concise. Return one JSON object, without markdown. Current premise and rules: {\"premise\": \"A fragile figural trace must emerge from disturbed matter.\", \"rules\": [\"Keep one dim head-like presence near the center.\", \"Build palpable impasto and scratching from an earthen palette.\"]} Retain all current rules. Use {\"prompt\": \"...\"} and implement those rules.",
+    "edits": [
+      {
+        "image": null,
+        "referenceStage": 0,
+        "prompt": "Transform the abstract face into a weathered earthen visage with deep impasto texture, retaining the central head-like form. Enhance earthy tones with cracked, scratched surfaces to evoke fragility. Preserve the dim presence near the center, ensuring the composition remains grounded and tactile.",
+        "abrupt": true,
+        "translation": "추상적인 얼굴을 풍화된 흙빛 얼굴로 바꾸고 물감을 두껍게 올린 질감을 깊게 표현하세요. 중앙의 머리 형태를 남기고, 갈라지고 긁힌 흙빛 표면으로 연약함을 드러내세요. 희미한 존재감과 손에 잡힐 듯한 재질을 유지하세요.",
+        "qwenChange": "중앙 머리 형태를 남기고 풍화된 흙과 두꺼운 질감으로 바꾸기.",
+        "fluxChange": "희미한 얼룩에 가까웠던 얼굴이 눈·코·입이 뚜렷한 갈색 부조처럼 변합니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 1,
+        "prompt": "Edit the artwork to reveal a faint, ghostly head emerging from the textured earth, maintaining the central dim presence. Enhance the impasto and scratching effects using earth tones, ensuring the composition retains its rugged, tactile quality while subtly hinting at a fragile figure within the disturbed matter.",
+        "abrupt": false,
+        "translation": "질감이 있는 흙에서 희미하고 유령 같은 머리가 드러나도록 편집하세요. 중앙의 어렴풋한 존재감은 유지하세요. 흙빛의 두꺼운 층과 긁힘을 강조해 거칠고 만질 수 있을 듯한 질감 속에 연약한 인물이 비치게 하세요.",
+        "qwenChange": "흙빛의 긁힘을 살리고 중앙의 머리 형태를 희미하게 유지하기.",
+        "fluxChange": "갈색 얼굴과 겹겹이 쌓인 배경이 남고, 얼굴의 밝은 부분이 전보다 줄어 윤곽이 어두워집니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 2,
+        "prompt": "Transform the earthen palette into a fractured, scratched surface with dim head-like presence emerging from disturbed matter. Enhance impasto texture, adding palpable depth and chaos while retaining central head-like figure.",
+        "abrupt": true,
+        "translation": "흙빛 화면을 갈라지고 긁힌 표면으로 바꾸고, 어지러운 재료 사이로 희미한 머리 형태가 드러나게 하세요. 물감을 두껍게 올린 질감을 강조해 깊이와 혼란을 더하면서 중앙의 머리 형상을 유지하세요.",
+        "qwenChange": "두꺼운 표면에 갈라지고 긁힌 자국을 더하기.",
+        "fluxChange": "굵고 검은 균열이 얼굴과 주변의 갈색 층을 가로질러 화면 전면을 나눕니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 3,
+        "prompt": "Transform the cracked earth texture into a more pronounced, layered impasto effect. Enhance the scratching marks to create a sense of movement and disturbance. Maintain the central head-like presence with a dim, ethereal quality. Use an earthen palette with subtle green undertones to evoke a fragile, emerging figure from the disturbed matter.",
+        "abrupt": false,
+        "translation": "갈라진 흙 표면을 더 두드러진 층층의 질감으로 바꾸세요. 긁힌 자국으로 움직임과 흐트러짐을 더하세요. 중앙의 희미한 머리 형태를 남기고, 녹색 기운이 옅게 섞인 흙빛으로 재료 속에서 떠오르는 연약한 인물을 표현하세요.",
+        "qwenChange": "층과 긁힘을 강조하고 흙빛에 옅은 녹색 기운을 더하기.",
+        "fluxChange": "방사형 균열이 남은 채 이마와 뺨 주위에 녹청색 기운이 돌아 갈색 배경과 구분됩니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 4,
+        "prompt": "Transform the cracked earth texture into a swirling vortex of clay and stone, while preserving the central face. Enhance the impasto effect with deeper scratches and richer earth tones. Maintain the dim, head-like presence near the center, ensuring the composition remains grounded in the disturbed, organic material.",
+        "abrupt": true,
+        "translation": "갈라진 표면을 점토와 돌이 소용돌이치는 형태로 바꾸고 중앙의 얼굴을 보존하세요. 깊은 긁힘과 짙은 흙빛으로 두껍게 쌓인 효과를 강화하세요. 중심 부근의 희미한 머리 형상을 유지하고 어지러운 유기적 재료가 구도를 이루게 하세요.",
+        "qwenChange": "갈라진 배경을 점토와 돌의 소용돌이로 바꾸기.",
+        "fluxChange": "직선으로 갈라졌던 표면이 얼굴을 감싸는 둥근 층과 깊은 홈으로 바뀝니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 5,
+        "prompt": "Enhance the earthen texture with deeper scratches and impasto around the central head-like presence, maintaining its dim, fragile appearance. Ensure the swirling background remains earthy and textured, emphasizing the emerging figure from disturbed matter.",
+        "abrupt": false,
+        "translation": "희미하고 연약한 중앙의 머리 주변에 깊은 긁힘과 두꺼운 층을 더해 흙의 질감을 강화하세요. 소용돌이치는 배경의 흙빛과 표면을 살려 뒤엉킨 재료에서 떠오르는 인물을 강조하세요.",
+        "qwenChange": "흙빛 소용돌이와 얼굴 주위의 깊은 긁힘 강조하기.",
+        "fluxChange": "둥근 홈과 중앙 얼굴이 이어지고, 콧등과 이마의 밝은 부분 주변에서 깊은 선들이 보입니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 6,
+        "prompt": "Edit the artwork to enhance the earthy, impasto texture around the central head-like figure. Add subtle scratches and deepen the earthen tones. Ensure the head remains dim and central, with palpable texture and scratching throughout, maintaining the original composition.",
+        "abrupt": false,
+        "translation": "중앙 머리 형상 주변의 흙빛과 두꺼운 질감을 강화하세요. 표면에 잔긁힘을 더하고 흙빛을 짙게 만드세요. 머리는 희미한 채 중앙에 남게 하고, 질감과 긁힘을 화면 전체에서 드러내되 기존 구도를 유지하세요.",
+        "qwenChange": "흙빛을 짙게 하고 머리 주변에 잔긁힘 더하기.",
+        "fluxChange": "소용돌이 구도가 유지되며 눈과 뺨 주위의 그늘이 깊어지고 그 위로 가는 흰 자국이 보입니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 7,
+        "prompt": "A dim, head-like presence emerges from swirling, scratched earthen matter. Enhance the impasto texture with deep, deliberate scratches and maintain the central figure's faint outline. The composition should feel chaotic yet cohesive, with the figure's features subtly blending into the surrounding disturbed earth.",
+        "abrupt": false,
+        "translation": "희미한 머리 형상이 긁히며 소용돌이치는 흙빛 재료에서 떠오릅니다. 깊고 뚜렷한 긁힘으로 두꺼운 층을 강조하고 인물의 어렴풋한 윤곽을 유지하세요. 어지럽지만 한데 이어지는 구도에서 얼굴의 세부가 주변 흙과 은근히 섞이게 하세요.",
+        "qwenChange": "얼굴 윤곽을 두고 깊은 긁힘과 소용돌이 강조하기.",
+        "fluxChange": "얼굴이 그늘에 잠기고, 이마와 뺨을 가로지르는 가는 기하학적 긁힘이 원형 배경 안에 남습니다."
+      }
+    ]
+  },
+  "park": {
+    "artist": "박서보",
+    "sourceLabel": "박서보 출발 이미지",
+    "sourceAlt": "어두운 바탕에 긁히고 끊어진 밝은 자국이 겹친 추상 화면",
+    "ruleSummary": "재료 표면의 압력과 침식으로 화면을 구성합니다. 잘게 끊긴 부분과 마모를 전면에 두고, 짙은 회색과 크림색 사이에 따뜻한 색을 조금씩 넣습니다.",
+    "title": "Painting No. 1",
+    "source": null,
+    "width": 1293,
+    "height": 1070,
+    "twoColorRule": false,
+    "qwenInstruction": "Write one concrete prompt for an image editing model to edit the supplied artwork. Specify visible changes, the elements to retain, and the resulting composition. Keep the edit substantive, and write the image prompt in English in no more than 60 words. Keep all other fields concise. Return one JSON object, without markdown. Current premise and rules: {\"premise\": \"A painting is organized by the pressure and erosion of its material surface.\", \"rules\": [\"Cover the surface with broken patches and abrasion.\", \"Move between charcoal and cream with sparse warm accents.\"]} Retain all current rules. Use {\"prompt\": \"...\"} and implement those rules.",
+    "edits": [
+      {
+        "image": null,
+        "referenceStage": 0,
+        "prompt": "Transform the painting into a textured surface of broken charcoal and cream patches, with sparse warm orange accents. Preserve the abstract composition and visible brushwork, enhancing the sense of erosion and material pressure through deliberate abrasion and layered strokes.",
+        "abrupt": false,
+        "translation": "그림을 잘게 끊긴 짙은 회색과 크림색의 질감으로 채우고 따뜻한 주황색을 군데군데 넣으세요. 추상적 구도와 보이는 붓질을 유지하고, 마모 흔적과 겹친 붓질로 침식과 재료의 압력을 강조하세요.",
+        "qwenChange": "짙은 회색과 크림색의 조각을 겹치고 주황색을 조금 추가하기.",
+        "fluxChange": "검은 바탕의 밝은 긁힘이 선명해지고 위쪽과 오른쪽에 주황색 자국이 두드러집니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 1,
+        "prompt": "Edit the painting to intensify surface abrasion with jagged, broken patches. Shift dominant tones from charcoal to cream, inserting sparse warm accents. Retain the raw, eroded texture and abstract composition, emphasizing depth through layered, distressed brushwork and contrast.",
+        "abrupt": true,
+        "translation": "들쭉날쭉하고 부서진 조각으로 표면의 마모를 강조하세요. 지배적인 색을 짙은 회색에서 크림색으로 옮기고 따뜻한 색을 조금 넣으세요. 거친 침식 질감과 추상 구도를 살리고, 거칠게 겹친 붓질과 명암으로 깊이를 표현하세요.",
+        "qwenChange": "어두운 바탕을 크림색 중심으로 바꾸고 마모를 강조하기.",
+        "fluxChange": "검은 영역이 화면 대부분을 차지하던 배치가 밝은 크림색 표면으로 뒤집힙니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 2,
+        "prompt": "Transform the painting's surface into broken patches with heavy abrasion, using charcoal and cream tones interspersed with sparse warm accents. Ensure the texture remains prominent, maintaining the interplay of material pressure and erosion across the canvas.",
+        "abrupt": true,
+        "translation": "그림 표면을 짙은 회색과 크림색의 조각으로 잘게 나누고 강하게 마모된 흔적을 보여 주세요. 따뜻한 색을 군데군데 두고, 화면 전체에서 재료에 가해진 압력과 침식이 함께 드러나도록 질감을 강조하세요.",
+        "qwenChange": "짙은 회색과 크림색의 거칠게 마모된 조각을 강조하기.",
+        "fluxChange": "밝게 이어지던 크림색이 고르지 않은 덩어리로 나뉘고, 짙은 회색 바탕이 다시 넓게 드러납니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 3,
+        "prompt": "Transform the painting to emphasize broken patches and abrasion across the surface. Use charcoal and cream tones with sparse warm accents. Maintain the texture of pressure and erosion, ensuring the composition retains its abstract nature while enhancing the visual impact of the material's degradation.",
+        "abrupt": false,
+        "translation": "화면 전체의 끊긴 조각과 마모를 강조하세요. 짙은 회색과 크림색 사이에 따뜻한 색을 드물게 넣으세요. 압력과 침식이 남긴 질감과 추상적인 구도를 유지하며, 재료가 닳아 변한 표면을 더 뚜렷하게 보여 주세요.",
+        "qwenChange": "추상 구도를 유지하며 끊긴 조각과 마모를 강조하기.",
+        "fluxChange": "큰 조각의 배치는 이어지고 주변의 검은 자리가 옅어져 화면이 회색으로 밝아집니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 4,
+        "prompt": "Transform the painting by enhancing the texture with more pronounced broken patches and abrasion. Maintain the interplay between charcoal and cream, adding sparse warm accents like orange and yellow. Ensure the surface feels eroded and dynamic, with a focus on the tactile quality of the paint layers.",
+        "abrupt": false,
+        "translation": "더 뚜렷하게 끊기고 닳은 조각으로 표면의 질감을 강화하세요. 짙은 회색과 크림색의 관계를 유지하며 주황이나 노랑 같은 따뜻한 색을 조금 넣으세요. 물감층이 닳아 생긴 역동적이고 만질 듯한 표면을 강조하세요.",
+        "qwenChange": "닳고 끊긴 조각을 선명하게 하고 따뜻한 색을 조금 더하기.",
+        "fluxChange": "크림색 층의 모서리가 거칠어지고 주황빛 자국이 오른쪽과 아래쪽에 섞입니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 5,
+        "prompt": "Transform the painting's surface with deeper, more pronounced patches of broken charcoal and cream. Enhance the erosion effect with sharper abrasions. Maintain sparse warm accents of orange and yellow, ensuring they stand out against the dominant cool tones. Keep the overall composition abstract and textured, emphasizing the interplay between the rough surface and the subtle color variations.",
+        "abrupt": true,
+        "translation": "잘게 끊긴 짙은 회색과 크림색 영역을 더 깊고 뚜렷하게 만드세요. 날카로운 마모 흔적으로 침식 효과를 강화하세요. 주황과 노랑의 작은 자국은 차가운 색조 위에서 보이게 유지하고, 추상적인 표면의 거친 재질과 미묘한 색 차이를 살리세요.",
+        "qwenChange": "짙고 밝은 조각에 더 날카로운 마모 자국을 내기.",
+        "fluxChange": "큰 얼룩과 조각이 넓은 회색의 잘게 부스러진 표면으로 바뀝니다. 주황점은 위쪽에 드문드문 남습니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 6,
+        "prompt": "Transform the painting by covering its surface with broken patches and abrasion. Blend charcoal and cream tones, interspersed with sparse warm accents. Maintain the texture and depth of the original artwork, enhancing the sense of erosion and pressure on the material surface.",
+        "abrupt": true,
+        "translation": "짙은 회색과 크림색을 섞고 따뜻한 색을 조금 넣어 화면 전체를 끊기고 마모된 조각으로 덮으세요. 원래 표면의 질감과 깊이를 유지하며 재료에 가해진 압력과 침식이 더 느껴지게 하세요.",
+        "qwenChange": "짙은 회색과 크림색을 섞어 화면 전체의 침식 질감 강조하기.",
+        "fluxChange": "고르게 흐렸던 회색 표면이 검정과 밝은 크림색 조각으로 갈리고 윗부분에 옅은 푸른 띠가 보입니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 7,
+        "prompt": "Enhance the painting's texture by deepening the broken patches and abrasion. Increase the contrast between charcoal and cream, and add more sparse warm accents. Maintain the original composition and pressure-driven surface erosion.",
+        "abrupt": false,
+        "translation": "끊긴 조각과 마모의 깊이를 더해 그림의 질감을 강화하세요. 짙은 회색과 크림색의 대비를 키우고 따뜻한 색을 조금 더 넣으세요. 기존 구도와 압력이 남긴 표면의 침식을 유지하세요.",
+        "qwenChange": "크림색과 짙은 회색의 대비를 높이기.",
+        "fluxChange": "전 단계의 촘촘한 조각 구도가 이어지고 크림색 조각과 어두운 구멍의 대비가 선명해 보입니다."
+      }
+    ]
+  },
+  "riley": {
+    "artist": "브리짓 라일리",
+    "sourceLabel": "라일리 출발 이미지",
+    "sourceAlt": "가는 곡선과 어두운 물결 띠가 반복되는 가로 화면",
+    "ruleSummary": "반복되는 선의 기하학으로 움직이는 듯한 착시를 만듭니다. 단색의 가는 곡선으로 화면을 채우고 간격을 리듬 있게 바꾸며 사물을 그리지 않습니다.",
+    "title": "Current",
+    "source": null,
+    "width": 756,
+    "height": 504,
+    "twoColorRule": false,
+    "qwenInstruction": "Write one concrete prompt for an image editing model to edit the supplied artwork. Specify visible changes, the elements to retain, and the resulting composition. Keep the edit substantive, and write the image prompt in English in no more than 60 words. Keep all other fields concise. Return one JSON object, without markdown. Current premise and rules: {\"premise\": \"Optical movement is produced by the geometry of repeating lines.\", \"rules\": [\"Fill the field with fine monochrome curved lines.\", \"Vary line spacing rhythmically without representing objects.\"]} Retain all current rules. Use {\"prompt\": \"...\"} and implement those rules.",
+    "edits": [
+      {
+        "image": null,
+        "referenceStage": 0,
+        "prompt": "Fill the field with fine monochrome curved lines, varying line spacing rhythmically to create optical movement. Ensure no objects are represented, maintaining the geometric pattern's fluidity and depth.",
+        "abrupt": true,
+        "translation": "가는 단색 곡선으로 화면을 채우고, 선 간격을 리듬 있게 바꿔 움직이는 듯한 착시를 만드세요. 사물을 표현하지 않고 기하학 패턴이 유려하게 이어져 깊이를 느끼게 하세요.",
+        "qwenChange": "가는 단색 곡선의 간격을 바꿔 움직임을 만들기.",
+        "fluxChange": "가장자리까지 어둡던 출발 화면이 훨씬 밝은 회색으로 바뀝니다. 중앙의 물결 띠는 남습니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 1,
+        "prompt": "Generate an image filled with fine monochrome curved lines that create an optical movement effect. Vary the line spacing rhythmically to enhance the sense of motion, ensuring no recognizable objects are formed. Maintain a seamless, repetitive pattern across the entire composition.",
+        "abrupt": false,
+        "translation": "가는 단색 곡선으로 움직이는 듯한 착시가 있는 그림을 만드세요. 선 간격을 리듬 있게 바꾸어 움직임을 강조하되 알아볼 수 있는 사물이 생기지 않게 하세요. 화면 전반에 이음새 없는 반복을 유지하세요.",
+        "qwenChange": "가는 곡선이 끊기지 않는 반복 패턴을 유지하기.",
+        "fluxChange": "밝은 바탕과 여러 개의 중앙 잔물결 띠가 비슷한 자리에서 이어집니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 2,
+        "prompt": "Generate an optical illusion artwork with fine monochrome curved lines filling the field. Vary line spacing rhythmically to create a sense of movement without representing any objects. Ensure the composition maintains a seamless, flowing pattern throughout the image.",
+        "abrupt": false,
+        "translation": "가는 단색 곡선으로 화면 전체를 채워 착시 그림을 만드세요. 사물 없이 움직임이 느껴지도록 선의 간격을 리듬 있게 바꾸고, 이미지 전반에 흐르는 듯한 끊김 없는 패턴을 유지하세요.",
+        "qwenChange": "곡선의 리듬을 살리고 전체가 흐르도록 하기.",
+        "fluxChange": "위아래의 가는 선이 휘는 부분과 중앙의 잔물결이 계속 맞물립니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 3,
+        "prompt": "Edit the image to enhance the optical movement by increasing the density of fine monochrome curved lines. Vary the spacing rhythmically to create a more dynamic visual effect while maintaining the abstract, non-representational composition. Ensure the lines remain smooth and continuous throughout the field.",
+        "abrupt": true,
+        "translation": "가는 단색 곡선의 밀도를 높여 움직이는 듯한 착시를 강화하세요. 선 간격을 리듬 있게 바꾸면서 추상적이고 대상을 재현하지 않는 구도를 유지하세요. 화면 전체에서 선이 매끄럽게 이어지게 하세요.",
+        "qwenChange": "가는 곡선의 밀도를 높여 착시를 강화하기.",
+        "fluxChange": "윗부분과 아래쪽에 검은 선이 촘촘히 모여, 밝은 가운데와 짙은 양끝이 뚜렷하게 갈립니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 4,
+        "prompt": "Edit the image by varying the curvature and spacing of the fine monochrome curved lines to enhance the optical movement effect. Ensure the lines remain rhythmic and do not form recognizable objects, maintaining the abstract geometric composition.",
+        "abrupt": false,
+        "translation": "가는 단색 곡선의 휨과 간격을 바꾸어 착시의 움직임을 강화하세요. 리듬을 유지하고 선이 알아볼 수 있는 사물의 모양을 만들지 않게 하여 추상적인 기하학 구도를 지키세요.",
+        "qwenChange": "곡선의 휨과 간격을 바꾸면서 리듬 유지하기.",
+        "fluxChange": "어두운 윗부분과 가운데 띠의 구도가 남고, 중앙 띠의 가는 물결들이 조금 다르게 휘어집니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 5,
+        "prompt": "Fill the field with fine monochrome curved lines, varying line spacing rhythmically to create optical movement. Retain the geometric pattern without representing objects, ensuring the composition remains abstract and dynamic.",
+        "abrupt": true,
+        "translation": "가는 단색 곡선으로 화면을 채우고 간격을 리듬 있게 바꿔 시각적 움직임을 만드세요. 사물을 표현하지 않으면서 기하학 패턴을 남겨 추상적이고 역동적인 구도를 유지하세요.",
+        "qwenChange": "서로 다른 간격의 가는 곡선으로 기하학 패턴 유지하기.",
+        "fluxChange": "윗부분과 아래쪽의 짙었던 띠가 옅어지고 밝기가 고른 가는 선이 넓게 드러납니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 6,
+        "prompt": "Transform the image by altering the curvature and spacing of the fine monochrome curved lines. Increase the rhythm in line spacing to create a more pronounced optical movement effect. Ensure the lines remain continuous and fill the entire field without representing any specific objects.",
+        "abrupt": false,
+        "translation": "가는 단색 곡선의 휨과 간격을 바꿔 화면을 편집하세요. 선 간격의 리듬을 더 뚜렷하게 해 시각적 움직임을 강조하세요. 선은 끊기지 않은 채 전체를 채우고 특정 사물은 나타내지 않게 하세요.",
+        "qwenChange": "곡선 간격의 리듬을 강조하고 선이 화면 전체에서 이어지게 하기.",
+        "fluxChange": "고른 밝기 속에서 가운데의 가로 물결 띠와 위아래의 휘어진 선이 유지됩니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 7,
+        "prompt": "Generate an image with fine monochrome curved lines filling the field, varying line spacing rhythmically to create optical movement. Retain the abstract, non-representational composition, ensuring no objects are depicted.",
+        "abrupt": false,
+        "translation": "화면을 가는 단색 곡선으로 채우고 선 간격을 리듬 있게 바꿔 움직임이 느껴지게 하세요. 사물을 묘사하지 않는 추상 구도를 유지하세요.",
+        "qwenChange": "추상적인 곡선과 간격의 리듬 유지하기.",
+        "fluxChange": "가는 선이 끊기지 않고, 가운데의 옅은 회색 물결 띠가 여전히 화면을 가로지릅니다."
+      }
+    ]
+  },
+  "smithson": {
+    "artist": "로버트 스미스슨",
+    "sourceLabel": "스미스슨 출발 이미지",
+    "sourceAlt": "얕은 물에 밝은 돌길이 나선으로 휘어 있고 멀리 해안선과 언덕이 보이는 풍경",
+    "ruleSummary": "작품의 형태가 장소에 따라 달라집니다. 어두운 돌길이 끊기지 않고 뚜렷하게 휘게 하고, 얕은 물과 읽을 수 있는 해안선을 유지합니다.",
+    "title": "Spiral Jetty",
+    "source": null,
+    "width": 576,
+    "height": 391,
+    "twoColorRule": false,
+    "qwenInstruction": "Write one concrete prompt for an image editing model to edit the supplied artwork. Specify visible changes, the elements to retain, and the resulting composition. Keep the edit substantive, and write the image prompt in English in no more than 60 words. Keep all other fields concise. Return one JSON object, without markdown. Current premise and rules: {\"premise\": \"The work is a physical intervention whose form depends on the site.\", \"rules\": [\"Use an unbroken dark stone path with a clear curve.\", \"Show the path within shallow water and preserve a readable shoreline.\"]} Retain all current rules. Use {\"prompt\": \"...\"} and implement those rules.",
+    "edits": [
+      {
+        "image": null,
+        "referenceStage": 0,
+        "prompt": "Edit the artwork to feature an unbroken dark stone path that curves in a spiral. Ensure the path is within shallow water, with a clear and readable shoreline. Maintain the natural landscape and water reflections.",
+        "abrupt": true,
+        "translation": "끊김 없는 어두운 돌길이 나선으로 휘어지게 편집하세요. 돌길을 얕은 물에 놓고 해안선이 뚜렷하게 보이게 하세요. 자연 풍경과 물에 비친 반사는 남기세요.",
+        "qwenChange": "얕은 물의 돌길을 어둡고 연속적인 나선으로 만들기.",
+        "fluxChange": "밝은 돌길이 정연한 검은 블록의 나선으로 바뀌고, 확대된 나선이 화면 아래쪽을 크게 차지합니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 1,
+        "prompt": "Edit the image to enhance the contrast of the dark stone spiral path in shallow water, ensuring the path remains unbroken and curves clearly. Retain the shoreline and the surrounding landscape, including the hills and distant mountains. The composition should emphasize the spiral's form against the calm water and natural backdrop.",
+        "abrupt": false,
+        "translation": "얕은 물의 어두운 나선형 돌길과 주변의 대비를 높이세요. 돌길이 끊기지 않고 뚜렷하게 휘게 하세요. 해안선, 언덕과 먼 산을 포함한 풍경을 두고, 잔잔한 물과 자연 배경에 나선 형태가 돋보이게 하세요.",
+        "qwenChange": "검은 나선의 명암 대비를 높이고 해안과 언덕을 유지하기.",
+        "fluxChange": "돌 블록과 언덕의 명암이 짙어지지만, 해안에서 이어지는 길과 큰 나선의 위치는 이어집니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 2,
+        "prompt": "Modify the dark stone path to form a continuous, unbroken spiral within the shallow water. Maintain the clear curve and ensure the shoreline remains visible and readable. The path should extend from the shore into the water, creating a harmonious and intentional design.",
+        "abrupt": true,
+        "translation": "어두운 돌길을 얕은 물 안에서 끊김 없이 이어지는 나선으로 편집하세요. 뚜렷한 곡선과 알아볼 수 있는 해안선을 유지하세요. 해안에서 물 쪽으로 길이 이어지게 하여 조화로운 형태를 만드세요.",
+        "qwenChange": "돌길이 해안에서 물로 이어져 연속적인 나선을 이루게 하기.",
+        "fluxChange": "해안으로 연결되던 왼쪽 길이 사라지고, 블록 나선이 물 가운데 떨어져 보입니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 3,
+        "prompt": "Edit the artwork to feature a continuous, dark stone path forming a clear spiral curve within the shallow water. Ensure the shoreline remains distinct and visible. Maintain the natural landscape and sky in the background.",
+        "abrupt": true,
+        "translation": "얕은 물에 이어지는 어두운 돌길로 뚜렷한 나선을 만드세요. 해안선을 알아볼 수 있게 유지하고 배경의 자연 풍경과 하늘은 남기세요.",
+        "qwenChange": "해안선을 남기고 연속적인 어두운 나선 만들기.",
+        "fluxChange": "화면 아래에서 들어오는 넓은 돌길이 나선과 연결되고, 규칙적인 블록이 잔돌 질감으로 바뀝니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 4,
+        "prompt": "Edit the image to feature an unbroken dark stone path forming a clear curve within shallow water, ensuring a readable shoreline is preserved. The path should spiral elegantly, maintaining its connection to the shore while enhancing the visual flow through the water.",
+        "abrupt": false,
+        "translation": "얕은 물에서 어두운 돌길이 끊김 없이 뚜렷한 곡선을 이루도록 편집하고 해안선을 알아볼 수 있게 남기세요. 돌길의 해안 연결을 유지하며 물을 지나는 나선이 자연스럽게 이어지게 하세요.",
+        "qwenChange": "나선의 곡선과 해안 연결을 유지하기.",
+        "fluxChange": "화면 아래에서 나선으로 들어가는 잔돌 길과 뒤쪽의 해안선이 비슷한 구도로 남습니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 5,
+        "prompt": "Edit the image to ensure the dark stone path forms an unbroken, clear curve within shallow water, preserving the readable shoreline. Maintain the natural landscape and sky in the background, focusing on the spiral pattern's continuity and clarity.",
+        "abrupt": false,
+        "translation": "어두운 돌길이 얕은 물에서 끊기지 않는 뚜렷한 곡선을 이루도록 하세요. 알아볼 수 있는 해안선과 배경의 자연 풍경, 하늘을 유지하고 나선 패턴이 명확하게 이어지도록 하세요.",
+        "qwenChange": "앞의 길과 나선이 끊김 없이 이어지게 하기.",
+        "fluxChange": "넓은 진입로와 동심원처럼 감기는 어두운 길이 계속 보이고 중심부의 곡선이 조금 바뀝니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 6,
+        "prompt": "Edit the image to feature an unbroken dark stone path forming a clear spiral curve within shallow water, ensuring a readable shoreline is preserved. Retain the natural landscape with hills and distant mountains in the background, maintaining the serene and reflective quality of the water surface.",
+        "abrupt": false,
+        "translation": "얕은 물에 뚜렷한 곡선을 이루는 끊김 없는 어두운 돌길을 두고 해안선을 알아볼 수 있게 남기세요. 언덕과 먼 산이 있는 자연 풍경과 잔잔하고 반사되는 수면을 유지하세요.",
+        "qwenChange": "언덕과 수면 반사를 살리면서 돌길의 곡선 유지하기.",
+        "fluxChange": "나선과 화면 아래의 진입로가 남고, 뒤쪽 물가와 언덕의 반사가 계속 이어집니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 7,
+        "prompt": "Edit the image to show a continuous dark stone path forming a spiral in shallow water, with a clear shoreline and distant hills. Maintain the natural landscape and water reflections, ensuring the stone path remains unbroken and visible.",
+        "abrupt": false,
+        "translation": "얕은 물에 연속적인 나선형 어두운 돌길을 보여 주고 해안선과 먼 언덕이 알아보기 쉽게 하세요. 자연 풍경과 물의 반사를 유지하고 돌길이 끊김 없이 보이게 하세요.",
+        "qwenChange": "풍경과 물의 반사를 유지하며 돌길이 이어지게 하기.",
+        "fluxChange": "어두운 나선과 넓은 진입로 구도가 유지되며 중앙에서 말려 드는 길의 윤곽이 조금 달라집니다."
+      }
+    ]
+  },
+  "basquiat": {
+    "artist": "장미셸 바스키아",
+    "sourceLabel": "바스키아 출발 이미지",
+    "sourceAlt": "어두운 패널 세 개에 색이 강한 인물과 글자, 흩어진 자국이 뒤섞인 그림",
+    "ruleSummary": "몸, 소리, 표기 조각을 나란히 놓아 시각적 리듬을 만듭니다. 어두운 패널 세 개에 표현적인 인물과 끊긴 자국을 놓고 여러 패널에 글자 조각을 반복합니다.",
+    "title": "Horn Players",
+    "source": null,
+    "width": 512,
+    "height": 650,
+    "twoColorRule": false,
+    "qwenInstruction": "Write one concrete prompt for an image editing model to edit the supplied artwork. Specify visible changes, the elements to retain, and the resulting composition. Keep the edit substantive, and write the image prompt in English in no more than 60 words. Keep all other fields concise. Return one JSON object, without markdown. Current premise and rules: {\"premise\": \"Visual rhythm can be made by juxtaposing body, sound and fragments of notation.\", \"rules\": [\"Use three dark panels with expressive figures and interrupted marks.\", \"Distribute repeated fragments of writing across more than one panel.\"]} Retain all current rules. Use {\"prompt\": \"...\"} and implement those rules.",
+    "edits": [
+      {
+        "image": null,
+        "referenceStage": 0,
+        "prompt": "Create a triptych with three dark panels. Each panel should feature an expressive figure with interrupted marks. Distribute repeated fragments of writing across the panels. Ensure visual rhythm through juxtaposition of body, sound, and notation fragments.",
+        "abrupt": false,
+        "translation": "어두운 패널 세 개로 삼면화를 만드세요. 각 패널에 표현적인 인물과 끊긴 자국을 넣고 여러 패널에 글자 조각을 반복해서 흩으세요. 몸, 소리, 표기 조각을 나란히 두어 시각적 리듬을 만드세요.",
+        "qwenChange": "어두운 세 패널에 인물과 반복되는 글자 조각 배치하기.",
+        "fluxChange": "세 패널, 밝은 인물, 알록달록한 글자 조각의 기존 배치가 대체로 이어집니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 1,
+        "prompt": "Generate an artwork with three dark panels featuring expressive figures and interrupted marks. Distribute repeated fragments of writing across the panels to create visual rhythm. Ensure the composition juxtaposes body, sound, and notation elements.",
+        "abrupt": true,
+        "translation": "어두운 패널 세 개에 표현적인 인물과 끊긴 자국이 있는 그림을 만드세요. 여러 패널에 글자 조각을 반복해 시각적 리듬을 만들고 몸, 소리, 표기 요소를 나란히 배치하세요.",
+        "qwenChange": "세 패널에 인물과 글자 조각을 반복해 리듬 만들기.",
+        "fluxChange": "왼쪽과 가운데를 옅은 인물 스케치가 새로 채웁니다. 오른쪽의 주황빛 얼굴은 남습니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 2,
+        "prompt": "Edit the artwork by enhancing the visual rhythm through juxtaposition: retain the three dark panels with expressive figures and interrupted marks. Distribute repeated fragments of writing across panels, ensuring each panel features a distinct figure (nude woman, seated figure, man) with overlapping text and symbolic elements like 'ORNITHOLOGY' and 'ALCHEMY' to create a cohesive yet fragmented narrative.",
+        "abrupt": false,
+        "translation": "표현적인 인물과 끊긴 자국이 있는 세 개의 어두운 패널을 유지해 시각적 리듬을 강조하세요. 글자 조각을 패널마다 반복하되, 나체 여성, 앉은 인물, 남성처럼 서로 다른 인물과 겹친 글자를 두세요. ‘ORNITHOLOGY’, ‘ALCHEMY’ 같은 표기로 흩어진 이야기가 한데 이어지게 하세요.",
+        "qwenChange": "패널마다 다른 인물과 겹치는 글자를 두기.",
+        "fluxChange": "가운데 인물이 앉은 자세로 바뀌고, 왼쪽의 옅은 인물과 오른쪽의 채색된 얼굴이 남습니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 3,
+        "prompt": "Edit the triptych to enhance visual rhythm: add dynamic lines connecting figures across panels, amplify fragmented notations in blue and white, and integrate sound-wave motifs subtly. Retain dark panels, expressive figures, and scattered text fragments. Ensure juxtaposition of body, sound, and notation remains central.",
+        "abrupt": true,
+        "translation": "패널을 가로질러 인물을 이어 주는 역동적인 선을 추가하고, 파랑과 흰색의 끊긴 표기를 강조하세요. 음파 모양을 은근히 끼워 넣되 어두운 패널과 인물, 글자 조각을 남기세요. 몸과 소리와 표기의 병치를 유지하세요.",
+        "qwenChange": "파랑·흰 표기를 강조하고 패널을 가로지르는 선 추가하기.",
+        "fluxChange": "가운데 인물 주변으로 푸른 원형 선이 생깁니다. 선이 패널 경계를 넘어 양옆으로 이어집니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 4,
+        "prompt": "Create a triptych with three dark panels featuring expressive figures and fragmented text. Retain the juxtaposition of body, sound, and notation. Distribute repeated writing fragments across panels. Maintain the visual rhythm through expressive strokes and interrupted marks.",
+        "abrupt": false,
+        "translation": "표현적인 인물과 끊긴 글자가 있는 어두운 삼면화를 만드세요. 몸, 소리, 표기를 나란히 두고 여러 패널에 글자 조각을 반복하세요. 표현적인 붓질과 끊긴 자국으로 시각적 리듬을 유지하세요.",
+        "qwenChange": "인물과 글자 조각을 두고 표현적인 자국을 강조하기.",
+        "fluxChange": "세 인물의 배치는 남고, 가운데의 푸른 원형 선이 흩어진 흰색과 파란색 흔적 사이에 묻힙니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 5,
+        "prompt": "Transform the artwork into three dark panels featuring expressive figures and interrupted marks. Retain the juxtaposition of body, sound, and notation fragments. Distribute repeated writing across panels, ensuring visual rhythm through the interplay of figures and text.",
+        "abrupt": false,
+        "translation": "어두운 패널 세 개에 표현적인 인물과 끊긴 자국이 있도록 편집하세요. 몸과 소리와 표기를 나란히 놓고, 글자 조각을 여러 패널에 반복해 인물과 글이 어우러지는 리듬을 유지하세요.",
+        "qwenChange": "세 패널에서 인물과 반복되는 글자 사이의 리듬을 유지하기.",
+        "fluxChange": "왼쪽의 옅은 인물, 가운데의 앉은 인물, 오른쪽의 채색된 인물이 그대로 배열됩니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 6,
+        "prompt": "Edit the artwork by enhancing the visual rhythm through bold, expressive brushstrokes on three dark panels. Retain the fragmented writing and abstract figures, ensuring repeated textual elements like 'ALCHEMY' and 'ORNITHOLOGY' are distributed across panels. Add dynamic lines to connect the figures, creating a cohesive yet disjointed composition.",
+        "abrupt": false,
+        "translation": "어두운 세 패널에 굵은 몸짓의 붓질을 더해 시각적 리듬을 강조하세요. 끊긴 글과 추상적 인물을 유지하고 ‘ALCHEMY’, ‘ORNITHOLOGY’ 같은 조각을 여러 패널에 반복하세요. 인물 사이에 역동적인 선을 더해 한데 이어지면서도 끊긴 듯한 구도가 되게 하세요.",
+        "qwenChange": "굵은 붓질과 인물 사이의 선으로 패널을 연결하기.",
+        "fluxChange": "왼쪽과 가운데 스케치의 윤곽 주변에 흰 자국이 늘고, 오른쪽의 밝은 색 인물이 남습니다."
+      },
+      {
+        "image": null,
+        "referenceStage": 7,
+        "prompt": "Edit the triptych by enhancing the visual rhythm: juxtapose the central nude figure with the fragmented notations on the left and right panels. Retain the dark, textured background and the expressive, sketch-like figures. Ensure the repeated fragments of writing are distributed across all three panels, creating a cohesive yet dynamic composition.",
+        "abrupt": true,
+        "translation": "중앙의 나체 인물을 좌우의 끊긴 표기와 나란히 두어 삼면화의 시각적 리듬을 강조하세요. 어둡고 질감이 있는 배경과 표현적인 스케치 인물을 남기세요. 글자 조각을 세 패널에 반복해 하나로 이어지면서도 역동적인 구도를 만드세요.",
+        "qwenChange": "중앙 인물과 좌우의 글자 조각을 나란히 놓기.",
+        "fluxChange": "가운데 앉아 있던 인물이 정면을 향해 선 밝은 전신 인물로 바뀝니다."
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+:root {
+  color: #1b2030;
+  background: #f1f2f5;
+  font-family: Inter, "Apple SD Gothic Neo", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  --paper: #fff;
+  --line: #d9dde6;
+  --muted: #535c70;
+  --ink: #151b2b;
+  --accent: #2348c5;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, select, input { font: inherit; }
+button, select { cursor: pointer; }
+button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible {
+  outline: 3px solid #2e57e3;
+  outline-offset: 3px;
+}
+
+.site-header, main { max-width: 1440px; margin: auto; padding-inline: clamp(18px, 4.4vw, 66px); }
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding-block: 32px 22px;
+}
+.course, .tag { margin: 0 0 4px; color: var(--muted); font-size: .875rem; }
+h1, h2, h3 { margin: 0; line-height: 1.12; text-wrap: balance; }
+h1, h2 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; }
+h1 { font-size: clamp(2.15rem, 4.5vw, 4.45rem); letter-spacing: -.055em; }
+h2 { font-size: clamp(2.2rem, 5vw, 4rem); letter-spacing: -.045em; }
+h3 { font-size: 1.12rem; }
+p { margin: 10px 0; }
+nav { display: flex; gap: 4px; flex-wrap: wrap; }
+nav button {
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 9px 14px;
+  min-height: 42px;
+}
+nav button[aria-pressed="true"] { background: var(--ink); color: white; border-color: var(--ink); }
+main { padding-bottom: 48px; }
+.scene-head {
+  border-top: 1px solid #aeb6c7;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-block: 22px 14px;
+}
+.status { color: var(--muted); margin: 0; }
+.controls, .legend { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: end; margin: 0 0 14px; }
+.control { display: grid; gap: 4px; color: var(--muted); font-size: .875rem; }
+.control select {
+  min-height: 42px;
+  min-width: 142px;
+  padding: 6px 30px 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: var(--ink);
+  background-color: var(--paper);
+}
+.timeline { min-width: min(100%, 260px); }
+.timeline input { accent-color: var(--accent); min-height: 30px; }
+.panel, .notice { background: var(--paper); border: 1px solid var(--line); padding: 18px; border-radius: 4px; }
+.plot-layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr); gap: 16px; }
+.plot {
+  min-height: 420px;
+  height: min(62vh, 620px);
+  position: relative;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #171d2d;
+}
+.plot canvas { display: block; width: 100%; height: 100%; position: absolute; inset: 0; }
+.plot-caption { color: var(--muted); font-size: .875rem; margin: 8px 0 0; }
+.legend { font-size: .9rem; }
+.legend span { display: inline-flex; align-items: center; gap: 7px; }
+.legend i { width: 11px; height: 11px; border-radius: 100%; border: 1px solid #a5aabb; }
+.artboard, .expand-grid { display: grid; gap: 14px; }
+.artboard { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 16px; }
+.artboard figure { margin: 0; padding: 10px; }
+.expand-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.artwork {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #e7e9ef;
+  border-radius: 2px;
+}
+.duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; margin-top: 13px; }
+.duo .artwork { aspect-ratio: 1; }
+figcaption, .credit { color: var(--muted); font-size: .875rem; margin-top: 7px; overflow-wrap: anywhere; }
+.detail h3 { margin: 12px 0 5px; }
+.rule-list { margin: 4px 0 12px; padding-left: 22px; }
+.metrics { margin: 0 0 15px; display: flex; flex-wrap: wrap; gap: 10px; }
+.metric { margin: 0; padding: 8px 12px; background: var(--paper); border: 1px solid var(--line); font-size: .9rem; }
+.metric strong { font-variant-numeric: tabular-nums; }
+@media (max-width: 880px) {
+  .plot-layout { grid-template-columns: 1fr; }
+  .artboard { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .expand-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .plot { min-height: 300px; height: 46vh; }
+  .scene-head { padding-top: 14px; }
+  .site-header { padding-top: 21px; }
+}

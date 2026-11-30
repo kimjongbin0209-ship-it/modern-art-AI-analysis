@@ -53,6 +53,24 @@
 - 단계별로 Qwen이 지시한 변화와 눈으로 확인한 결과를 함께 볼 수 있게 했다. 출발 작품 여덟 점은 같은 화면에서 고른다. 파란 점은 직전 이미지 대비 큰 변화, 붉은 마름모는 로스코의 두 색면 규칙에서 벗어난 단계를 뜻한다.
 - 이번 대화에서 사용자는 면담 화면의 비교 방식과 표시할 정보를 정했다. HTML 구현, 프롬프트 번역, 이미지 관찰 메모 정리에는 Codex의 도움을 받았다.
 
+## 코드와 실행 경로
+
+- `geometry/__main__.py`에서 입력 검증, 생성, 분석, 전시 명령을 선택한다. `geometry/experiments.py`의 `experiment_three`가 참조 이미지와 편집 규칙을 단계별로 전달한다. `geometry/models.py`에서 Qwen과 FLUX를 불러와 실행한다.
+- `slider/view.html`에는 슬라이더의 HTML, CSS, JavaScript가 있다. `slider/annotations.json`에는 작품 8점의 규칙, 영어 프롬프트, 한국어 번역, 결과 관찰과 표시가 들어 있다. `slider/build.py`는 배포용 HTML의 이미지를 이 소스와 합쳐 새 오프라인 파일을 만든다.
+- `requirements-analysis.txt`와 `requirements-gpu.txt`에 작업용 의존성이 있다. 실제 실행에 사용한 버전과 모델 체크포인트는 원래 작업 폴더의 `runs/exp3-flux/run.json`에서 확인한다.
+
+GitHub에서 체크아웃한 폴더에서 화면을 다시 빌드한다.
+
+```sh
+python3 slider/build.py rothko-slider.html /tmp/slider-preview.html
+```
+
+실험 입력을 확인할 때는 의존성을 설치한 환경에서 `--inputs`에 원래 데이터 폴더를 지정한다.
+
+```sh
+python3 -m geometry --inputs /path/to/inputs validate exp3
+```
+
 ## 실행 근거
 
 원래 작업 폴더의 경로다.
