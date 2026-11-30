@@ -46,6 +46,8 @@
       line-height: 1.2;
     }
 
+    .series-question { margin: .35rem 0 0; color: var(--muted); word-break: keep-all; }
+
     .comparison {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -259,6 +261,51 @@
     h2 { margin: 0 0 .55rem; font-size: 1.125rem; line-height: 1.35; }
     h3 { margin: 0 0 .2rem; font-size: .875rem; color: var(--muted); }
     .info-panel p { margin: 0; overflow-wrap: anywhere; }
+    .final-reading {
+      margin-top: 1rem;
+      padding: clamp(.85rem, 1.45vw, 1.25rem);
+      border-top: 2px solid var(--accent);
+      word-break: keep-all;
+    }
+
+    .reading-heading {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: .25rem 1rem;
+      margin-bottom: .75rem;
+      padding-bottom: .55rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .reading-heading h2 { margin: 0; }
+    .reading-period { color: var(--accent); font-size: .875rem; font-weight: 650; }
+    .reading-columns {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+      gap: .7rem 1.25rem;
+    }
+
+    .reading-sources {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .15rem .85rem;
+      margin: .35rem 0 0;
+      padding: 0;
+      list-style: none;
+      font-size: .875rem;
+    }
+
+    .reading-sources a { color: var(--jump); text-underline-offset: .15em; }
+    .final-reading .reading-question {
+      margin-top: .8rem;
+      padding: .5rem .65rem;
+      border-inline-start: 2px solid var(--accent);
+      background: #f6f6f3;
+    }
+
+    .reading-question strong { margin-inline-end: .35rem; }
     .language + .language { margin-top: .65rem; }
     .reference {
       display: grid;
@@ -320,7 +367,7 @@
     }
 
     @media (max-width: 720px) {
-      .changes, .exchange, .flow { grid-template-columns: 1fr; }
+      .changes, .exchange, .flow, .reading-columns { grid-template-columns: 1fr; }
       .flow li:not(:last-child)::after {
         content: "↓";
         inset-inline: 0;
@@ -354,6 +401,12 @@
       const changeCaption = document.getElementById("change-caption");
       const qwenChange = document.getElementById("qwen-change");
       const fluxChange = document.getElementById("flux-change");
+      const finalReading = document.getElementById("final-reading");
+      const readingPeriod = document.getElementById("reading-period");
+      const readingContext = document.getElementById("reading-context");
+      const readingInterpretation = document.getElementById("reading-interpretation");
+      const readingQuestion = document.getElementById("reading-question");
+      const readingSources = document.getElementById("reading-sources");
       const qwenPrompt = document.getElementById("qwen-prompt");
       const qwenTranslation = document.getElementById("qwen-translation");
       const qwenInstruction = document.getElementById("qwen-instruction");
@@ -395,6 +448,7 @@
           : "직전 이미지를 참조해 편집";
         fieldStatus.toggleAttribute("data-departure", departure);
         changeCaption.hidden = !edit.abrupt;
+        finalReading.hidden = stage !== work.edits.length || !work.finalReading;
         qwenChange.textContent = edit.qwenChange;
         fluxChange.textContent = edit.fluxChange;
         qwenPrompt.textContent = edit.prompt;
@@ -422,6 +476,22 @@
         stageLegend.hidden = !work.twoColorRule;
         slider.max = work.edits.length;
         slider.valueAsNumber = 1;
+
+        const reading = work.finalReading;
+        if (reading) {
+          readingPeriod.textContent = reading.period;
+          readingContext.textContent = reading.context;
+          readingInterpretation.textContent = reading.interpretation;
+          readingQuestion.textContent = reading.question;
+          readingSources.replaceChildren(...reading.sources.map(({ label, url }) => {
+            const item = document.createElement("li");
+            const link = document.createElement("a");
+            link.href = url;
+            link.textContent = label;
+            item.append(link);
+            return item;
+          }));
+        }
 
         const buttons = work.edits.map((edit, index) => {
           const stage = index + 1;
@@ -469,6 +539,7 @@
     <header class="viewer-header">
       <div>
         <h1>한 그림을 여덟 번 편집하기</h1>
+        <p class="series-question">같은 규칙을 주고 한 그림을 계속 고치면 무엇이 남을까?</p>
         <label class="work-picker" for="work-select">
           작품
           <select id="work-select">
@@ -496,7 +567,7 @@
         <div class="timeline">
           <button id="previous" type="button" disabled>이전</button>
           <div class="slider-track">
-            <input id="stage" type="range" min="1" max="8" step="1" value="1" aria-controls="selected-image qwen-reference qwen-change flux-change qwen-prompt qwen-translation">
+            <input id="stage" type="range" min="1" max="8" step="1" value="1" aria-controls="selected-image final-reading qwen-reference qwen-change flux-change qwen-prompt qwen-translation">
             <div class="stage-stops" id="stage-stops" role="group" aria-label="번호로 편집 단계 선택"></div>
           </div>
           <button id="next" type="button">다음</button>
@@ -525,6 +596,25 @@
           <span class="change-caption" id="change-caption" hidden>직전 이미지 대비 큰 변화</span>
         </figcaption>
       </figure>
+    </section>
+
+    <section class="info-panel final-reading" id="final-reading" aria-labelledby="reading-title" hidden>
+      <header class="reading-heading">
+        <h2 id="reading-title">8차 감상 노트</h2>
+        <p class="reading-period" id="reading-period"></p>
+      </header>
+      <div class="reading-columns">
+        <div>
+          <h3>시대와 출발 작품</h3>
+          <p id="reading-context"></p>
+          <ul class="reading-sources" id="reading-sources" role="list"></ul>
+        </div>
+        <div>
+          <h3>8차 이미지에서 읽는 것</h3>
+          <p id="reading-interpretation"></p>
+        </div>
+      </div>
+      <p class="reading-question"><strong>관람 질문</strong> <span id="reading-question"></span></p>
     </section>
 
     <dl class="changes" aria-label="이번 단계의 변화">
@@ -591,11 +681,11 @@
           <span>다음 단계의 참조 이미지로 사용</span>
         </li>
       </ol>
-      <p class="workflow-note">두 공개 모델의 가중치를 그대로 사용하고, 참조 이미지를 바꿔 이 과정을 여덟 번 반복했습니다.</p>
+      <p class="workflow-note">제작팀은 출발 작품과 반복 조건을 정하고, 관객이 출발 이미지와 중간 결과를 비교할 수 있게 화면을 구성했습니다. 두 공개 모델의 가중치를 그대로 사용해 이 과정을 여덟 번 반복했습니다.</p>
     </section>
   </main>
 
-  <!-- The original PNGs and recorded prompts are embedded for offline use. -->
+  <!-- Lossless artwork images, recorded prompts, and reading notes are embedded for offline use. -->
   <script id="artwork-data" type="application/json">
 __ARTWORK_DATA__
   </script>

@@ -46,6 +46,8 @@
       line-height: 1.2;
     }
 
+    .series-question { margin: .35rem 0 0; color: var(--muted); word-break: keep-all; }
+
     .comparison {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -259,6 +261,51 @@
     h2 { margin: 0 0 .55rem; font-size: 1.125rem; line-height: 1.35; }
     h3 { margin: 0 0 .2rem; font-size: .875rem; color: var(--muted); }
     .info-panel p { margin: 0; overflow-wrap: anywhere; }
+    .final-reading {
+      margin-top: 1rem;
+      padding: clamp(.85rem, 1.45vw, 1.25rem);
+      border-top: 2px solid var(--accent);
+      word-break: keep-all;
+    }
+
+    .reading-heading {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: .25rem 1rem;
+      margin-bottom: .75rem;
+      padding-bottom: .55rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .reading-heading h2 { margin: 0; }
+    .reading-period { color: var(--accent); font-size: .875rem; font-weight: 650; }
+    .reading-columns {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+      gap: .7rem 1.25rem;
+    }
+
+    .reading-sources {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .15rem .85rem;
+      margin: .35rem 0 0;
+      padding: 0;
+      list-style: none;
+      font-size: .875rem;
+    }
+
+    .reading-sources a { color: var(--jump); text-underline-offset: .15em; }
+    .final-reading .reading-question {
+      margin-top: .8rem;
+      padding: .5rem .65rem;
+      border-inline-start: 2px solid var(--accent);
+      background: #f6f6f3;
+    }
+
+    .reading-question strong { margin-inline-end: .35rem; }
     .language + .language { margin-top: .65rem; }
     .reference {
       display: grid;
@@ -320,7 +367,7 @@
     }
 
     @media (max-width: 720px) {
-      .changes, .exchange, .flow { grid-template-columns: 1fr; }
+      .changes, .exchange, .flow, .reading-columns { grid-template-columns: 1fr; }
       .flow li:not(:last-child)::after {
         content: "↓";
         inset-inline: 0;
@@ -354,6 +401,12 @@
       const changeCaption = document.getElementById("change-caption");
       const qwenChange = document.getElementById("qwen-change");
       const fluxChange = document.getElementById("flux-change");
+      const finalReading = document.getElementById("final-reading");
+      const readingPeriod = document.getElementById("reading-period");
+      const readingContext = document.getElementById("reading-context");
+      const readingInterpretation = document.getElementById("reading-interpretation");
+      const readingQuestion = document.getElementById("reading-question");
+      const readingSources = document.getElementById("reading-sources");
       const qwenPrompt = document.getElementById("qwen-prompt");
       const qwenTranslation = document.getElementById("qwen-translation");
       const qwenInstruction = document.getElementById("qwen-instruction");
@@ -395,6 +448,7 @@
           : "직전 이미지를 참조해 편집";
         fieldStatus.toggleAttribute("data-departure", departure);
         changeCaption.hidden = !edit.abrupt;
+        finalReading.hidden = stage !== work.edits.length || !work.finalReading;
         qwenChange.textContent = edit.qwenChange;
         fluxChange.textContent = edit.fluxChange;
         qwenPrompt.textContent = edit.prompt;
@@ -422,6 +476,22 @@
         stageLegend.hidden = !work.twoColorRule;
         slider.max = work.edits.length;
         slider.valueAsNumber = 1;
+
+        const reading = work.finalReading;
+        if (reading) {
+          readingPeriod.textContent = reading.period;
+          readingContext.textContent = reading.context;
+          readingInterpretation.textContent = reading.interpretation;
+          readingQuestion.textContent = reading.question;
+          readingSources.replaceChildren(...reading.sources.map(({ label, url }) => {
+            const item = document.createElement("li");
+            const link = document.createElement("a");
+            link.href = url;
+            link.textContent = label;
+            item.append(link);
+            return item;
+          }));
+        }
 
         const buttons = work.edits.map((edit, index) => {
           const stage = index + 1;
@@ -469,6 +539,7 @@
     <header class="viewer-header">
       <div>
         <h1>한 그림을 여덟 번 편집하기</h1>
+        <p class="series-question">같은 규칙을 주고 한 그림을 계속 고치면 무엇이 남을까?</p>
         <label class="work-picker" for="work-select">
           작품
           <select id="work-select">
@@ -496,7 +567,7 @@
         <div class="timeline">
           <button id="previous" type="button" disabled>이전</button>
           <div class="slider-track">
-            <input id="stage" type="range" min="1" max="8" step="1" value="1" aria-controls="selected-image qwen-reference qwen-change flux-change qwen-prompt qwen-translation">
+            <input id="stage" type="range" min="1" max="8" step="1" value="1" aria-controls="selected-image final-reading qwen-reference qwen-change flux-change qwen-prompt qwen-translation">
             <div class="stage-stops" id="stage-stops" role="group" aria-label="번호로 편집 단계 선택"></div>
           </div>
           <button id="next" type="button">다음</button>
@@ -525,6 +596,25 @@
           <span class="change-caption" id="change-caption" hidden>직전 이미지 대비 큰 변화</span>
         </figcaption>
       </figure>
+    </section>
+
+    <section class="info-panel final-reading" id="final-reading" aria-labelledby="reading-title" hidden>
+      <header class="reading-heading">
+        <h2 id="reading-title">8차 감상 노트</h2>
+        <p class="reading-period" id="reading-period"></p>
+      </header>
+      <div class="reading-columns">
+        <div>
+          <h3>시대와 출발 작품</h3>
+          <p id="reading-context"></p>
+          <ul class="reading-sources" id="reading-sources" role="list"></ul>
+        </div>
+        <div>
+          <h3>8차 이미지에서 읽는 것</h3>
+          <p id="reading-interpretation"></p>
+        </div>
+      </div>
+      <p class="reading-question"><strong>관람 질문</strong> <span id="reading-question"></span></p>
     </section>
 
     <dl class="changes" aria-label="이번 단계의 변화">
@@ -591,11 +681,11 @@
           <span>다음 단계의 참조 이미지로 사용</span>
         </li>
       </ol>
-      <p class="workflow-note">두 공개 모델의 가중치를 그대로 사용하고, 참조 이미지를 바꿔 이 과정을 여덟 번 반복했습니다.</p>
+      <p class="workflow-note">제작팀은 출발 작품과 반복 조건을 정하고, 관객이 출발 이미지와 중간 결과를 비교할 수 있게 화면을 구성했습니다. 두 공개 모델의 가중치를 그대로 사용해 이 과정을 여덟 번 반복했습니다.</p>
     </section>
   </main>
 
-  <!-- The original PNGs and recorded prompts are embedded for offline use. -->
+  <!-- Lossless artwork images, recorded prompts, and reading notes are embedded for offline use. -->
   <script id="artwork-data" type="application/json">
 {
   "rothko": {
@@ -690,7 +780,19 @@
         "fluxChange": "청록·자홍·분홍의 넓은 세로 띠 세 개가 보이고, 연보라는 얇은 가장자리에 남습니다.",
         "colorFields": 3
       }
-    ]
+    ],
+    "finalReading": {
+      "period": "1956 · 뉴욕 색면회화",
+      "context": "《Orange and Yellow》에서는 위아래의 큰 색면이 부드러운 경계로 만납니다. 로스코가 얇게 겹친 물감층은 색이 화면에서 빛나는 듯한 효과를 냈고, 보는 이의 눈을 한 색에서 다음 색으로 이끌었습니다.",
+      "interpretation": "8차 화면에서는 청록·자홍·분홍의 세로 띠 세 개가 나란히 놓입니다. 매 단계 입력한 규칙은 두 색면이었습니다. Qwen이 8차에 쓴 지시는 네 번째 면을 더하는 것이었고, FLUX 화면에서는 자홍이 중앙을 차지하며 연보라는 얇은 가장자리에 남습니다. 수와 방향이 바뀐 뒤에도 색의 경계와 서로의 관계를 보는 일이 화면의 중심에 있습니다.",
+      "question": "출발 이미지와 8차에서 각각 어느 색이 가장 먼저 다가오는 것처럼 보이나요?",
+      "sources": [
+        {
+          "label": "버펄로 AKG 작품 해설",
+          "url": "https://buffaloakg.org/artworks/k19568-orange-and-yellow"
+        }
+      ]
+    }
   },
   "lichtenstein": {
     "artist": "로이 리히텐슈타인",
@@ -776,7 +878,19 @@
         "qwenChange": "빨간 수건을 파랑으로 바꾸고 욕조, 타일, 창밖 풍경을 유지하기.",
         "fluxChange": "수건이 파란색으로 바뀌고 욕조와 야경이 보이는 창이 남습니다."
       }
-    ]
+    ],
+    "finalReading": {
+      "period": "1963 · 미국 팝아트",
+      "context": "리히텐슈타인은 토니 아브루초가 그린 로맨스 만화에서 한 장면을 잘라내고 대사와 구도를 바꿨습니다. 굵은 윤곽과 상업 인쇄의 망점까지 확대해 회화의 일부로 삼았습니다.",
+      "interpretation": "6차의 Qwen 지시에서 파도 속 인물은 욕조에 있는 인물로 옮겨갑니다. 8차에 남은 파란 수건과 비 내리는 창은 그 장면을 이어 주고, 검은 윤곽과 망점은 원작의 만화 형식을 알아보게 합니다. 원작에서도 잘라내고 다시 배치한 선택이 이야기를 바꿨듯, 이 편집 과정에서도 장면을 고르는 지시가 같은 형식에 다른 이야기를 붙입니다.",
+      "question": "같은 만화 형식을 알아보면서도 인물의 상황이 달라졌다고 느끼게 하는 단서는 무엇인가요?",
+      "sources": [
+        {
+          "label": "MoMA 작품 해설",
+          "url": "https://www.moma.org/collection/works/80249"
+        }
+      ]
+    }
   },
   "pollock": {
     "artist": "잭슨 폴록",
@@ -862,7 +976,19 @@
         "qwenChange": "기존 복잡한 패턴을 유지하며 물감 흘림을 더하기.",
         "fluxChange": "전보다 검은 방울의 윤곽이 옅어지고 회갈색 자국이 화면 전체에 더 고르게 이어집니다."
       }
-    ]
+    ],
+    "finalReading": {
+      "period": "1950 · 뉴욕 추상표현주의",
+      "context": "폴록은 바닥에 펼친 캔버스 주위를 움직이며 물감을 흘리고 튀겼습니다. 《One: Number 31, 1950》의 겹치는 자국은 화면 전체에 걸쳐 몸짓의 속도와 방향을 읽게 합니다.",
+      "interpretation": "8차의 회갈색 선은 화면을 채우고 아래로 길게 내려옵니다. Qwen은 기존의 얽힌 무늬를 살린 채 물감 흘림을 더하자고 했고, FLUX는 그 지시를 촘촘하고 어두운 결로 표현했습니다. 출발 작품과 나란히 보면 관객이 어떤 선에서 물감의 속도와 몸의 움직임을 짐작하는지 살펴볼 수 있습니다.",
+      "question": "어느 선을 볼 때 몸이 움직이며 남긴 흔적처럼 느껴지나요?",
+      "sources": [
+        {
+          "label": "MoMA 작품 해설",
+          "url": "https://www.moma.org/collection/works/78386"
+        }
+      ]
+    }
   },
   "fautrier": {
     "artist": "장 포트리에",
@@ -948,7 +1074,23 @@
         "qwenChange": "얼굴 윤곽을 두고 깊은 긁힘과 소용돌이 강조하기.",
         "fluxChange": "얼굴이 그늘에 잠기고, 이마와 뺨을 가로지르는 가는 기하학적 긁힘이 원형 배경 안에 남습니다."
       }
-    ]
+    ],
+    "finalReading": {
+      "period": "1944 · 프랑스 앵포르멜의 초기 맥락",
+      "context": "《Head of Hostage No. 1》이 속한 《인질》 연작은 제2차 세계대전 중 제작됐습니다. 두껍게 쌓인 재료와 그 위에 희미하게 남은 얼굴은 전쟁의 폭력을 읽는 실마리가 되고, 표면의 물질감을 중시한 전후 앵포르멜과 이어집니다.",
+      "interpretation": "8차의 흙빛 소용돌이 안에는 눈과 코, 입이 갖춰진 얼굴이 보이고 이마와 뺨을 가는 긁힘이 가로지릅니다. Qwen은 깊은 긁힘을 더하면서 머리 윤곽은 희미하게 남겨 달라고 했습니다. 결과에서는 얼굴과 두꺼운 표면의 결이 모두 뚜렷해, 출발 작품에서 거의 묻혀 있던 인물의 존재감이 달라집니다.",
+      "question": "얼굴이 더 또렷해지면서 출발 이미지에서 읽었던 인물의 연약함은 어떻게 달라지나요?",
+      "sources": [
+        {
+          "label": "베네치아 비엔날레 작품 기록",
+          "url": "https://asac.labiennale.org/attivita/arti-visive/168428"
+        },
+        {
+          "label": "퐁피두센터 앵포르멜 자료",
+          "url": "https://www.centrepompidou.fr/media/document/8f/6e/8f6ecec931ca2931f1ab87c88110e95e/normal.pdf"
+        }
+      ]
+    }
   },
   "park": {
     "artist": "박서보",
@@ -1034,7 +1176,19 @@
         "qwenChange": "크림색과 짙은 회색의 대비를 높이기.",
         "fluxChange": "전 단계의 촘촘한 조각 구도가 이어지고 크림색 조각과 어두운 구멍의 대비가 선명해 보입니다."
       }
-    ]
+    ],
+    "finalReading": {
+      "period": "1957 · 한국 앵포르멜",
+      "context": "《Painting No. 1》은 한국전쟁 이후 박서보가 거친 표면으로 표현의 방향을 찾던 시기의 작업입니다. 국립현대미술관의 박서보 회고전은 이 작품을 전쟁이 남긴 파괴와 상흔을 다룬 초기 회화로 소개했습니다.",
+      "interpretation": "8차에서는 검은 바탕이 크림색 조각 사이로 드러나고, 위쪽에 푸른 띠와 작은 주황색 자국이 보입니다. Qwen이 요청한 명암 대비와 마모가 FLUX에서 닳고 떨어져 나간 듯한 표면으로 나타납니다. 원작을 옆에 놓으면, 시각적으로 닮은 거친 자국을 관객이 실제 재료의 흔적이나 시대의 경험과 연결하는 과정을 살펴볼 수 있습니다.",
+      "question": "원작의 시대를 알고 보면, 8차의 거친 표면에서 어떤 부분이 새롭게 눈에 들어오나요?",
+      "sources": [
+        {
+          "label": "국립현대미술관 박서보 회고전",
+          "url": "https://www.mmca.go.kr/eng/exhibitions/exhibitionsDetail.do?exhId=201905030001151"
+        }
+      ]
+    }
   },
   "riley": {
     "artist": "브리짓 라일리",
@@ -1120,7 +1274,19 @@
         "qwenChange": "추상적인 곡선과 간격의 리듬 유지하기.",
         "fluxChange": "가는 선이 끊기지 않고, 가운데의 옅은 회색 물결 띠가 여전히 화면을 가로지릅니다."
       }
-    ]
+    ],
+    "finalReading": {
+      "period": "1964 · 옵아트",
+      "context": "라일리는 《Current》에 가는 흑백 곡선을 손으로 그렸습니다. 반복되는 선의 굴곡과 간격을 보면서 관객은 평평한 화면에서도 진동과 깊이를 느낄 수 있습니다.",
+      "interpretation": "8차 이미지에서는 위아래로 이어지는 가는 곡선이 가운데에서 조밀한 회색 띠로 모입니다. Qwen은 사물을 그리지 않는 곡선의 리듬을 유지하라고 했습니다. 슬라이더에 나란히 놓인 두 화면에서 각각 한 줄을 따라 보면, 생성된 선의 배열을 관객의 시선이 다시 움직임으로 읽는 순간을 경험할 수 있습니다.",
+      "question": "위쪽 선에서 가운데 띠로 시선을 옮길 때 움직임이 가장 강하게 느껴지는 곳은 어디인가요?",
+      "sources": [
+        {
+          "label": "MoMA 작품 해설",
+          "url": "https://www.moma.org/collection/works/79998"
+        }
+      ]
+    }
   },
   "smithson": {
     "artist": "로버트 스미스슨",
@@ -1206,7 +1372,19 @@
         "qwenChange": "풍경과 물의 반사를 유지하며 돌길이 이어지게 하기.",
         "fluxChange": "어두운 나선과 넓은 진입로 구도가 유지되며 중앙에서 말려 드는 길의 윤곽이 조금 달라집니다."
       }
-    ]
+    ],
+    "finalReading": {
+      "period": "1970 · 대지미술과 장소특정성",
+      "context": "스미스슨은 그레이트솔트호의 물가에서 현무암과 흙으로 호수에 이어지는 나선을 만들었습니다. 호수의 수위와 염분 같은 현장의 조건은 이 작품이 시간에 따라 다르게 보이는 데 관여합니다.",
+      "interpretation": "3차 화면에서 해안선까지 닿던 연결로가 사라지고, 4차부터 화면 앞쪽에서 나선으로 들어가는 돌길이 생깁니다. 8차에도 이 길과 물, 언덕이 남습니다. 해안과 돌길을 살리라는 지시가 이어지는 동안 FLUX는 사진 속 동선을 재구성했습니다. 관객은 같은 장소를 참조한 이미지로도 나선에 접근하는 서로 다른 경로를 상상하게 됩니다.",
+      "question": "8차의 돌길을 따라간다고 상상하면, 출발 이미지에서 나선에 접근할 때와 무엇이 달라지나요?",
+      "sources": [
+        {
+          "label": "디아아트재단 작품 기록",
+          "url": "https://www.diaart.org/visit/visit-our-locations-sites/robert-smithson-spiral-jetty/main/spiraljetty"
+        }
+      ]
+    }
   },
   "basquiat": {
     "artist": "장미셸 바스키아",
@@ -1292,7 +1470,19 @@
         "qwenChange": "중앙 인물과 좌우의 글자 조각을 나란히 놓기.",
         "fluxChange": "가운데 앉아 있던 인물이 정면을 향해 선 밝은 전신 인물로 바뀝니다."
       }
-    ]
+    ],
+    "finalReading": {
+      "period": "1983 · 포스트모더니즘기의 뉴욕",
+      "context": "《Horn Players》는 재즈 연주자 찰리 파커와 디지 길레스피를 다룬 삼면화입니다. 인물 사이에 반복되는 곡 제목 ‘Ornithology’와 단어 조각들은 눈으로 읽는 화면에 연주의 리듬을 끌어옵니다.",
+      "interpretation": "Qwen은 가운데 인물과 좌우의 글자 조각을 나란히 두라고 했습니다. FLUX는 세 패널과 빽빽한 글자 자국을 남기며 정면을 향한 밝은 전신 인물을 중앙에 내세웁니다. 출발 작품에서 음악을 가리키던 단어를 따라가 보면, 화면의 리듬과 글자의 뜻이 8차에서 각각 어떻게 이어지는지 살펴볼 수 있습니다.",
+      "question": "왼쪽에서 오른쪽으로 보면, 음악을 떠올리게 하는 글자와 시선을 움직이는 자국은 각각 어디에 있나요?",
+      "sources": [
+        {
+          "label": "더 브로드 작품 해설",
+          "url": "https://www.thebroad.org/art/jean-michel-basquiat/horn-players"
+        }
+      ]
+    }
   }
 }
   </script>
