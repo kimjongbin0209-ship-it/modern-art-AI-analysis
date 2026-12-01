@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>한 그림을 여덟 번 편집하기</title>
+  <title>One Artwork, Eight Edits</title>
   <style>
     :root {
       color-scheme: light;
@@ -423,29 +423,29 @@
       workSelect.replaceChildren(...options);
 
       function stageLabel(stage, edit) {
-        let label = stage + "차 편집";
-        if (edit.abrupt) label += ", 직전 대비 큰 변화";
-        if (edit.colorFields > 2) label += ", 두 색면 규칙에서 벗어남";
+        let label = "Edit " + stage;
+        if (edit.abrupt) label += ", major change from the previous image";
+        if (edit.colorFields > 2) label += ", departs from the two-field rule";
         return label;
       }
 
       function showStage() {
         const stage = slider.valueAsNumber;
         const edit = work.edits[stage - 1];
-        const title = "FLUX " + stage + "차 편집";
+        const title = "FLUX edit " + stage;
         const departure = edit.colorFields > 2;
         const inputStage = edit.referenceStage;
 
         referenceImage.src = inputStage === 0 ? work.source : work.edits[inputStage - 1].image;
         referenceTitle.textContent = inputStage === 0
           ? work.sourceLabel
-          : "FLUX " + inputStage + "차 편집 결과";
+          : "FLUX edit " + inputStage;
         selectedImage.src = edit.image;
-        selectedImage.alt = title + " 이미지";
+        selectedImage.alt = "Image from " + title;
         selectedTitle.textContent = title;
         fieldStatus.textContent = work.twoColorRule
-          ? "주요 색면 " + edit.colorFields + "개" + (departure ? " · 두 색면 규칙에서 벗어남" : "")
-          : "직전 이미지를 참조해 편집";
+          ? edit.colorFields + " main color fields" + (departure ? " · Departs from the two-field rule" : "")
+          : "Edited from the previous image";
         fieldStatus.toggleAttribute("data-departure", departure);
         changeCaption.hidden = !edit.abrupt;
         finalReading.hidden = stage !== work.edits.length || !work.finalReading;
@@ -538,150 +538,150 @@
   <main>
     <header class="viewer-header">
       <div>
-        <h1>한 그림을 여덟 번 편집하기</h1>
-        <p class="series-question">같은 규칙을 주고 한 그림을 계속 고치면 무엇이 남을까?</p>
+        <h1>One Artwork, Eight Edits</h1>
+        <p class="series-question">What remains of an artwork after eight edits under the same rules?</p>
         <label class="work-picker" for="work-select">
-          작품
+          Artwork
           <select id="work-select">
-            <option value="rothko">마크 로스코 · Orange and Yellow</option>
+            <option value="rothko">Mark Rothko · Orange and Yellow</option>
           </select>
         </label>
       </div>
       <section class="controls" aria-labelledby="stage-label">
         <div class="controls-head">
           <div class="stage-label">
-            <label id="stage-label" for="stage">편집 단계</label>
+            <label id="stage-label" for="stage">Edit stage</label>
             <output id="stage-count" for="stage">1 / 8</output>
           </div>
           <div class="stage-keys">
-            <p class="stage-legend" title="직전 참조 이미지와 비교해 장면, 구도, 주요 색이나 패턴이 크게 달라진 단계">
+            <p class="stage-legend" title="The scene, composition, main colors, or pattern changed substantially from the reference image">
               <span class="change-symbol" aria-hidden="true"></span>
-              직전 대비 큰 변화
+              Major change
             </p>
             <p class="stage-legend" id="stage-legend">
               <span class="departure-symbol" aria-hidden="true"></span>
-              주요 색면 3개 이상
+              3+ main color fields
             </p>
           </div>
         </div>
         <div class="timeline">
-          <button id="previous" type="button" disabled>이전</button>
+          <button id="previous" type="button" disabled>Previous</button>
           <div class="slider-track">
             <input id="stage" type="range" min="1" max="8" step="1" value="1" aria-controls="selected-image final-reading qwen-reference qwen-change flux-change qwen-prompt qwen-translation">
-            <div class="stage-stops" id="stage-stops" role="group" aria-label="번호로 편집 단계 선택"></div>
+            <div class="stage-stops" id="stage-stops" role="group" aria-label="Select an edit by number"></div>
           </div>
-          <button id="next" type="button">다음</button>
+          <button id="next" type="button">Next</button>
         </div>
       </section>
     </header>
 
-    <section class="comparison" aria-label="출발 이미지와 선택한 편집 단계 비교">
+    <section class="comparison" aria-label="Compare the source image and selected edit">
       <figure>
         <div class="frame">
-          <img id="source-image" width="900" height="1210" alt="노란색과 주황빛 붉은색의 색면이 위아래로 놓인 그림">
+          <img id="source-image" width="900" height="1210" alt="Yellow and reddish-orange fields of color stacked vertically">
         </div>
         <figcaption>
-          <strong>출발 이미지</strong>
-          <span><span id="source-artist">마크 로스코</span> · <cite id="source-title" lang="en">Orange and Yellow</cite> · HSS279 수업 자료</span>
+          <strong>Source image</strong>
+          <span><span id="source-artist">Mark Rothko</span> · <cite id="source-title" lang="en">Orange and Yellow</cite> · HSS279 course materials</span>
         </figcaption>
       </figure>
 
       <figure>
         <div class="frame">
-          <img id="selected-image" width="768" height="768" alt="FLUX 1차 편집 이미지">
+          <img id="selected-image" width="768" height="768" alt="Image from FLUX edit 1">
         </div>
         <figcaption>
-          <strong id="selected-title">FLUX 1차 편집</strong>
-          <span id="field-status">주요 색면 2개</span>
-          <span class="change-caption" id="change-caption" hidden>직전 이미지 대비 큰 변화</span>
+          <strong id="selected-title">FLUX edit 1</strong>
+          <span id="field-status">2 main color fields</span>
+          <span class="change-caption" id="change-caption" hidden>Major change from the previous image</span>
         </figcaption>
       </figure>
     </section>
 
     <section class="info-panel final-reading" id="final-reading" aria-labelledby="reading-title" hidden>
       <header class="reading-heading">
-        <h2 id="reading-title">8차 감상 노트</h2>
+        <h2 id="reading-title">Edit 8: Viewing Notes</h2>
         <p class="reading-period" id="reading-period"></p>
       </header>
       <div class="reading-columns">
         <div>
-          <h3>시대와 출발 작품</h3>
+          <h3>Historical context</h3>
           <p id="reading-context"></p>
           <ul class="reading-sources" id="reading-sources" role="list"></ul>
         </div>
         <div>
-          <h3>8차 이미지에서 읽는 것</h3>
+          <h3>Reading the final edit</h3>
           <p id="reading-interpretation"></p>
         </div>
       </div>
-      <p class="reading-question"><strong>관람 질문</strong> <span id="reading-question"></span></p>
+      <p class="reading-question"><strong>Look closely</strong> <span id="reading-question"></span></p>
     </section>
 
-    <dl class="changes" aria-label="이번 단계의 변화">
+    <dl class="changes" aria-label="Changes in this edit">
       <div>
-        <dt>Qwen이 지시한 변화</dt>
+        <dt>What Qwen requested</dt>
         <dd id="qwen-change"></dd>
       </div>
       <div>
-        <dt>FLUX 이미지에서 보이는 변화</dt>
+        <dt>What changed in the FLUX image</dt>
         <dd id="flux-change"></dd>
       </div>
     </dl>
 
     <div class="exchange">
       <section class="info-panel" aria-labelledby="input-title">
-        <h2 id="input-title">Qwen에 전달한 입력</h2>
+        <h2 id="input-title">What Qwen received</h2>
         <div class="reference">
           <img id="qwen-reference" alt="">
           <div>
-            <span>참조 이미지</span>
-            <strong id="qwen-reference-title">로스코 출발 이미지</strong>
+            <span>Reference image</span>
+            <strong id="qwen-reference-title">Rothko’s source image</strong>
           </div>
         </div>
         <ul class="input-text">
-          <li><strong>전제와 규칙</strong> <span id="rule-summary"></span></li>
-          <li><strong>작성 요청</strong> 이 규칙을 유지하면서 바꿀 부분, 남길 부분, 완성 구도를 영어 60단어 이내의 편집 지시로 씁니다.</li>
+          <li><strong>Premise and rules.</strong> <span id="rule-summary"></span></li>
+          <li><strong>Task.</strong> Keep the rules and write an edit prompt in English in 60 words or fewer. Specify what to change, what to keep, and how to compose the result.</li>
         </ul>
         <details>
-          <summary>Qwen에 보낸 지시문 원문</summary>
+          <summary>Full instruction sent to Qwen</summary>
           <p id="qwen-instruction" lang="en"></p>
         </details>
       </section>
 
       <section class="info-panel" aria-labelledby="prompt-title">
-        <h2 id="prompt-title">Qwen이 FLUX에 보낸 편집 지시</h2>
+        <h2 id="prompt-title">Edit prompt from Qwen to FLUX</h2>
         <div class="language">
-          <h3>영어 원문</h3>
+          <h3>English original</h3>
           <p id="qwen-prompt" lang="en"></p>
         </div>
         <div class="language">
-          <h3>한국어 번역</h3>
-          <p id="qwen-translation"></p>
+          <h3>Korean translation</h3>
+          <p id="qwen-translation" lang="ko"></p>
         </div>
       </section>
     </div>
 
     <section class="workflow" id="workflow" aria-labelledby="workflow-title">
-      <h2 id="workflow-title">편집 워크플로</h2>
+      <h2 id="workflow-title">Editing workflow</h2>
       <ol class="flow" role="list">
         <li>
-          <strong>참조 이미지와 규칙</strong>
-          <span>선택한 작품에서 시작</span>
+          <strong>Reference image and rules</strong>
+          <span>Start with the selected artwork</span>
         </li>
         <li>
           <strong>Qwen3.5-9B</strong>
-          <span>이미지와 규칙을 읽고 편집 지시 작성</span>
+          <span>Read the image and rules and write an edit prompt</span>
         </li>
         <li>
           <strong>FLUX.2 [klein] 9B Base</strong>
-          <span>같은 참조 이미지와 영문 지시로 편집</span>
+          <span>Edit using the same reference image and the English prompt</span>
         </li>
         <li>
-          <strong>편집 결과</strong>
-          <span>다음 단계의 참조 이미지로 사용</span>
+          <strong>Edited image</strong>
+          <span>Use the result as the reference for the next edit</span>
         </li>
       </ol>
-      <p class="workflow-note">제작팀은 출발 작품과 반복 조건을 정하고, 관객이 출발 이미지와 중간 결과를 비교할 수 있게 화면을 구성했습니다. 두 공개 모델의 가중치를 그대로 사용해 이 과정을 여덟 번 반복했습니다.</p>
+      <p class="workflow-note">The team chose the source artworks, set the rules, and built this viewer for side-by-side comparison. The eight rounds used both models’ published weights as released.</p>
     </section>
   </main>
 
