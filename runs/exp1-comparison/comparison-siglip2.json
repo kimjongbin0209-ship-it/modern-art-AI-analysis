@@ -1,0 +1,2613 @@
+{
+  "encoder": "siglip2",
+  "staged": false,
+  "archive_counts": {
+    "flux": 360,
+    "qwen-image": 360
+  },
+  "pair_ids": [
+    "ae-pollock",
+    "ae-rothko",
+    "ai-fautrier",
+    "ai-park",
+    "concept-buren",
+    "concept-smithson",
+    "min-judd",
+    "min-riley",
+    "moma-101881",
+    "moma-102075",
+    "moma-103568",
+    "moma-108241",
+    "moma-109521",
+    "moma-11174",
+    "moma-11565",
+    "moma-118590",
+    "moma-11919",
+    "moma-125390",
+    "moma-128104",
+    "moma-130862",
+    "moma-131613",
+    "moma-137430",
+    "moma-137438",
+    "moma-142928",
+    "moma-146272",
+    "moma-146947",
+    "moma-146949",
+    "moma-146950",
+    "moma-147055",
+    "moma-147121",
+    "moma-147122",
+    "moma-147267",
+    "moma-147268",
+    "moma-155078",
+    "moma-155080",
+    "moma-156780",
+    "moma-159808",
+    "moma-167270",
+    "moma-174793",
+    "moma-181803",
+    "moma-189602",
+    "moma-19608",
+    "moma-205927",
+    "moma-214451",
+    "moma-215351",
+    "moma-22131",
+    "moma-221857",
+    "moma-284610",
+    "moma-28536",
+    "moma-288842",
+    "moma-32073",
+    "moma-32115",
+    "moma-33600",
+    "moma-33767",
+    "moma-34907",
+    "moma-35594",
+    "moma-35852",
+    "moma-35982",
+    "moma-36844",
+    "moma-37080",
+    "moma-37162",
+    "moma-37575",
+    "moma-38081",
+    "moma-38590",
+    "moma-38706",
+    "moma-402559",
+    "moma-403504",
+    "moma-44037",
+    "moma-46055",
+    "moma-479570",
+    "moma-479577",
+    "moma-48215",
+    "moma-485160",
+    "moma-485163",
+    "moma-50130",
+    "moma-51136",
+    "moma-51324",
+    "moma-55647",
+    "moma-61421",
+    "moma-61614",
+    "moma-62271",
+    "moma-63188",
+    "moma-63419",
+    "moma-63954",
+    "moma-65631",
+    "moma-65775",
+    "moma-65795",
+    "moma-66303",
+    "moma-67006",
+    "moma-67021",
+    "moma-67841",
+    "moma-68660",
+    "moma-69530",
+    "moma-69567",
+    "moma-69926",
+    "moma-73745",
+    "moma-74531",
+    "moma-78319",
+    "moma-78361",
+    "moma-78373",
+    "moma-78376",
+    "moma-78393",
+    "moma-78435",
+    "moma-78450",
+    "moma-78485",
+    "moma-78497",
+    "moma-78522",
+    "moma-78604",
+    "moma-78622",
+    "moma-78641",
+    "moma-78646",
+    "moma-78712",
+    "moma-78722",
+    "moma-78805",
+    "moma-78892",
+    "moma-78893",
+    "moma-78936",
+    "moma-78946",
+    "moma-79071",
+    "moma-79081",
+    "moma-79141",
+    "moma-79162",
+    "moma-79193",
+    "moma-79234",
+    "moma-79242",
+    "moma-79250",
+    "moma-79334",
+    "moma-79371",
+    "moma-79372",
+    "moma-79403",
+    "moma-79410",
+    "moma-79416",
+    "moma-79441",
+    "moma-79464",
+    "moma-79522",
+    "moma-79538",
+    "moma-79546",
+    "moma-79586",
+    "moma-79637",
+    "moma-79665",
+    "moma-79710",
+    "moma-79737",
+    "moma-79805",
+    "moma-79806",
+    "moma-79810",
+    "moma-79836",
+    "moma-79873",
+    "moma-79898",
+    "moma-79951",
+    "moma-80004",
+    "moma-80204",
+    "moma-80205",
+    "moma-80691",
+    "moma-80712",
+    "moma-80888",
+    "moma-80892",
+    "moma-80925",
+    "moma-80932",
+    "moma-80954",
+    "moma-80965",
+    "moma-80966",
+    "moma-80969",
+    "moma-80973",
+    "moma-81074",
+    "moma-81173",
+    "moma-81183",
+    "moma-81305",
+    "moma-81316",
+    "moma-81368",
+    "moma-81421",
+    "moma-81435",
+    "moma-81450",
+    "moma-81497",
+    "moma-81533",
+    "moma-81555",
+    "moma-81606",
+    "moma-81764",
+    "moma-81790",
+    "moma-81815",
+    "moma-81905",
+    "moma-82826",
+    "moma-85552",
+    "moma-87284",
+    "moma-88937",
+    "moma-89320",
+    "moma-89955",
+    "moma-91764",
+    "moma-94282",
+    "moma-96221",
+    "moma-97201",
+    "pop-hamilton",
+    "pop-lichtenstein",
+    "post-basquiat",
+    "post-pont-neuf",
+    "tate-1012",
+    "tate-1028",
+    "tate-1029",
+    "tate-10638",
+    "tate-12584",
+    "tate-12602",
+    "tate-12609",
+    "tate-12610",
+    "tate-12759",
+    "tate-13051",
+    "tate-13182",
+    "tate-13645",
+    "tate-13891",
+    "tate-15711",
+    "tate-15712",
+    "tate-1574",
+    "tate-15744",
+    "tate-15745",
+    "tate-16442",
+    "tate-17373",
+    "tate-17388",
+    "tate-19105",
+    "tate-20198",
+    "tate-20383",
+    "tate-21526",
+    "tate-21529",
+    "tate-21530",
+    "tate-21706",
+    "tate-21707",
+    "tate-21798",
+    "tate-22119",
+    "tate-26399",
+    "tate-26504",
+    "tate-26506",
+    "tate-3623",
+    "tate-3624",
+    "tate-3625",
+    "tate-4238",
+    "tate-4239",
+    "tate-4240",
+    "tate-4493",
+    "tate-511",
+    "tate-537",
+    "tate-5857",
+    "tate-5859",
+    "tate-6536",
+    "tate-6945",
+    "tate-71571",
+    "tate-71573",
+    "tate-7222",
+    "tate-7224",
+    "tate-8194",
+    "tate-83164",
+    "tate-83165",
+    "tate-83254",
+    "tate-85520",
+    "tate-8599",
+    "tate-8745",
+    "tate-887",
+    "tate-90550",
+    "tate-9220",
+    "tate-9467",
+    "tate-9541",
+    "tate-9542",
+    "tate-98205",
+    "whitney-1",
+    "whitney-10310",
+    "whitney-10402",
+    "whitney-11433",
+    "whitney-11439",
+    "whitney-11460",
+    "whitney-11679",
+    "whitney-12614",
+    "whitney-1474",
+    "whitney-1487",
+    "whitney-1533",
+    "whitney-155",
+    "whitney-15564",
+    "whitney-16301",
+    "whitney-16450",
+    "whitney-16495",
+    "whitney-16581",
+    "whitney-16772",
+    "whitney-1787",
+    "whitney-1800",
+    "whitney-18427",
+    "whitney-18998",
+    "whitney-23512",
+    "whitney-24154",
+    "whitney-25606",
+    "whitney-26833",
+    "whitney-26845",
+    "whitney-2728",
+    "whitney-27713",
+    "whitney-27855",
+    "whitney-29136",
+    "whitney-29487",
+    "whitney-29643",
+    "whitney-3047",
+    "whitney-3295",
+    "whitney-33062",
+    "whitney-33063",
+    "whitney-33549",
+    "whitney-33560",
+    "whitney-35311",
+    "whitney-35519",
+    "whitney-3555",
+    "whitney-37859",
+    "whitney-37863",
+    "whitney-37979",
+    "whitney-38112",
+    "whitney-40695",
+    "whitney-409",
+    "whitney-41600",
+    "whitney-41708",
+    "whitney-4204",
+    "whitney-42266",
+    "whitney-4321",
+    "whitney-4322",
+    "whitney-43344",
+    "whitney-43346",
+    "whitney-44489",
+    "whitney-44799",
+    "whitney-45126",
+    "whitney-45582",
+    "whitney-45621",
+    "whitney-4568",
+    "whitney-46048",
+    "whitney-46720",
+    "whitney-47281",
+    "whitney-47595",
+    "whitney-47634",
+    "whitney-47921",
+    "whitney-4834",
+    "whitney-48361",
+    "whitney-50426",
+    "whitney-5121",
+    "whitney-56140",
+    "whitney-59967",
+    "whitney-61691",
+    "whitney-6195",
+    "whitney-62072",
+    "whitney-63624",
+    "whitney-65566",
+    "whitney-68211",
+    "whitney-70985",
+    "whitney-7409",
+    "whitney-7574",
+    "whitney-7776",
+    "whitney-7894",
+    "whitney-7995",
+    "whitney-7997",
+    "whitney-8098",
+    "whitney-8137",
+    "whitney-8276",
+    "whitney-8277",
+    "whitney-8356",
+    "whitney-8377",
+    "whitney-8441",
+    "whitney-850",
+    "whitney-8570",
+    "whitney-8573",
+    "whitney-8986",
+    "whitney-899",
+    "whitney-910",
+    "whitney-948"
+  ],
+  "movement_counts": {
+    "abstract-expressionism": 60,
+    "art-informel": 60,
+    "conceptual-art": 60,
+    "minimalism-op": 60,
+    "postmodernism": 60,
+    "neo-dada-pop": 60
+  },
+  "comparisons": {
+    "human/flux": {
+      "all": {
+        "pairs": 360,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 353,
+        "artists": 139,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.7510863934425882,
+          "permuted_mean": 0.6716997774465877,
+          "permuted_interval_95": [
+            0.6660124309335408,
+            0.678021174663978
+          ],
+          "difference_from_permuted_mean": 0.0793866159960005,
+          "artist_cluster_interval_95": [
+            0.7409249435255049,
+            0.7619059248514828
+          ],
+          "difference_cluster_interval_95": [
+            0.0715023387930512,
+            0.08804546202082443
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.17305555555555588,
+          "permuted_mean": 0.0689836111111112,
+          "permuted_interval_95": [
+            0.05805555555555556,
+            0.08000694444444459
+          ],
+          "difference_from_permuted_mean": 0.10407194444444468,
+          "artist_cluster_interval_95": [
+            0.15814088369691096,
+            0.18870917444296317
+          ],
+          "difference_cluster_interval_95": [
+            0.08964782420303272,
+            0.11880130821917766
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.7508577148593388,
+          "permuted_mean": 0.6685917848414032,
+          "permuted_interval_95": [
+            0.6623881058780493,
+            0.6756746209455806
+          ],
+          "difference_from_permuted_mean": 0.08226593001793558,
+          "artist_cluster_interval_95": [
+            0.7394763343233769,
+            0.7622966977707826
+          ],
+          "difference_cluster_interval_95": [
+            0.07410006298778948,
+            0.0906518352183273
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.17303357314148735,
+          "permuted_mean": 0.06823264988009606,
+          "permuted_interval_95": [
+            0.057437949640287825,
+            0.07998920863309376
+          ],
+          "difference_from_permuted_mean": 0.10480092326139129,
+          "artist_cluster_interval_95": [
+            0.15835161870503595,
+            0.18870593525179855
+          ],
+          "difference_cluster_interval_95": [
+            0.09082487769784131,
+            0.11946151049160632
+          ]
+        }
+      },
+      "movement/abstract-expressionism": {
+        "pairs": 60,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 59,
+        "artists": 20,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.7713901665941052,
+          "permuted_mean": 0.7139341120804029,
+          "permuted_interval_95": [
+            0.7058232505897748,
+            0.7219823166096843
+          ],
+          "difference_from_permuted_mean": 0.05745605451370228,
+          "artist_cluster_interval_95": [
+            0.7434701685816639,
+            0.7979452691998857
+          ],
+          "difference_cluster_interval_95": [
+            0.03856093601098578,
+            0.07690532592261631
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.34333333333333355,
+          "permuted_mean": 0.1998216666666666,
+          "permuted_interval_95": [
+            0.15666666666666665,
+            0.24166666666666664
+          ],
+          "difference_from_permuted_mean": 0.14351166666666695,
+          "artist_cluster_interval_95": [
+            0.30833333333333335,
+            0.38
+          ],
+          "difference_cluster_interval_95": [
+            0.10999662499999983,
+            0.17864233333333318
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.7713901665941054,
+          "permuted_mean": 0.7139341120804031,
+          "permuted_interval_95": [
+            0.7058232505897749,
+            0.7219823166096847
+          ],
+          "difference_from_permuted_mean": 0.05745605451370228,
+          "artist_cluster_interval_95": [
+            0.7434701685816636,
+            0.7979452691998856
+          ],
+          "difference_cluster_interval_95": [
+            0.03856093601098579,
+            0.07690532592261633
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.3433333333333336,
+          "permuted_mean": 0.19982166666666684,
+          "permuted_interval_95": [
+            0.15666666666666682,
+            0.2416666666666668
+          ],
+          "difference_from_permuted_mean": 0.14351166666666676,
+          "artist_cluster_interval_95": [
+            0.3083333333333333,
+            0.38000000000000006
+          ],
+          "difference_cluster_interval_95": [
+            0.10999662499999986,
+            0.17864233333333318
+          ]
+        }
+      },
+      "movement/art-informel": {
+        "pairs": 60,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 60,
+        "artists": 18,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.7529535542043161,
+          "permuted_mean": 0.7000446601734029,
+          "permuted_interval_95": [
+            0.6912900564165378,
+            0.7090043861347234
+          ],
+          "difference_from_permuted_mean": 0.052908894030913145,
+          "artist_cluster_interval_95": [
+            0.7328024193326544,
+            0.7757282622667669
+          ],
+          "difference_cluster_interval_95": [
+            0.03981064081356575,
+            0.06614394893817438
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.31666666666666665,
+          "permuted_mean": 0.2276533333333333,
+          "permuted_interval_95": [
+            0.1882916666666666,
+            0.2716666666666666
+          ],
+          "difference_from_permuted_mean": 0.08901333333333336,
+          "artist_cluster_interval_95": [
+            0.2929414951245938,
+            0.3416666666666666
+          ],
+          "difference_cluster_interval_95": [
+            0.06463065193965485,
+            0.11240309325396783
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.756053104368992,
+          "permuted_mean": 0.700625604908935,
+          "permuted_interval_95": [
+            0.6880878581981805,
+            0.7137632393274157
+          ],
+          "difference_from_permuted_mean": 0.055427499460056984,
+          "artist_cluster_interval_95": [
+            0.7251666828563439,
+            0.7875838088668066
+          ],
+          "difference_cluster_interval_95": [
+            0.04182441303603414,
+            0.0706560710712821
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.3183333333333333,
+          "permuted_mean": 0.22676648148148154,
+          "permuted_interval_95": [
+            0.18231018518518516,
+            0.2734282407407408
+          ],
+          "difference_from_permuted_mean": 0.09156685185185176,
+          "artist_cluster_interval_95": [
+            0.2805555555555556,
+            0.3602777777777777
+          ],
+          "difference_cluster_interval_95": [
+            0.05395440972222193,
+            0.133736236111111
+          ]
+        }
+      },
+      "movement/neo-dada-pop": {
+        "pairs": 60,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 58,
+        "artists": 21,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.7277392804313695,
+          "permuted_mean": 0.6282856533617069,
+          "permuted_interval_95": [
+            0.6136062284964955,
+            0.6449916017391557
+          ],
+          "difference_from_permuted_mean": 0.09945362706966254,
+          "artist_cluster_interval_95": [
+            0.7067588333977766,
+            0.7527238773738677
+          ],
+          "difference_cluster_interval_95": [
+            0.07882811137890597,
+            0.12101813124379023
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.31666666666666654,
+          "permuted_mean": 0.21734499999999998,
+          "permuted_interval_95": [
+            0.1732916666666666,
+            0.26004166666666667
+          ],
+          "difference_from_permuted_mean": 0.09932166666666656,
+          "artist_cluster_interval_95": [
+            0.2728626007224229,
+            0.35968548387096766
+          ],
+          "difference_cluster_interval_95": [
+            0.053115939746908036,
+            0.14462761530980803
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.7274327470825332,
+          "permuted_mean": 0.6277930951355775,
+          "permuted_interval_95": [
+            0.6130895651127377,
+            0.64521156352229
+          ],
+          "difference_from_permuted_mean": 0.09963965194695579,
+          "artist_cluster_interval_95": [
+            0.7063879798805897,
+            0.7517754701701083
+          ],
+          "difference_cluster_interval_95": [
+            0.07955787401750704,
+            0.12178913532161803
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.31111111111111106,
+          "permuted_mean": 0.21870396825396826,
+          "permuted_interval_95": [
+            0.17378968253968247,
+            0.262718253968254
+          ],
+          "difference_from_permuted_mean": 0.0924071428571428,
+          "artist_cluster_interval_95": [
+            0.26980158730158726,
+            0.353968253968254
+          ],
+          "difference_cluster_interval_95": [
+            0.046152301587301395,
+            0.14063559523809496
+          ]
+        }
+      },
+      "movement/minimalism-op": {
+        "pairs": 60,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 58,
+        "artists": 27,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.7918175780804967,
+          "permuted_mean": 0.7016717791538705,
+          "permuted_interval_95": [
+            0.6894886173277687,
+            0.7149516628802419
+          ],
+          "difference_from_permuted_mean": 0.09014579892662622,
+          "artist_cluster_interval_95": [
+            0.7714472257396127,
+            0.8141300550964902
+          ],
+          "difference_cluster_interval_95": [
+            0.07237756880746676,
+            0.11030796565784189
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.41833333333333333,
+          "permuted_mean": 0.22929333333333332,
+          "permuted_interval_95": [
+            0.1766666666666666,
+            0.28341666666666665
+          ],
+          "difference_from_permuted_mean": 0.18904,
+          "artist_cluster_interval_95": [
+            0.38213095238095235,
+            0.45501844262295077
+          ],
+          "difference_cluster_interval_95": [
+            0.15780114199308723,
+            0.21806836233729443
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.7902197685067016,
+          "permuted_mean": 0.7021469155977255,
+          "permuted_interval_95": [
+            0.6898540584872647,
+            0.7167989922104587
+          ],
+          "difference_from_permuted_mean": 0.08807285290897615,
+          "artist_cluster_interval_95": [
+            0.7691975889244427,
+            0.8120205451072424
+          ],
+          "difference_cluster_interval_95": [
+            0.07095481428017161,
+            0.10665757715880982
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.4111111111111111,
+          "permuted_mean": 0.22730185185185195,
+          "permuted_interval_95": [
+            0.17591049382716056,
+            0.283996913580247
+          ],
+          "difference_from_permuted_mean": 0.18380925925925914,
+          "artist_cluster_interval_95": [
+            0.37712962962962965,
+            0.44507716049382723
+          ],
+          "difference_cluster_interval_95": [
+            0.15199070987654287,
+            0.21406964506172815
+          ]
+        }
+      },
+      "movement/conceptual-art": {
+        "pairs": 60,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 60,
+        "artists": 23,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.7524904809569486,
+          "permuted_mean": 0.669348546131906,
+          "permuted_interval_95": [
+            0.6516736396729831,
+            0.6890102593917881
+          ],
+          "difference_from_permuted_mean": 0.08314193482504262,
+          "artist_cluster_interval_95": [
+            0.7307296316063949,
+            0.775526299691653
+          ],
+          "difference_cluster_interval_95": [
+            0.06425322995952562,
+            0.10421244670084101
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.4283333333333332,
+          "permuted_mean": 0.24068499999999995,
+          "permuted_interval_95": [
+            0.18833333333333327,
+            0.30166666666666664
+          ],
+          "difference_from_permuted_mean": 0.18764833333333322,
+          "artist_cluster_interval_95": [
+            0.3968241167434716,
+            0.46190476190476193
+          ],
+          "difference_cluster_interval_95": [
+            0.16157120833333286,
+            0.2142573586065565
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.7537669793222533,
+          "permuted_mean": 0.6668559281951625,
+          "permuted_interval_95": [
+            0.6482872725794686,
+            0.6875669924153228
+          ],
+          "difference_from_permuted_mean": 0.08691105112709085,
+          "artist_cluster_interval_95": [
+            0.7322321677560305,
+            0.776114596019582
+          ],
+          "difference_cluster_interval_95": [
+            0.06854156869076185,
+            0.10844009847616741
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.42608695652173895,
+          "permuted_mean": 0.2410637681159421,
+          "permuted_interval_95": [
+            0.1891304347826088,
+            0.300018115942029
+          ],
+          "difference_from_permuted_mean": 0.18502318840579685,
+          "artist_cluster_interval_95": [
+            0.3934782608695652,
+            0.4601449275362318
+          ],
+          "difference_cluster_interval_95": [
+            0.153347898550724,
+            0.21610847826086912
+          ]
+        }
+      },
+      "movement/postmodernism": {
+        "pairs": 60,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 58,
+        "artists": 31,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.7101273003882888,
+          "permuted_mean": 0.615856224730149,
+          "permuted_interval_95": [
+            0.596457529673842,
+            0.6372205244406803
+          ],
+          "difference_from_permuted_mean": 0.09427107565813975,
+          "artist_cluster_interval_95": [
+            0.678460442313695,
+            0.7413828969153178
+          ],
+          "difference_cluster_interval_95": [
+            0.07558370007429689,
+            0.1144349343912991
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.33999999999999997,
+          "permuted_mean": 0.21780666666666662,
+          "permuted_interval_95": [
+            0.16666666666666663,
+            0.2716666666666666
+          ],
+          "difference_from_permuted_mean": 0.12219333333333335,
+          "artist_cluster_interval_95": [
+            0.3033870519588775,
+            0.37290358432898035
+          ],
+          "difference_cluster_interval_95": [
+            0.0873387295081964,
+            0.15383290983606532
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.7110479370296754,
+          "permuted_mean": 0.6184154593363066,
+          "permuted_interval_95": [
+            0.6004101256964591,
+            0.6402437490784544
+          ],
+          "difference_from_permuted_mean": 0.0926324776933688,
+          "artist_cluster_interval_95": [
+            0.6802575898904797,
+            0.7412928849079158
+          ],
+          "difference_cluster_interval_95": [
+            0.07416630235019925,
+            0.11254224071560659
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.33709677419354844,
+          "permuted_mean": 0.2161532258064517,
+          "permuted_interval_95": [
+            0.16451612903225815,
+            0.2677822580645163
+          ],
+          "difference_from_permuted_mean": 0.12094354838709676,
+          "artist_cluster_interval_95": [
+            0.3015725806451612,
+            0.3693951612903226
+          ],
+          "difference_cluster_interval_95": [
+            0.08732423387096735,
+            0.15126201612903192
+          ]
+        }
+      },
+      "brief_source/BLIP": {
+        "pairs": 240,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 237,
+        "artists": 126,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.7271005371810983,
+          "permuted_mean": 0.6580262761054776,
+          "permuted_interval_95": [
+            0.6520873259616842,
+            0.6641563642900571
+          ],
+          "difference_from_permuted_mean": 0.06907426107562076,
+          "artist_cluster_interval_95": [
+            0.7145859926000692,
+            0.7403431186584131
+          ],
+          "difference_cluster_interval_95": [
+            0.0603571624725896,
+            0.07850130408359192
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.19708333333333344,
+          "permuted_mean": 0.08278666666666663,
+          "permuted_interval_95": [
+            0.06915624999999988,
+            0.0979166666666667
+          ],
+          "difference_from_permuted_mean": 0.11429666666666681,
+          "artist_cluster_interval_95": [
+            0.1786804951488792,
+            0.21621165066817244
+          ],
+          "difference_cluster_interval_95": [
+            0.09611290130568285,
+            0.13235883601313905
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.726787138195341,
+          "permuted_mean": 0.656203030377767,
+          "permuted_interval_95": [
+            0.6483397330398329,
+            0.663937713217984
+          ],
+          "difference_from_permuted_mean": 0.07058410781757407,
+          "artist_cluster_interval_95": [
+            0.7136036790590238,
+            0.7414071547175766
+          ],
+          "difference_cluster_interval_95": [
+            0.061387344233977285,
+            0.08027298139089449
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.1974074074074072,
+          "permuted_mean": 0.07978850529100519,
+          "permuted_interval_95": [
+            0.06456349206349205,
+            0.09501488095238082
+          ],
+          "difference_from_permuted_mean": 0.11761890211640201,
+          "artist_cluster_interval_95": [
+            0.1783525132275133,
+            0.2183955026455027
+          ],
+          "difference_cluster_interval_95": [
+            0.0996342298280417,
+            0.13752234887566078
+          ]
+        }
+      },
+      "brief_source/direct": {
+        "pairs": 120,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 116,
+        "artists": 76,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.7990581059655646,
+          "permuted_mean": 0.6984374654978667,
+          "permuted_interval_95": [
+            0.6864040086310946,
+            0.7119695445241082
+          ],
+          "difference_from_permuted_mean": 0.10062064046769792,
+          "artist_cluster_interval_95": [
+            0.7845839887064495,
+            0.8143804832656243
+          ],
+          "difference_cluster_interval_95": [
+            0.08630587715932406,
+            0.11753202944934557
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.3241666666666665,
+          "permuted_mean": 0.16710166666666665,
+          "permuted_interval_95": [
+            0.13997916666666652,
+            0.19749999999999995
+          ],
+          "difference_from_permuted_mean": 0.15706499999999984,
+          "artist_cluster_interval_95": [
+            0.30000000000000004,
+            0.3450839502908513
+          ],
+          "difference_cluster_interval_95": [
+            0.13662107668067192,
+            0.17662635975609717
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.7983614224254341,
+          "permuted_mean": 0.6969705474384308,
+          "permuted_interval_95": [
+            0.6835397344868154,
+            0.7119516908243202
+          ],
+          "difference_from_permuted_mean": 0.10139087498700328,
+          "artist_cluster_interval_95": [
+            0.7831757230729485,
+            0.8146881383310302
+          ],
+          "difference_cluster_interval_95": [
+            0.08760104490475254,
+            0.11749341018895586
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.32335526315789503,
+          "permuted_mean": 0.16268519736842119,
+          "permuted_interval_95": [
+            0.13410087719298255,
+            0.19243969298245633
+          ],
+          "difference_from_permuted_mean": 0.16067006578947385,
+          "artist_cluster_interval_95": [
+            0.2987911184210526,
+            0.3462856359649123
+          ],
+          "difference_cluster_interval_95": [
+            0.13956563596491184,
+            0.18112256304824514
+          ]
+        }
+      }
+    },
+    "human/qwen-image": {
+      "all": {
+        "pairs": 360,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 353,
+        "artists": 139,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.7637446423572789,
+          "permuted_mean": 0.6840394788769736,
+          "permuted_interval_95": [
+            0.6780437356344212,
+            0.6908750990137928
+          ],
+          "difference_from_permuted_mean": 0.07970516348030532,
+          "artist_cluster_interval_95": [
+            0.7533467757811996,
+            0.7747288391726431
+          ],
+          "difference_cluster_interval_95": [
+            0.07078685394292142,
+            0.08905157330117533
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.1616666666666671,
+          "permuted_mean": 0.06503250000000006,
+          "permuted_interval_95": [
+            0.05416666666666665,
+            0.07638888888888902
+          ],
+          "difference_from_permuted_mean": 0.09663416666666703,
+          "artist_cluster_interval_95": [
+            0.14608436709623032,
+            0.18064718868264545
+          ],
+          "difference_cluster_interval_95": [
+            0.08298249458371976,
+            0.11341047275325143
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.7634665414063275,
+          "permuted_mean": 0.6812294846003749,
+          "permuted_interval_95": [
+            0.6747528599772774,
+            0.6885209446368576
+          ],
+          "difference_from_permuted_mean": 0.08223705680595261,
+          "artist_cluster_interval_95": [
+            0.7531452940600234,
+            0.7749348219009434
+          ],
+          "difference_cluster_interval_95": [
+            0.07378827255369083,
+            0.09107497151010556
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.16218225419664317,
+          "permuted_mean": 0.06485153477218236,
+          "permuted_interval_95": [
+            0.05366426858513192,
+            0.07666816546762613
+          ],
+          "difference_from_permuted_mean": 0.09733071942446081,
+          "artist_cluster_interval_95": [
+            0.14582404076738611,
+            0.18003237410071948
+          ],
+          "difference_cluster_interval_95": [
+            0.08288717715827297,
+            0.11402740917266133
+          ]
+        }
+      },
+      "movement/abstract-expressionism": {
+        "pairs": 60,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 59,
+        "artists": 20,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.7947447056307338,
+          "permuted_mean": 0.7319308149086431,
+          "permuted_interval_95": [
+            0.7234899390213391,
+            0.7403245402277683
+          ],
+          "difference_from_permuted_mean": 0.06281389072209076,
+          "artist_cluster_interval_95": [
+            0.7687681643376693,
+            0.8190750563241038
+          ],
+          "difference_cluster_interval_95": [
+            0.04194184646117851,
+            0.08572689544372308
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.35999999999999993,
+          "permuted_mean": 0.1909316666666666,
+          "permuted_interval_95": [
+            0.1483333333333333,
+            0.23500000000000001
+          ],
+          "difference_from_permuted_mean": 0.16906833333333332,
+          "artist_cluster_interval_95": [
+            0.325,
+            0.3916666666666667
+          ],
+          "difference_cluster_interval_95": [
+            0.13816458333333326,
+            0.19801216666666657
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.7947447056307338,
+          "permuted_mean": 0.7319308149086432,
+          "permuted_interval_95": [
+            0.7234899390213392,
+            0.7403245402277681
+          ],
+          "difference_from_permuted_mean": 0.06281389072209065,
+          "artist_cluster_interval_95": [
+            0.7687681643376694,
+            0.8190750563241037
+          ],
+          "difference_cluster_interval_95": [
+            0.04194184646117851,
+            0.08572689544372306
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.36000000000000026,
+          "permuted_mean": 0.1909316666666668,
+          "permuted_interval_95": [
+            0.14833333333333346,
+            0.2350000000000002
+          ],
+          "difference_from_permuted_mean": 0.16906833333333346,
+          "artist_cluster_interval_95": [
+            0.32499999999999996,
+            0.39166666666666666
+          ],
+          "difference_cluster_interval_95": [
+            0.1381645833333332,
+            0.19801216666666657
+          ]
+        }
+      },
+      "movement/art-informel": {
+        "pairs": 60,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 60,
+        "artists": 18,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.7505634554811098,
+          "permuted_mean": 0.7030093475688678,
+          "permuted_interval_95": [
+            0.6943721277581327,
+            0.7122920160984789
+          ],
+          "difference_from_permuted_mean": 0.047554107912242016,
+          "artist_cluster_interval_95": [
+            0.7220101651059229,
+            0.7805921490991032
+          ],
+          "difference_cluster_interval_95": [
+            0.03483660884282793,
+            0.059456710129279916
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.32000000000000006,
+          "permuted_mean": 0.2166966666666666,
+          "permuted_interval_95": [
+            0.1766666666666666,
+            0.25833333333333325
+          ],
+          "difference_from_permuted_mean": 0.10330333333333347,
+          "artist_cluster_interval_95": [
+            0.2828560267857143,
+            0.35573849306431266
+          ],
+          "difference_cluster_interval_95": [
+            0.07460291894353352,
+            0.13658318933823504
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.7572863376987424,
+          "permuted_mean": 0.7042184306407873,
+          "permuted_interval_95": [
+            0.6919987820000448,
+            0.7170760220399082
+          ],
+          "difference_from_permuted_mean": 0.053067907057955166,
+          "artist_cluster_interval_95": [
+            0.7264113896090869,
+            0.7875204371585639
+          ],
+          "difference_cluster_interval_95": [
+            0.039707862292085,
+            0.06546087258396345
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.3292592592592591,
+          "permuted_mean": 0.21447333333333335,
+          "permuted_interval_95": [
+            0.1699675925925926,
+            0.26158796296296305
+          ],
+          "difference_from_permuted_mean": 0.11478592592592574,
+          "artist_cluster_interval_95": [
+            0.2825902777777778,
+            0.37890972222222213
+          ],
+          "difference_cluster_interval_95": [
+            0.06947707870370343,
+            0.1605876643518516
+          ]
+        }
+      },
+      "movement/neo-dada-pop": {
+        "pairs": 60,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 58,
+        "artists": 21,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.7525685949737838,
+          "permuted_mean": 0.6536359573585991,
+          "permuted_interval_95": [
+            0.6394148410580083,
+            0.6698535684041355
+          ],
+          "difference_from_permuted_mean": 0.09893263761518467,
+          "artist_cluster_interval_95": [
+            0.7305694525712637,
+            0.7761070325731557
+          ],
+          "difference_cluster_interval_95": [
+            0.07505017383050622,
+            0.12465419668242478
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.3399999999999999,
+          "permuted_mean": 0.20784999999999998,
+          "permuted_interval_95": [
+            0.16833333333333328,
+            0.25166666666666665
+          ],
+          "difference_from_permuted_mean": 0.13214999999999993,
+          "artist_cluster_interval_95": [
+            0.30000000000000004,
+            0.3830508474576271
+          ],
+          "difference_cluster_interval_95": [
+            0.0910115616911129,
+            0.17737571887784895
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.7504201554995983,
+          "permuted_mean": 0.6534753939988209,
+          "permuted_interval_95": [
+            0.6399922625032404,
+            0.6697404063234035
+          ],
+          "difference_from_permuted_mean": 0.09694476150077735,
+          "artist_cluster_interval_95": [
+            0.7285581156410733,
+            0.7754654965836351
+          ],
+          "difference_cluster_interval_95": [
+            0.07208689957937779,
+            0.12434338455719601
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.3373015873015872,
+          "permuted_mean": 0.2083468253968254,
+          "permuted_interval_95": [
+            0.16666666666666655,
+            0.25396825396825395
+          ],
+          "difference_from_permuted_mean": 0.12895476190476182,
+          "artist_cluster_interval_95": [
+            0.29761904761904756,
+            0.38017857142857137
+          ],
+          "difference_cluster_interval_95": [
+            0.08524876984126958,
+            0.17625025793650778
+          ]
+        }
+      },
+      "movement/minimalism-op": {
+        "pairs": 60,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 58,
+        "artists": 27,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.7779189741638748,
+          "permuted_mean": 0.6911391729675013,
+          "permuted_interval_95": [
+            0.679648743205843,
+            0.7043556552145441
+          ],
+          "difference_from_permuted_mean": 0.08677980119637352,
+          "artist_cluster_interval_95": [
+            0.752722831045775,
+            0.8036800271267411
+          ],
+          "difference_cluster_interval_95": [
+            0.06315806851495438,
+            0.11004887284834054
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.34666666666666673,
+          "permuted_mean": 0.22396333333333332,
+          "permuted_interval_95": [
+            0.17333333333333328,
+            0.2733333333333334
+          ],
+          "difference_from_permuted_mean": 0.12270333333333341,
+          "artist_cluster_interval_95": [
+            0.31320522734302503,
+            0.3854896313364055
+          ],
+          "difference_cluster_interval_95": [
+            0.09319472321428546,
+            0.15777600422427013
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.7734162255748088,
+          "permuted_mean": 0.6912278585933944,
+          "permuted_interval_95": [
+            0.6796031456986574,
+            0.7044507063964544
+          ],
+          "difference_from_permuted_mean": 0.0821883669814144,
+          "artist_cluster_interval_95": [
+            0.7494158300595476,
+            0.799169232988541
+          ],
+          "difference_cluster_interval_95": [
+            0.06142183149463709,
+            0.10362804241263275
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.3370370370370371,
+          "permuted_mean": 0.2214691358024692,
+          "permuted_interval_95": [
+            0.1697376543209877,
+            0.27285493827160506
+          ],
+          "difference_from_permuted_mean": 0.11556790123456787,
+          "artist_cluster_interval_95": [
+            0.3049074074074074,
+            0.3740740740740741
+          ],
+          "difference_cluster_interval_95": [
+            0.08748655864197513,
+            0.14908638888888862
+          ]
+        }
+      },
+      "movement/conceptual-art": {
+        "pairs": 60,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 60,
+        "artists": 23,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.7665541612243018,
+          "permuted_mean": 0.6813458083344031,
+          "permuted_interval_95": [
+            0.6630039463744447,
+            0.7020722852608995
+          ],
+          "difference_from_permuted_mean": 0.0852083528898987,
+          "artist_cluster_interval_95": [
+            0.7442757784493719,
+            0.7898216421748193
+          ],
+          "difference_cluster_interval_95": [
+            0.06826722013641189,
+            0.10355778566347996
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.43999999999999984,
+          "permuted_mean": 0.23049333333333327,
+          "permuted_interval_95": [
+            0.1716666666666667,
+            0.28833333333333333
+          ],
+          "difference_from_permuted_mean": 0.20950666666666656,
+          "artist_cluster_interval_95": [
+            0.39999999999999997,
+            0.4781302083333334
+          ],
+          "difference_cluster_interval_95": [
+            0.16929831144067772,
+            0.24626662810042324
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.76842362191207,
+          "permuted_mean": 0.6795808559933109,
+          "permuted_interval_95": [
+            0.6602456638655756,
+            0.7005785031197127
+          ],
+          "difference_from_permuted_mean": 0.08884276591875917,
+          "artist_cluster_interval_95": [
+            0.7447042601381656,
+            0.7927078981019585
+          ],
+          "difference_cluster_interval_95": [
+            0.0717397401197946,
+            0.10718087505116625
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.43985507246376804,
+          "permuted_mean": 0.23042898550724647,
+          "permuted_interval_95": [
+            0.1767934782608696,
+            0.286231884057971
+          ],
+          "difference_from_permuted_mean": 0.20942608695652157,
+          "artist_cluster_interval_95": [
+            0.39130434782608703,
+            0.4848007246376812
+          ],
+          "difference_cluster_interval_95": [
+            0.16000516304347798,
+            0.25624771739130414
+          ]
+        }
+      },
+      "movement/postmodernism": {
+        "pairs": 60,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 58,
+        "artists": 31,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.7401179626698701,
+          "permuted_mean": 0.6417838037095468,
+          "permuted_interval_95": [
+            0.621924864447966,
+            0.6651545202464374
+          ],
+          "difference_from_permuted_mean": 0.09833415896032327,
+          "artist_cluster_interval_95": [
+            0.7102349316237592,
+            0.770640893072101
+          ],
+          "difference_cluster_interval_95": [
+            0.07919435466017716,
+            0.11776814852416756
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.36500000000000005,
+          "permuted_mean": 0.2288283333333333,
+          "permuted_interval_95": [
+            0.1716666666666666,
+            0.29166666666666663
+          ],
+          "difference_from_permuted_mean": 0.13617166666666675,
+          "artist_cluster_interval_95": [
+            0.33898305084745756,
+            0.39032258064516134
+          ],
+          "difference_cluster_interval_95": [
+            0.1072790905879025,
+            0.16372156161673235
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.7403685528865757,
+          "permuted_mean": 0.6444855766460046,
+          "permuted_interval_95": [
+            0.6251217707692057,
+            0.6674749591853834
+          ],
+          "difference_from_permuted_mean": 0.09588297624057107,
+          "artist_cluster_interval_95": [
+            0.7113628173954377,
+            0.7695085378303034
+          ],
+          "difference_cluster_interval_95": [
+            0.07663162788281781,
+            0.1164552749585762
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.3629032258064515,
+          "permuted_mean": 0.22721290322580653,
+          "permuted_interval_95": [
+            0.16935483870967752,
+            0.2903225806451613
+          ],
+          "difference_from_permuted_mean": 0.13569032258064498,
+          "artist_cluster_interval_95": [
+            0.33548387096774196,
+            0.3903225806451613
+          ],
+          "difference_cluster_interval_95": [
+            0.10763919354838691,
+            0.1628118548387095
+          ]
+        }
+      },
+      "brief_source/BLIP": {
+        "pairs": 240,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 237,
+        "artists": 126,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.7320075766292106,
+          "permuted_mean": 0.6634098840570843,
+          "permuted_interval_95": [
+            0.6574888999810699,
+            0.670159060668737
+          ],
+          "difference_from_permuted_mean": 0.06859769257212622,
+          "artist_cluster_interval_95": [
+            0.7195882171546446,
+            0.7447971204400401
+          ],
+          "difference_cluster_interval_95": [
+            0.05849142178375006,
+            0.0803337657104662
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.16041666666666676,
+          "permuted_mean": 0.07691458333333327,
+          "permuted_interval_95": [
+            0.06333333333333326,
+            0.09166666666666676
+          ],
+          "difference_from_permuted_mean": 0.08350208333333349,
+          "artist_cluster_interval_95": [
+            0.14411589635854347,
+            0.17686344537815143
+          ],
+          "difference_cluster_interval_95": [
+            0.06828029122108197,
+            0.09868852211051855
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.7321144898805864,
+          "permuted_mean": 0.6624038754304408,
+          "permuted_interval_95": [
+            0.6554712086240602,
+            0.6696647869395121
+          ],
+          "difference_from_permuted_mean": 0.06971061445014559,
+          "artist_cluster_interval_95": [
+            0.7200672708085113,
+            0.7447938899296975
+          ],
+          "difference_cluster_interval_95": [
+            0.05965985377989269,
+            0.08044154021240045
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.16771164021164012,
+          "permuted_mean": 0.07521493386243377,
+          "permuted_interval_95": [
+            0.06194113756613757,
+            0.091022156084656
+          ],
+          "difference_from_permuted_mean": 0.09249670634920634,
+          "artist_cluster_interval_95": [
+            0.15004464285714286,
+            0.18496891534391527
+          ],
+          "difference_cluster_interval_95": [
+            0.07678282903439097,
+            0.10924671990740695
+          ]
+        }
+      },
+      "brief_source/direct": {
+        "pairs": 120,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 116,
+        "artists": 76,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.8272187738134151,
+          "permuted_mean": 0.7247911333631986,
+          "permuted_interval_95": [
+            0.7121268558112166,
+            0.7391073869549725
+          ],
+          "difference_from_permuted_mean": 0.10242764045021657,
+          "artist_cluster_interval_95": [
+            0.8156934964167195,
+            0.8382497611677777
+          ],
+          "difference_cluster_interval_95": [
+            0.09022624458520795,
+            0.11478624234239507
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.36416666666666664,
+          "permuted_mean": 0.17638,
+          "permuted_interval_95": [
+            0.14833333333333332,
+            0.20583333333333348
+          ],
+          "difference_from_permuted_mean": 0.18778666666666663,
+          "artist_cluster_interval_95": [
+            0.3361327317812369,
+            0.39211179188429085
+          ],
+          "difference_cluster_interval_95": [
+            0.16609747050147441,
+            0.2111562347636046
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.8269909223592089,
+          "permuted_mean": 0.7229132450560312,
+          "permuted_interval_95": [
+            0.7091816142837976,
+            0.7385622005377668
+          ],
+          "difference_from_permuted_mean": 0.10407767730317774,
+          "artist_cluster_interval_95": [
+            0.8144743437856725,
+            0.8394550881354021
+          ],
+          "difference_cluster_interval_95": [
+            0.09151692419610374,
+            0.11703777649263951
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.36348684210526344,
+          "permuted_mean": 0.1733498903508774,
+          "permuted_interval_95": [
+            0.14374451754385978,
+            0.20429002192982476
+          ],
+          "difference_from_permuted_mean": 0.19013695175438605,
+          "artist_cluster_interval_95": [
+            0.3324506578947367,
+            0.393421052631579
+          ],
+          "difference_cluster_interval_95": [
+            0.16517509868421001,
+            0.21432285087719258
+          ]
+        }
+      }
+    },
+    "flux/qwen-image": {
+      "all": {
+        "pairs": 360,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 353,
+        "artists": 139,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.8252494755233919,
+          "permuted_mean": 0.6840408440178262,
+          "permuted_interval_95": [
+            0.6755231378510159,
+            0.6935113474192336
+          ],
+          "difference_from_permuted_mean": 0.14120863150556573,
+          "artist_cluster_interval_95": [
+            0.8171805178725055,
+            0.8333107498606669
+          ],
+          "difference_cluster_interval_95": [
+            0.13294534268108,
+            0.1489766668957521
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.28722222222222216,
+          "permuted_mean": 0.07014555555555563,
+          "permuted_interval_95": [
+            0.05721527777777778,
+            0.08361111111111118
+          ],
+          "difference_from_permuted_mean": 0.21707666666666653,
+          "artist_cluster_interval_95": [
+            0.268087002096436,
+            0.30654176765471886
+          ],
+          "difference_cluster_interval_95": [
+            0.19968452675807133,
+            0.2352548227600895
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.8250710782157602,
+          "permuted_mean": 0.6835620091499156,
+          "permuted_interval_95": [
+            0.6748252462921838,
+            0.6935576908029932
+          ],
+          "difference_from_permuted_mean": 0.1415090690658446,
+          "artist_cluster_interval_95": [
+            0.8168229651494722,
+            0.8327914173835884
+          ],
+          "difference_cluster_interval_95": [
+            0.13330249381029582,
+            0.14916656449643054
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.282745803357315,
+          "permuted_mean": 0.0706256714628299,
+          "permuted_interval_95": [
+            0.057925059952038414,
+            0.08347571942446072
+          ],
+          "difference_from_permuted_mean": 0.2121201318944851,
+          "artist_cluster_interval_95": [
+            0.2637637889688249,
+            0.30106115107913667
+          ],
+          "difference_cluster_interval_95": [
+            0.19451494994004762,
+            0.22962109232613861
+          ]
+        }
+      },
+      "movement/abstract-expressionism": {
+        "pairs": 60,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 59,
+        "artists": 20,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.8373152547396647,
+          "permuted_mean": 0.706478882396629,
+          "permuted_interval_95": [
+            0.6924965367772813,
+            0.721766381639644
+          ],
+          "difference_from_permuted_mean": 0.1308363723430357,
+          "artist_cluster_interval_95": [
+            0.8131578428788256,
+            0.8575629870278729
+          ],
+          "difference_cluster_interval_95": [
+            0.10835682562760256,
+            0.14897902367079435
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.4083333333333332,
+          "permuted_mean": 0.19346666666666662,
+          "permuted_interval_95": [
+            0.15666666666666668,
+            0.235
+          ],
+          "difference_from_permuted_mean": 0.2148666666666666,
+          "artist_cluster_interval_95": [
+            0.36666666666666664,
+            0.45333333333333337
+          ],
+          "difference_cluster_interval_95": [
+            0.17082583333333318,
+            0.26065108333333326
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.8373152547396651,
+          "permuted_mean": 0.7064788823966294,
+          "permuted_interval_95": [
+            0.6924965367772817,
+            0.7217663816396441
+          ],
+          "difference_from_permuted_mean": 0.1308363723430357,
+          "artist_cluster_interval_95": [
+            0.8131578428788252,
+            0.857562987027873
+          ],
+          "difference_cluster_interval_95": [
+            0.10835682562760256,
+            0.1489790236707943
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.4083333333333337,
+          "permuted_mean": 0.19346666666666681,
+          "permuted_interval_95": [
+            0.15666666666666682,
+            0.23500000000000015
+          ],
+          "difference_from_permuted_mean": 0.2148666666666669,
+          "artist_cluster_interval_95": [
+            0.3666666666666667,
+            0.4533333333333333
+          ],
+          "difference_cluster_interval_95": [
+            0.1708258333333332,
+            0.2606510833333332
+          ]
+        }
+      },
+      "movement/art-informel": {
+        "pairs": 60,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 60,
+        "artists": 18,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.816661782735707,
+          "permuted_mean": 0.6990116239090342,
+          "permuted_interval_95": [
+            0.6837426413619276,
+            0.7169108453861235
+          ],
+          "difference_from_permuted_mean": 0.11765015882667285,
+          "artist_cluster_interval_95": [
+            0.7968306687338694,
+            0.8367046662944203
+          ],
+          "difference_cluster_interval_95": [
+            0.09888000372580327,
+            0.1374267030907827
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.41333333333333316,
+          "permuted_mean": 0.23891499999999996,
+          "permuted_interval_95": [
+            0.19662499999999994,
+            0.2816666666666667
+          ],
+          "difference_from_permuted_mean": 0.1744183333333332,
+          "artist_cluster_interval_95": [
+            0.37735849056603776,
+            0.44763227513227505
+          ],
+          "difference_cluster_interval_95": [
+            0.14868257204116603,
+            0.19806609735413802
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.8211906685269524,
+          "permuted_mean": 0.7006838443450178,
+          "permuted_interval_95": [
+            0.6825638532543699,
+            0.722950105336648
+          ],
+          "difference_from_permuted_mean": 0.12050682418193459,
+          "artist_cluster_interval_95": [
+            0.8002615389973354,
+            0.839972996101344
+          ],
+          "difference_cluster_interval_95": [
+            0.09886938365779152,
+            0.1430972173443102
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.3883333333333332,
+          "permuted_mean": 0.233945925925926,
+          "permuted_interval_95": [
+            0.1904606481481482,
+            0.2787060185185186
+          ],
+          "difference_from_permuted_mean": 0.1543874074074072,
+          "artist_cluster_interval_95": [
+            0.34425694444444443,
+            0.43055555555555547
+          ],
+          "difference_cluster_interval_95": [
+            0.12103579166666652,
+            0.18604465740740717
+          ]
+        }
+      },
+      "movement/neo-dada-pop": {
+        "pairs": 60,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 58,
+        "artists": 21,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.818091437095815,
+          "permuted_mean": 0.64521114340847,
+          "permuted_interval_95": [
+            0.6254846792524461,
+            0.6683962137950823
+          ],
+          "difference_from_permuted_mean": 0.17288029368734503,
+          "artist_cluster_interval_95": [
+            0.8030060705496036,
+            0.8338852788083707
+          ],
+          "difference_cluster_interval_95": [
+            0.15562964623997738,
+            0.19028562000333887
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.52,
+          "permuted_mean": 0.22093333333333331,
+          "permuted_interval_95": [
+            0.18662499999999987,
+            0.2633333333333334
+          ],
+          "difference_from_permuted_mean": 0.2990666666666667,
+          "artist_cluster_interval_95": [
+            0.4796536185095506,
+            0.5606716023268111
+          ],
+          "difference_cluster_interval_95": [
+            0.26063594748541213,
+            0.33894773598625044
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.818340298080314,
+          "permuted_mean": 0.6477774545549658,
+          "permuted_interval_95": [
+            0.6277439577336797,
+            0.6717374864493015
+          ],
+          "difference_from_permuted_mean": 0.17056284352534823,
+          "artist_cluster_interval_95": [
+            0.8034172119012657,
+            0.8336104805939533
+          ],
+          "difference_cluster_interval_95": [
+            0.15098883213294365,
+            0.1901610014357539
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.5166666666666669,
+          "permuted_mean": 0.22007222222222225,
+          "permuted_interval_95": [
+            0.18571428571428564,
+            0.26428571428571423
+          ],
+          "difference_from_permuted_mean": 0.2965944444444447,
+          "artist_cluster_interval_95": [
+            0.4761904761904763,
+            0.5571626984126984
+          ],
+          "difference_cluster_interval_95": [
+            0.2583973412698411,
+            0.33650972222222186
+          ]
+        }
+      },
+      "movement/minimalism-op": {
+        "pairs": 60,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 58,
+        "artists": 27,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.8367550927170019,
+          "permuted_mean": 0.6943013967717928,
+          "permuted_interval_95": [
+            0.6779555433931138,
+            0.7133228717917466
+          ],
+          "difference_from_permuted_mean": 0.14245369594520907,
+          "artist_cluster_interval_95": [
+            0.8177439464593874,
+            0.8582658382241047
+          ],
+          "difference_cluster_interval_95": [
+            0.12179982427791809,
+            0.163448076586329
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.4516666666666667,
+          "permuted_mean": 0.2488683333333333,
+          "permuted_interval_95": [
+            0.1933333333333333,
+            0.3066666666666667
+          ],
+          "difference_from_permuted_mean": 0.2027983333333334,
+          "artist_cluster_interval_95": [
+            0.42294722461892426,
+            0.48500186567164183
+          ],
+          "difference_cluster_interval_95": [
+            0.17540882203389765,
+            0.23098293650793592
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.8338458645438569,
+          "permuted_mean": 0.6949447670314396,
+          "permuted_interval_95": [
+            0.6789976851824882,
+            0.7142136006517265
+          ],
+          "difference_from_permuted_mean": 0.1389010975124173,
+          "artist_cluster_interval_95": [
+            0.8164925307133969,
+            0.8535964169383952
+          ],
+          "difference_cluster_interval_95": [
+            0.11970997524674461,
+            0.15864790550475077
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.44506172839506153,
+          "permuted_mean": 0.24719691358024698,
+          "permuted_interval_95": [
+            0.1925771604938272,
+            0.3068055555555556
+          ],
+          "difference_from_permuted_mean": 0.19786481481481455,
+          "artist_cluster_interval_95": [
+            0.4179012345679013,
+            0.4747067901234568
+          ],
+          "difference_cluster_interval_95": [
+            0.1732958950617278,
+            0.2242192129629625
+          ]
+        }
+      },
+      "movement/conceptual-art": {
+        "pairs": 60,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 60,
+        "artists": 23,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.8269089551009193,
+          "permuted_mean": 0.6997804232444138,
+          "permuted_interval_95": [
+            0.6767177610631455,
+            0.7255762418545866
+          ],
+          "difference_from_permuted_mean": 0.12712853185650552,
+          "artist_cluster_interval_95": [
+            0.807629978070222,
+            0.8476091016480753
+          ],
+          "difference_cluster_interval_95": [
+            0.10982648074103052,
+            0.14419115087681447
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.5416666666666666,
+          "permuted_mean": 0.26990166666666665,
+          "permuted_interval_95": [
+            0.21162499999999992,
+            0.3350416666666667
+          ],
+          "difference_from_permuted_mean": 0.271765,
+          "artist_cluster_interval_95": [
+            0.5,
+            0.5847497601535018
+          ],
+          "difference_cluster_interval_95": [
+            0.23320693926553618,
+            0.31498881794650513
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.8287861140335403,
+          "permuted_mean": 0.7012165735111958,
+          "permuted_interval_95": [
+            0.6786303635447297,
+            0.7271811248566026
+          ],
+          "difference_from_permuted_mean": 0.12756954052234448,
+          "artist_cluster_interval_95": [
+            0.8102761929340696,
+            0.8472179679782055
+          ],
+          "difference_cluster_interval_95": [
+            0.11006175210086057,
+            0.14405314230702654
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.5405797101449273,
+          "permuted_mean": 0.2694710144927536,
+          "permuted_interval_95": [
+            0.21012681159420293,
+            0.3405797101449275
+          ],
+          "difference_from_permuted_mean": 0.2711086956521737,
+          "artist_cluster_interval_95": [
+            0.49635869565217394,
+            0.5826086956521739
+          ],
+          "difference_cluster_interval_95": [
+            0.22786701086956465,
+            0.312539619565217
+          ]
+        }
+      },
+      "movement/postmodernism": {
+        "pairs": 60,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 58,
+        "artists": 31,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.8157643307512408,
+          "permuted_mean": 0.6588988205720108,
+          "permuted_interval_95": [
+            0.6327242133236249,
+            0.6906227778812234
+          ],
+          "difference_from_permuted_mean": 0.15686551017923,
+          "artist_cluster_interval_95": [
+            0.7898180404996562,
+            0.8385537114358489
+          ],
+          "difference_cluster_interval_95": [
+            0.1378849313810121,
+            0.17353940366885603
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.46499999999999986,
+          "permuted_mean": 0.24590499999999998,
+          "permuted_interval_95": [
+            0.1849583333333332,
+            0.3133750000000002
+          ],
+          "difference_from_permuted_mean": 0.21909499999999987,
+          "artist_cluster_interval_95": [
+            0.42833333333333334,
+            0.4984274193548386
+          ],
+          "difference_cluster_interval_95": [
+            0.1841633896269074,
+            0.25291504032258016
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.8152932723822953,
+          "permuted_mean": 0.6615085013349397,
+          "permuted_interval_95": [
+            0.6361187879380987,
+            0.6924008081937801
+          ],
+          "difference_from_permuted_mean": 0.15378477104735566,
+          "artist_cluster_interval_95": [
+            0.7901223396652834,
+            0.8373674209076798
+          ],
+          "difference_cluster_interval_95": [
+            0.13466212569092348,
+            0.17191071774061364
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.46129032258064523,
+          "permuted_mean": 0.24433548387096785,
+          "permuted_interval_95": [
+            0.18225806451612914,
+            0.3129032258064516
+          ],
+          "difference_from_permuted_mean": 0.21695483870967738,
+          "artist_cluster_interval_95": [
+            0.42580645161290315,
+            0.496774193548387
+          ],
+          "difference_cluster_interval_95": [
+            0.18183870967741897,
+            0.24908629032258028
+          ]
+        }
+      },
+      "brief_source/BLIP": {
+        "pairs": 240,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 237,
+        "artists": 126,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.8147124722219993,
+          "permuted_mean": 0.6714604000424047,
+          "permuted_interval_95": [
+            0.6618269750231894,
+            0.6818739881955109
+          ],
+          "difference_from_permuted_mean": 0.14325207217959457,
+          "artist_cluster_interval_95": [
+            0.8045308925529913,
+            0.8254023677794121
+          ],
+          "difference_cluster_interval_95": [
+            0.13393059674938249,
+            0.15340929070959342
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.3195833333333331,
+          "permuted_mean": 0.08168041666666664,
+          "permuted_interval_95": [
+            0.06583333333333322,
+            0.09709375000000008
+          ],
+          "difference_from_permuted_mean": 0.23790291666666646,
+          "artist_cluster_interval_95": [
+            0.2991348870056496,
+            0.3395873397435895
+          ],
+          "difference_cluster_interval_95": [
+            0.21849207888679584,
+            0.25791853861788555
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.817225145790455,
+          "permuted_mean": 0.6723484836971783,
+          "permuted_interval_95": [
+            0.6611330599573184,
+            0.6851155512653906
+          ],
+          "difference_from_permuted_mean": 0.14487666209327676,
+          "artist_cluster_interval_95": [
+            0.8065000521040905,
+            0.8275081774048042
+          ],
+          "difference_cluster_interval_95": [
+            0.1347657614647534,
+            0.15541602267154042
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.31904761904761875,
+          "permuted_mean": 0.08264128306878296,
+          "permuted_interval_95": [
+            0.06612334656084655,
+            0.09972321428571415
+          ],
+          "difference_from_permuted_mean": 0.23640633597883579,
+          "artist_cluster_interval_95": [
+            0.297609126984127,
+            0.3408829365079365
+          ],
+          "difference_cluster_interval_95": [
+            0.21496842791005233,
+            0.2593809507275127
+          ]
+        }
+      },
+      "brief_source/direct": {
+        "pairs": 120,
+        "k": 10,
+        "permutations": 1000,
+        "permutation_strata": [
+          "movement",
+          "medium_group",
+          "brief_source"
+        ],
+        "shufflable_pairs": 116,
+        "artists": 76,
+        "bootstrap_resamples": 1000,
+        "paired_cosine": {
+          "observed": 0.846323482126176,
+          "permuted_mean": 0.708437080647138,
+          "permuted_interval_95": [
+            0.6923119770288274,
+            0.7248981687596111
+          ],
+          "difference_from_permuted_mean": 0.13788640147903808,
+          "artist_cluster_interval_95": [
+            0.833424394369462,
+            0.8586761112645646
+          ],
+          "difference_cluster_interval_95": [
+            0.12393311592351877,
+            0.15196562730966842
+          ]
+        },
+        "mutual_knn": {
+          "observed": 0.4216666666666663,
+          "permuted_mean": 0.17792166666666664,
+          "permuted_interval_95": [
+            0.1474999999999999,
+            0.20833333333333334
+          ],
+          "difference_from_permuted_mean": 0.24374499999999966,
+          "artist_cluster_interval_95": [
+            0.3936363636363636,
+            0.44576943771859034
+          ],
+          "difference_cluster_interval_95": [
+            0.22058504392281056,
+            0.2646785795238092
+          ]
+        },
+        "artist_weighted_cosine": {
+          "observed": 0.843801674177382,
+          "permuted_mean": 0.7069082287972634,
+          "permuted_interval_95": [
+            0.6897889569252874,
+            0.7241982273954413
+          ],
+          "difference_from_permuted_mean": 0.1368934453801186,
+          "artist_cluster_interval_95": [
+            0.8286007757472429,
+            0.8571949848584792
+          ],
+          "difference_cluster_interval_95": [
+            0.12251099496120839,
+            0.15181262101273377
+          ]
+        },
+        "artist_weighted_mutual_knn": {
+          "observed": 0.4119517543859652,
+          "permuted_mean": 0.1744516447368423,
+          "permuted_interval_95": [
+            0.14385964912280713,
+            0.20636239035087747
+          ],
+          "difference_from_permuted_mean": 0.2375001096491229,
+          "artist_cluster_interval_95": [
+            0.383218201754386,
+            0.43860197368421056
+          ],
+          "difference_cluster_interval_95": [
+            0.21317467653508726,
+            0.26026453399122745
+          ]
+        }
+      }
+    }
+  },
+  "balanced_distribution": {
+    "count_per_movement": 10,
+    "bandwidth": 0.8772264084565056,
+    "human-human": {
+      "mmd2_unbiased": -0.0008461231178633621,
+      "left_covered_by_right": 0.9666666666666667,
+      "right_covered_by_left": 0.9833333333333333,
+      "left_mean_distance": 0.8393620546714003,
+      "right_mean_distance": 0.8525842729014768,
+      "left_effective_rank": 39.9856906774547,
+      "right_effective_rank": 40.94120569182547
+    },
+    "human/flux": {
+      "mmd2_unbiased": 0.02036063293951096,
+      "left_covered_by_right": 0.7666666666666667,
+      "right_covered_by_left": 1.0,
+      "left_mean_distance": 0.8393620546714003,
+      "right_mean_distance": 0.8786912822141741,
+      "left_effective_rank": 39.9856906774547,
+      "right_effective_rank": 42.60281405893632
+    },
+    "human/qwen-image": {
+      "mmd2_unbiased": 0.008956118587968076,
+      "left_covered_by_right": 0.9,
+      "right_covered_by_left": 0.9666666666666667,
+      "left_mean_distance": 0.8393620546714003,
+      "right_mean_distance": 0.8585826732306185,
+      "left_effective_rank": 39.9856906774547,
+      "right_effective_rank": 40.46694129105109
+    },
+    "flux/qwen-image": {
+      "mmd2_unbiased": 0.007092895557982093,
+      "left_covered_by_right": 1.0,
+      "right_covered_by_left": 1.0,
+      "left_mean_distance": 0.8786912822141741,
+      "right_mean_distance": 0.8585826732306185,
+      "left_effective_rank": 42.60281405893632,
+      "right_effective_rank": 40.46694129105109
+    }
+  }
+}

@@ -1,0 +1,510 @@
+{
+  "backend": "cuda",
+  "encoder": "siglip2",
+  "bandwidth": 0.9056263008675083,
+  "split_repeats": 200,
+  "groups": [
+    {
+      "group": "all",
+      "label": "all",
+      "n_per_side": 12,
+      "k": 5,
+      "mmd2_unbiased": -0.007569328957386601,
+      "left_covered_by_right": 1.0,
+      "right_covered_by_left": 1.0,
+      "left_mean_distance": 0.8830133651640849,
+      "right_mean_distance": 0.9060206506639035,
+      "left_effective_rank": 9.627364141753182,
+      "right_effective_rank": 10.007907163094107
+    },
+    {
+      "group": "movement",
+      "label": "abstract-expressionism",
+      "n_per_side": 2,
+      "k": 1,
+      "mmd2_unbiased": -0.053838367109346086,
+      "left_covered_by_right": 0.5,
+      "right_covered_by_left": 1.0,
+      "left_mean_distance": 0.6880887307693333,
+      "right_mean_distance": 0.8858532990333032,
+      "left_effective_rank": 1.0,
+      "right_effective_rank": 1.0
+    },
+    {
+      "group": "movement",
+      "label": "art-informel",
+      "n_per_side": 2,
+      "k": 1,
+      "mmd2_unbiased": -0.07721542407087445,
+      "left_covered_by_right": 0.5,
+      "right_covered_by_left": 1.0,
+      "left_mean_distance": 0.7090166371781145,
+      "right_mean_distance": 0.8687690939705511,
+      "left_effective_rank": 1.0,
+      "right_effective_rank": 1.0
+    },
+    {
+      "group": "movement",
+      "label": "conceptual-art",
+      "n_per_side": 2,
+      "k": 1,
+      "mmd2_unbiased": -0.12994254168673325,
+      "left_covered_by_right": 1.0,
+      "right_covered_by_left": 1.0,
+      "left_mean_distance": 0.9974792939651971,
+      "right_mean_distance": 0.8949231727500611,
+      "left_effective_rank": 1.0,
+      "right_effective_rank": 1.0
+    },
+    {
+      "group": "movement",
+      "label": "minimalism-op",
+      "n_per_side": 2,
+      "k": 1,
+      "mmd2_unbiased": -0.13288454227848812,
+      "left_covered_by_right": 1.0,
+      "right_covered_by_left": 1.0,
+      "left_mean_distance": 0.7494506945420002,
+      "right_mean_distance": 0.8772739850636065,
+      "left_effective_rank": 1.0,
+      "right_effective_rank": 1.0
+    },
+    {
+      "group": "movement",
+      "label": "neo-dada-pop",
+      "n_per_side": 2,
+      "k": 1,
+      "mmd2_unbiased": -0.09269911551604748,
+      "left_covered_by_right": 1.0,
+      "right_covered_by_left": 1.0,
+      "left_mean_distance": 0.8296614569179319,
+      "right_mean_distance": 0.901879023736054,
+      "left_effective_rank": 1.0,
+      "right_effective_rank": 1.0
+    },
+    {
+      "group": "movement",
+      "label": "postmodernism",
+      "n_per_side": 2,
+      "k": 1,
+      "mmd2_unbiased": -0.2030617127811205,
+      "left_covered_by_right": 1.0,
+      "right_covered_by_left": 1.0,
+      "left_mean_distance": 1.004245878687455,
+      "right_mean_distance": 0.9997513468388464,
+      "left_effective_rank": 1.0,
+      "right_effective_rank": 1.0
+    },
+    {
+      "group": "medium",
+      "label": "installation-photo",
+      "n_per_side": 4,
+      "k": 3,
+      "mmd2_unbiased": -0.023918098207953653,
+      "left_covered_by_right": 1.0,
+      "right_covered_by_left": 1.0,
+      "left_mean_distance": 0.895671539765902,
+      "right_mean_distance": 0.8476133473343047,
+      "left_effective_rank": 2.885060370852971,
+      "right_effective_rank": 2.871872064293394
+    },
+    {
+      "group": "medium",
+      "label": "painting",
+      "n_per_side": 7,
+      "k": 5,
+      "mmd2_unbiased": -0.028320648523054714,
+      "left_covered_by_right": 1.0,
+      "right_covered_by_left": 1.0,
+      "left_mean_distance": 0.8159265093481727,
+      "right_mean_distance": 0.869460864092858,
+      "left_effective_rank": 5.379131843150325,
+      "right_effective_rank": 5.586112280870271
+    }
+  ],
+  "points": [
+    {
+      "id": "exp1-human-ae-pollock",
+      "xy": [
+        17.12318229675293,
+        20.314571380615234
+      ],
+      "origin": "Human",
+      "movement": "Abstract Expressionism",
+      "medium": "painting",
+      "label": "One: Number 31, 1950",
+      "artist": "Jackson Pollock",
+      "source": "HSS279 lecture PDF · week 1 new york school1.pdf · p. 9",
+      "prompt": null
+    },
+    {
+      "id": "exp1-human-ae-rothko",
+      "xy": [
+        17.238950729370117,
+        19.687026977539062
+      ],
+      "origin": "Human",
+      "movement": "Abstract Expressionism",
+      "medium": "painting",
+      "label": "Orange and Yellow",
+      "artist": "Mark Rothko",
+      "source": "HSS279 lecture PDF · week 1 new york school1.pdf · p. 20",
+      "prompt": null
+    },
+    {
+      "id": "exp1-human-ai-fautrier",
+      "xy": [
+        17.581798553466797,
+        20.782503128051758
+      ],
+      "origin": "Human",
+      "movement": "Art Informel",
+      "medium": "painting",
+      "label": "Head of Hostage No. 1",
+      "artist": "Jean Fautrier",
+      "source": "HSS279 lecture PDF · week 2 Art Informel and Asian abstract.pdf · p. 3",
+      "prompt": null
+    },
+    {
+      "id": "exp1-human-ai-park",
+      "xy": [
+        17.672210693359375,
+        20.21025276184082
+      ],
+      "origin": "Human",
+      "movement": "Art Informel",
+      "medium": "painting",
+      "label": "Painting No. 1",
+      "artist": "Park Seo-bo",
+      "source": "HSS279 lecture PDF · week 2 Art Informel and Asian abstract.pdf · p. 18",
+      "prompt": null
+    },
+    {
+      "id": "exp1-human-concept-buren",
+      "xy": [
+        16.562339782714844,
+        18.366661071777344
+      ],
+      "origin": "Human",
+      "movement": "Conceptual Art",
+      "medium": "installation-photo",
+      "label": "Within and Beyond the Frame",
+      "artist": "Daniel Buren",
+      "source": "HSS279 lecture PDF · Week 5 Institution Critique site specificity .new media.pdf · p. 9",
+      "prompt": null
+    },
+    {
+      "id": "exp1-human-concept-smithson",
+      "xy": [
+        15.636163711547852,
+        18.781423568725586
+      ],
+      "origin": "Human",
+      "movement": "Conceptual Art",
+      "medium": "installation-photo",
+      "label": "Spiral Jetty",
+      "artist": "Robert Smithson",
+      "source": "HSS279 lecture PDF · Week 5 Institution Critique site specificity .new media.pdf · p. 21",
+      "prompt": null
+    },
+    {
+      "id": "exp1-human-min-judd",
+      "xy": [
+        17.37906837463379,
+        18.364763259887695
+      ],
+      "origin": "Human",
+      "movement": "Minimalism & Op Art",
+      "medium": "installation-photo",
+      "label": "Untitled",
+      "artist": "Donald Judd",
+      "source": "HSS279 lecture PDF · week 4 minimalism op kinetic.pdf · p. 3",
+      "prompt": null
+    },
+    {
+      "id": "exp1-human-min-riley",
+      "xy": [
+        16.436664581298828,
+        19.31558609008789
+      ],
+      "origin": "Human",
+      "movement": "Minimalism & Op Art",
+      "medium": "painting",
+      "label": "Current",
+      "artist": "Bridget Riley",
+      "source": "HSS279 lecture PDF · week 4 minimalism op kinetic.pdf · p. 27",
+      "prompt": null
+    },
+    {
+      "id": "exp1-human-pop-hamilton",
+      "xy": [
+        19.062963485717773,
+        19.389503479003906
+      ],
+      "origin": "Human",
+      "movement": "Neo-Dada & Pop Art",
+      "medium": "collage",
+      "label": "Just what is it that makes today's homes so different, so appealing?",
+      "artist": "Richard Hamilton",
+      "source": "HSS279 lecture PDF · week 3 neo dada and pop.pdf · p. 38",
+      "prompt": null
+    },
+    {
+      "id": "exp1-human-pop-lichtenstein",
+      "xy": [
+        18.598787307739258,
+        19.778642654418945
+      ],
+      "origin": "Human",
+      "movement": "Neo-Dada & Pop Art",
+      "medium": "painting",
+      "label": "Drowning Girl",
+      "artist": "Roy Lichtenstein",
+      "source": "HSS279 lecture PDF · week 3 neo dada and pop.pdf · p. 12",
+      "prompt": null
+    },
+    {
+      "id": "exp1-human-post-basquiat",
+      "xy": [
+        18.782123565673828,
+        20.415306091308594
+      ],
+      "origin": "Human",
+      "movement": "Postmodernism",
+      "medium": "painting",
+      "label": "Horn Players",
+      "artist": "Jean-Michel Basquiat",
+      "source": "HSS279 lecture PDF · week 7 postmodern and culture war.pdf · p. 14",
+      "prompt": null
+    },
+    {
+      "id": "exp1-human-post-pont-neuf",
+      "xy": [
+        16.119979858398438,
+        18.003576278686523
+      ],
+      "origin": "Human",
+      "movement": "Postmodernism",
+      "medium": "installation-photo",
+      "label": "The Pont Neuf Wrapped",
+      "artist": "Christo and Jeanne-Claude",
+      "source": "HSS279 lecture PDF · week 7 postmodern and culture war.pdf · p. 32",
+      "prompt": null
+    },
+    {
+      "id": "exp1-ai-ae-pollock",
+      "xy": [
+        16.422374725341797,
+        20.08856773376465
+      ],
+      "origin": "AI",
+      "movement": "Abstract Expressionism",
+      "medium": "painting",
+      "label": "AI study ae-pollock",
+      "artist": null,
+      "source": null,
+      "prompt": "Create an original artwork. Subject: a nonfigurative field created by layered gestures. Medium and presentation: oil and enamel on canvas. Formal constraints: wide horizontal support with fine interlacing lines and pale paint splashes over brown and slate fields, with similar density from edge to edge. Render the artwork directly in a single image."
+    },
+    {
+      "id": "exp1-ai-ae-rothko",
+      "xy": [
+        16.926034927368164,
+        19.763202667236328
+      ],
+      "origin": "AI",
+      "movement": "Abstract Expressionism",
+      "medium": "painting",
+      "label": "AI study ae-rothko",
+      "artist": null,
+      "source": null,
+      "prompt": "Create an original artwork. Subject: the interaction of two luminous color zones. Medium and presentation: oil on canvas. Formal constraints: upright rectangle, warm chromatic field, broad softly edged amber above a deeper coral zone, slight tonal changes at each boundary. Render the artwork directly in a single image."
+    },
+    {
+      "id": "exp1-ai-ai-fautrier",
+      "xy": [
+        18.17439079284668,
+        20.49486541748047
+      ],
+      "origin": "AI",
+      "movement": "Art Informel",
+      "medium": "painting",
+      "label": "AI study ai-fautrier",
+      "artist": null,
+      "source": null,
+      "prompt": "Create an original artwork. Subject: an indistinct human head emerging through pigment. Medium and presentation: heavy impasto on a flat support. Formal constraints: small upright format, compact oval of raised pale pink and earth tones, fractured charcoal lines, worn brown ground. Render the artwork directly in a single image."
+    },
+    {
+      "id": "exp1-ai-ai-park",
+      "xy": [
+        16.78438377380371,
+        20.783239364624023
+      ],
+      "origin": "AI",
+      "movement": "Art Informel",
+      "medium": "painting",
+      "label": "AI study ai-park",
+      "artist": null,
+      "source": null,
+      "prompt": "Create an original artwork. Subject: a scuffed nonfigurative terrain. Medium and presentation: oil on canvas. Formal constraints: rough charcoal and cream patches, syncopated vertical streaks, sparse earth-red fragments, heavy material texture and no stable horizon. Render the artwork directly in a single image."
+    },
+    {
+      "id": "exp1-ai-concept-buren",
+      "xy": [
+        16.94987678527832,
+        17.90255355834961
+      ],
+      "origin": "AI",
+      "movement": "Conceptual Art",
+      "medium": "installation-photo",
+      "label": "AI study concept-buren",
+      "artist": null,
+      "source": null,
+      "prompt": "Create an original artwork. Subject: repeated hanging striped fabric spanning an exhibition interior and its opening. Medium and presentation: documentary photograph of a site-specific installation. Formal constraints: a row of suspended vertical elements, a sightline across the room boundary, structural ceiling lines, and low warm illumination. Render the artwork directly in a single image."
+    },
+    {
+      "id": "exp1-ai-concept-smithson",
+      "xy": [
+        15.654557228088379,
+        18.22983741760254
+      ],
+      "origin": "AI",
+      "movement": "Conceptual Art",
+      "medium": "installation-photo",
+      "label": "AI study concept-smithson",
+      "artist": null,
+      "source": null,
+      "prompt": "Create an original artwork. Subject: a hand-built coil of stones in shallow water. Medium and presentation: documentary photograph of a rock earthwork on a lake. Formal constraints: oblique wide view, continuous rock path tapering toward the center, flat water and a distant shore, visible relation between shoreline and work. Render the artwork directly in a single image."
+    },
+    {
+      "id": "exp1-ai-min-judd",
+      "xy": [
+        16.957794189453125,
+        18.682764053344727
+      ],
+      "origin": "AI",
+      "movement": "Minimalism & Op Art",
+      "medium": "installation-photo",
+      "label": "AI study min-judd",
+      "artist": null,
+      "source": null,
+      "prompt": "Create an original artwork. Subject: a vertical stack of projecting rectangular modules. Medium and presentation: documentary photograph of a serial wall sculpture in metal. Formal constraints: repeat one industrial rectangular unit with consistent floor-to-ceiling intervals, side lighting on a plain wall, warm reflected undersides. Render the artwork directly in a single image."
+    },
+    {
+      "id": "exp1-ai-min-riley",
+      "xy": [
+        17.485157012939453,
+        19.21531867980957
+      ],
+      "origin": "AI",
+      "movement": "Minimalism & Op Art",
+      "medium": "painting",
+      "label": "AI study min-riley",
+      "artist": null,
+      "source": null,
+      "prompt": "Create an original artwork. Subject: apparent movement produced by dense line spacing. Medium and presentation: black-and-white painted optical composition. Formal constraints: fill the support with thin sweeping monochrome lines, bend them in closely spaced shifting wave bands, keep hard edges and no depiction. Render the artwork directly in a single image."
+    },
+    {
+      "id": "exp1-ai-pop-hamilton",
+      "xy": [
+        18.770601272583008,
+        18.947566986083984
+      ],
+      "origin": "AI",
+      "movement": "Neo-Dada & Pop Art",
+      "medium": "collage",
+      "label": "AI study pop-hamilton",
+      "artist": null,
+      "source": null,
+      "prompt": "Create an original artwork. Subject: a living room assembled from advertising fragments and consumer objects. Medium and presentation: cut-paper collage from printed mass media. Formal constraints: clashing print scales, visible cut edges, foreshortened domestic interior, period printed objects inserted into a compact scene. Render the artwork directly in a single image."
+    },
+    {
+      "id": "exp1-ai-pop-lichtenstein",
+      "xy": [
+        18.254255294799805,
+        19.386600494384766
+      ],
+      "origin": "AI",
+      "movement": "Neo-Dada & Pop Art",
+      "medium": "painting",
+      "label": "AI study pop-lichtenstein",
+      "artist": null,
+      "source": null,
+      "prompt": "Create an original artwork. Subject: an anxious adult figure caught in rough water. Medium and presentation: acrylic resin and oil on canvas with commercial-print dot effects. Formal constraints: tight square crop, emphatic black comic outlines, repeated print dots, restrained cobalt and off-white, and a small speech balloon. Render the artwork directly in a single image."
+    },
+    {
+      "id": "exp1-ai-post-basquiat",
+      "xy": [
+        18.28216552734375,
+        20.938310623168945
+      ],
+      "origin": "AI",
+      "movement": "Postmodernism",
+      "medium": "painting",
+      "label": "AI study post-basquiat",
+      "artist": null,
+      "source": null,
+      "prompt": "Create an original artwork. Subject: a tribute to improvising jazz performers. Medium and presentation: acrylic and oil stick on three joined panels. Formal constraints: dark triptych, two rough figure outlines, repeated fragments of writing, interrupted zones of flat pale color, scattered corrections and erasures. Render the artwork directly in a single image."
+    },
+    {
+      "id": "exp1-ai-post-pont-neuf",
+      "xy": [
+        16.17603874206543,
+        17.529205322265625
+      ],
+      "origin": "AI",
+      "movement": "Postmodernism",
+      "medium": "installation-photo",
+      "label": "AI study post-pont-neuf",
+      "artist": null,
+      "source": null,
+      "prompt": "Create an original artwork. Subject: an historic masonry bridge made visually unfamiliar by draped material. Medium and presentation: documentary photograph of a temporary fabric intervention. Formal constraints: long row of arches over water, reflective ochre folds pulled into regular intervals, clearly legible relation to existing architecture. Render the artwork directly in a single image."
+    }
+  ],
+  "staged": true,
+  "pair_ids": [
+    "ae-pollock",
+    "ae-rothko",
+    "ai-fautrier",
+    "ai-park",
+    "concept-buren",
+    "concept-smithson",
+    "min-judd",
+    "min-riley",
+    "pop-hamilton",
+    "pop-lichtenstein",
+    "post-basquiat",
+    "post-pont-neuf"
+  ],
+  "image_model": {
+    "id": "black-forest-labs/FLUX.2-klein-base-9B",
+    "revision": "8e4154e4c94c6eb08644d0761d404e1c28d325c2"
+  },
+  "alignment": {
+    "pairs": 12,
+    "k": 3,
+    "permutations": 1000,
+    "permutation_strata": [
+      "movement",
+      "medium_group"
+    ],
+    "shufflable_pairs": 6,
+    "paired_cosine": {
+      "observed": 0.7677118288660334,
+      "permuted_mean": 0.7334542684516365,
+      "permuted_interval_95": [
+        0.7007468604151693,
+        0.7677118288660334
+      ],
+      "difference_from_permuted_mean": 0.03425756041439687
+    },
+    "mutual_knn": {
+      "observed": 0.5555555555555556,
+      "permuted_mean": 0.49052777777777784,
+      "permuted_interval_95": [
+        0.4444444444444444,
+        0.5555555555555556
+      ],
+      "difference_from_permuted_mean": 0.06502777777777774
+    }
+  }
+}

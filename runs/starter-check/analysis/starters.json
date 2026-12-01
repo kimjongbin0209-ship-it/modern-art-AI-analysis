@@ -1,0 +1,34 @@
+{
+  "backend": "cuda",
+  "device": "cuda",
+  "artworks": [
+    "exp3-start-ae-pollock",
+    "exp3-start-ae-rothko",
+    "exp3-start-ai-fautrier",
+    "exp3-start-ai-park",
+    "exp3-start-concept-smithson",
+    "exp3-start-min-riley",
+    "exp3-start-pop-lichtenstein",
+    "exp3-start-post-basquiat"
+  ],
+  "encoders": {
+    "dinov2": {
+      "dimension": 768,
+      "D0": 1.3132609770899635,
+      "effective_rank": 6.7305093727480285,
+      "l2_norm_range": [
+        0.9999999403953552,
+        1.0
+      ]
+    },
+    "siglip2": {
+      "dimension": 768,
+      "D0": 0.8622057878395208,
+      "effective_rank": 6.187588953141513,
+      "l2_norm_range": [
+        0.9999999403953552,
+        1.0
+      ]
+    }
+  }
+}

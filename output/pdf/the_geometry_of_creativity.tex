@@ -1,0 +1,481 @@
+% !TeX program = xelatex
+% Build from this directory with latexmk -xelatex the_geometry_of_creativity.tex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[top=23mm,bottom=23mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{kotex}
+\usepackage{amsmath}
+\usepackage{unicode-math}
+\usepackage{booktabs,tabularx,array}
+\usepackage{caption,float}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{titlesec,fancyhdr}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{hyperref}
+
+\setmainfont{LibertinusSerif-Regular.otf}[
+  BoldFont=LibertinusSerif-Bold.otf,
+  ItalicFont=LibertinusSerif-Italic.otf,
+  BoldItalicFont=LibertinusSerif-BoldItalic.otf
+]
+\setsansfont{LibertinusSans-Regular.otf}[BoldFont=LibertinusSans-Bold.otf]
+\setmathfont{LibertinusMath-Regular.otf}
+\setmainhangulfont{UnBatang.ttf}[
+  BoldFont=UnBatangBold.ttf,
+  ItalicFont=UnBatang.ttf,
+  BoldItalicFont=UnBatangBold.ttf
+]
+\setsanshangulfont{UnDotum.ttf}[BoldFont=UnDotumBold.ttf]
+
+\definecolor{heading}{HTML}{1B374B}
+\definecolor{muted}{HTML}{4D5D68}
+\definecolor{rulegray}{HTML}{A5AEB5}
+\hypersetup{
+  pdftitle={The Geometry of Creativity},
+  pdfsubject={Mapping, Transformation, and Collapse of Artistic Expression in Generative AI},
+  pdfauthor={HSS279 Team Project},
+  pdflang={ko-KR},
+  colorlinks=true,
+  allcolors=heading
+}
+
+\linespread{1.15}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{0.35em plus 0.1em minus 0.05em}
+\setlength{\emergencystretch}{2em}
+\setlength{\headsep}{5.5mm}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+
+\titleformat{\section}{\Large\sffamily\bfseries\color{heading}}{\thesection}{0.65em}{}
+\titleformat{\subsection}{\large\sffamily\bfseries\color{heading}}{\thesubsection}{0.65em}{}
+\titlespacing*{\section}{0pt}{1.1em plus 0.2em}{0.45em}
+\titlespacing*{\subsection}{0pt}{0.9em plus 0.15em}{0.35em}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted}The Geometry of Creativity}
+\fancyhead[R]{\small\sffamily\color{muted}HSS279}
+\fancyfoot[C]{\small\sffamily\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\headrule}{%
+  {\color{rulegray}\hrule width \headwidth height \headrulewidth}%
+  \vskip-\headrulewidth
+}
+\fancypagestyle{firstpage}{%
+  \fancyhf{}
+  \fancyfoot[C]{\small\sffamily\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+}
+
+\renewcommand{\tablename}{표}
+\renewcommand{\figurename}{그림}
+\renewcommand{\refname}{참고문헌}
+\captionsetup{font={small,sf},labelfont=bf,labelsep=space,skip=5pt}
+\captionsetup[table]{position=top}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\renewcommand{\arraystretch}{1.15}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\setlist{leftmargin=*,topsep=0.2em,itemsep=0.2em,parsep=0pt}
+
+\begin{document}
+\thispagestyle{firstpage}
+
+\begin{center}
+  {\small\sffamily\color{muted} HSS279 팀 프로젝트 연구계획 보고서 \quad 2026년 11월 24일\par}
+  \vspace{0.4em}
+  {\fontsize{31}{36}\selectfont\bfseries\color{heading} The Geometry of Creativity\par}
+  \vspace{0.2em}
+  {\large\itshape Mapping, Transformation, and Collapse of Artistic Expression in Generative AI\par}
+\end{center}
+
+\vspace{0.2em}
+\noindent{\color{rulegray}\rule{\linewidth}{0.4pt}}\par
+\vspace{0.1em}
+{\small
+\noindent\textbf{초록}\quad
+본 연구는 인간 작품과 FLUX 및 Qwen-Image 생성 이미지의 표현 구조와 창작 규칙을 비교한다. 첫 번째 실험은 현대미술 여섯 사조의 인간 작품 360점에 두 모델의 생성 이미지를 한 장씩 대응시켜 작품 간 이웃 관계와 임베딩 분포를 측정한다. 두 번째 실험은 미술사 자료와 두 모델의 창작안을 바탕으로 기존 규칙의 유지와 변혁을 평가한다. 세 번째 실험은 두 모델이 초기 작품 8점을 8세대에 걸쳐 편집할 때 규칙 변경이 표현 수렴을 완화하는지 살핀다. 작품의 표상, 창작 규칙, 생성 경로를 인터랙티브 설치에 통합한다.\par
+\smallskip
+\noindent\textbf{주제어}\quad 생성형 AI, 플라톤적 표상 가설, 변혁적 창의성, 반복 생성, 현대미술\par
+}
+\noindent{\color{rulegray}\rule{\linewidth}{0.4pt}}\par
+
+\section{서론}
+
+기하학적 추상은 재현을, 레디메이드는 작가의 직접 제작을, 개념미술은 물리적 결과물의 지위를 재검토했다. 본 연구는 이러한 전환을 바탕으로 작품의 시각적 구조와 창작 규칙을 함께 살펴본다.
+
+플라톤적 표상 가설은 서로 다른 모델에서 공통된 표상 구조가 나타날 수 있다고 본다~\cite{huh2024}. Balestriero와 LeCun은 서로 다른 관측이 잠재 상태를 공유하는 등의 조건에서 JEPA의 최적 표상이 직교변환까지 일치함을 보였다~\cite{balestriero2026}. 이 결과에서 착안해 인간과 모델의 대응 작품이 같은 작품을 이웃으로 두는지 공통 인코더로 측정한다.
+
+Boden의 변혁적 창의성은 규칙을 바꾸어 이전에 불가능했던 표현을 가능하게 한다~\cite{boden1998}. Elgammal 등의 양식 실험과 Hintze 등의 반복 생성 연구에 이어, 본 연구는 편집 경로에서 규칙 변경이 시각적 수렴을 완화하는지 검토한다~\cite{elgammal2017,hintze2026}.
+
+\section{연구 질문과 가설}
+
+\begin{description}[font=\normalfont\bfseries,style=nextline,leftmargin=1.5em]
+  \item[RQ1 \enspace 표현 공간의 유사성]
+    인간, FLUX, Qwen-Image의 작품 분포와 이웃 관계는 얼마나 일치하는가? 같은 사조·매체의 작품을 무작위로 짝지은 경우보다 실제 대응에서 이웃 중첩이 높을 것으로 예상한다.
+  \item[RQ2 \enspace 변혁적 창의성]
+    FLUX와 Qwen-Image는 바뀐 규칙이 허용하는 표현을 얼마나 구현하는가? 두 모델 모두 규칙 변혁 조건에서 새로움 점수가 높을 것으로 예상한다. 미술사의 인간 사례와는 구현과 개념적 의미를 함께 비교한다.
+  \item[RQ3 \enspace 반복 생성의 수렴]
+    직전 작품을 반복 편집할 때 표현의 다양성이 감소하는가? 규칙을 고정하면 직전 작품을 편집하는 조건에서 초기 작품을 매번 편집하는 조건보다 다양성이 더 크게 감소할 것으로 예상한다.
+  \item[RQ4 \enspace 규칙 변경과 다양성 유지]
+    AI가 창작 규칙을 바꾸면 수렴이 완화되는가? 직전 작품을 참조하는 두 조건 중, 규칙을 변경할 수 있는 조건에서 다양성이 더 높게 유지될 것으로 예상한다.
+\end{description}
+
+\Needspace{12\baselineskip}
+\section{연구 방법}
+
+실험 1과 2에서는 인간 작품, FLUX, Qwen-Image를 비교하고, 실험 3에서는 두 모델의 반복 편집을 비교한다. 이미지 표상은 DINOv2와 SigLIP 2로 각각 추출한다~\cite{dinov2,siglip2}. 각 인코더의 전처리를 모든 이미지에 동일하게 적용하고 \(\ell_2\) 정규화한 벡터에서 지표를 계산한다. UMAP은 전시용 투영에 사용한다~\cite{umap2018}.
+
+\subsection{실험 1. 인간과 AI의 표현 공간}
+
+강의와 MoMA, Tate, 휘트니 미술관에서 얻은 후보를 작가와 제작 시기로 분류한다~\cite{moma,tate,whitney}. 중복 작품과 복제 이미지를 제외하고, 초기 120점에 추가 작품 240점을 더한다. 사조마다 60점, 같은 사조에서 작가당 최대 5점을 선정하며 작가, 매체, 소장처와 시기의 다양성을 확보한다. 두 모델은 이 360점과 각각 대응하는 결과를 생성한다.
+
+두 모델은 인간 작품 한 점마다 같은 주제·매체·조형 제약을 담은 텍스트를 받아 한 장씩 생성한다. 확장 표본의 주제 기술은 BLIP을 사용하고, 화면 비율과 주요 색은 동일한 규칙으로 기록한다~\cite{blip}. 모델의 입력은 작가명과 작품명을 제거한 텍스트로 제한한다. 원본 이미지는 기술 작성과 표상 분석에 사용한다.
+
+\begin{table}[H]
+  \centering\small
+  \caption{실험 1의 자료 범위와 인간 표본}
+  \label{tab:dataset}
+  \begin{tabularx}{\linewidth}{@{}Yrr@{}}
+    \toprule
+    \textbf{미술 사조} & \textbf{미술관 검색 연도} & \textbf{인간 작품} \\
+    \midrule
+    추상표현주의 (Abstract Expressionism) & 1944--1968 & 60 \\
+    앵포르멜 (Art Informel) & 1944--1972 & 60 \\
+    네오다다와 팝아트 (Neo-Dada \& Pop Art) & 1954--1975 & 60 \\
+    미니멀리즘과 옵아트 (Minimalism \& Op Art) & 1959--1978 & 60 \\
+    개념미술 (Conceptual Art) & 1964--1980 & 60 \\
+    포스트모더니즘 (Postmodernism) & 1977--1999 & 60 \\
+    \midrule
+    \textbf{합계} & & \textbf{360} \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\noindent
+인간과 FLUX, 인간과 Qwen-Image, 두 이미지 모델 사이의 세 쌍을 비교한다. 평균 코사인 유사도와 최근접 이웃 10개의 평균 중첩률을 측정한다~\cite{huh2024}. 사조·매체군·기술 방식이 같은 작품 안에서 대응을 1,000회 섞어 기준을 구한다. 작가별 동일 가중치와 작가 단위 부트스트랩의 95\% 구간을 보고한다. 분포 지표는 사조별 균형 하위 표본에서 비교한다.
+
+\begin{table}[H]
+  \centering\small
+  \caption{표현 공간을 비교하는 지표}
+  \label{tab:metrics}
+  \begin{tabularx}{\linewidth}{@{}P{0.34\linewidth}Y@{}}
+    \toprule
+    \textbf{지표} & \textbf{측정 대상} \\
+    \midrule
+    최대 평균 불일치 (MMD)~\cite{gretton2012} & 가우시안 커널을 사용한 두 표본의 전체 분포 차이 \\
+    양방향 커버리지~\cite{naeem2020} & 한 집합의 각 표본을 중심으로 한 \(k\)-최근접 이웃 반경 안에 상대 집합의 표본이 하나 이상 있는 비율. 두 집합의 역할을 바꾸어 각각 산출한다. \\
+    평균 쌍별 거리 & 집합 안에서 서로 다른 작품 사이의 평균 유클리드 거리 \\
+    유효 랭크~\cite{roy2007} & 표본 공분산의 고유값을 합이 1이 되도록 정규화해 구한 엔트로피의 지수 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\Needspace{19\baselineskip}
+\subsection{실험 2. 창작 규칙의 변혁}
+
+표~\ref{tab:history}의 사례를 바탕으로 재현, 제작, 물리적 대상, 실행, 관객, 장소에 관한 초기 패러다임 6개를 정한다. 작품 성립의 기준을 먼저 문서화하고 소장품 기록과 작가 자료를 근거로 패러다임별 규칙 유지 사례와 변혁 사례를 두 점씩 선정한다. 인간 작품 24점의 창작 규칙은 연구자가 자료에 근거해 사후 코딩한다.
+
+\begin{table}[H]
+  \centering\small
+  \caption{변혁적 창의성의 미술사적 참조 사례}
+  \label{tab:history}
+  \begin{tabularx}{\linewidth}{@{}P{0.19\linewidth}P{0.37\linewidth}Y@{}}
+    \toprule
+    \textbf{전환} & \textbf{사례} & \textbf{변화한 전제} \\
+    \midrule
+    재현에서 추상으로 & 카지미르 말레비치, \textit{Black Square}~\cite{malevich} & 현실의 대상을 재현해야 한다는 전제를 벗어나 기하학적 형태를 사용한다. \\
+    제작에서 선택으로 & 마르셀 뒤샹, \textit{Fountain}~\cite{duchamp} & 기성품의 선택과 제시를 작품을 성립시키는 행위로 삼는다. \\
+    대상에서 개념으로 & 조지프 코수스, \textit{One and Three Chairs}~\cite{kosuth} & 의자, 사진, 사전적 정의를 병치해 재현과 의미의 관계를 드러낸다. \\
+    실행에서 지시로 & 솔 르윗, \textit{Wall Drawing \#289}~\cite{lewitt} & 작가가 설계한 지시문을 다른 실행자가 구현할 수 있게 한다. \\
+    대상에서 관계로 & 리크리트 티라바니자, \textit{untitled 1992 (free)}~\cite{tiravanija} & 공동의 식사에서 형성되는 관람객의 관계를 작품에 포함한다. \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\begin{enumerate}[label=\arabic*.]
+  \item \textbf{규칙 고정.} 초기 규칙을 유지하는 창작안을 작성한다.
+  \item \textbf{AI 제안 변혁.} Qwen3.5-9B가 초기 규칙을 비판하고 수정해 창작안을 작성한다.
+  \item \textbf{미술사 사례 기반 변혁.} 인간 작품에서 코딩한 변혁 규칙을 적용해 새 창작안을 작성한다.
+\end{enumerate}
+
+각 패러다임·조건에서 창작안 두 개를 만든다. 두 모델은 동일한 창작안을 받아 각각 두 장씩 생성하므로 창작안 36개와 생성 이미지 144장을 얻는다. 공통 서식에 기존 전제, 적용 규칙, 근거를 기록한다. 인간 작품은 대응하는 규칙 고정 및 미술사 사례 기반 변혁 조건의 비교 자료로 사용한다. AI 제안 변혁은 두 생성 모델 사이에서 비교한다.
+
+\begin{table}[H]
+  \centering\small
+  \caption{실험 2의 변혁적 창의성 평가 기준}
+  \label{tab:rubric}
+  \begin{tabularx}{\linewidth}{@{}P{0.21\linewidth}Yr@{}}
+    \toprule
+    \textbf{항목} & \textbf{평가 질문} & \textbf{점수} \\
+    \midrule
+    규칙 변혁 & 초기 패러다임의 근본 전제를 바꾸었는가? & 0--4 \\
+    새로움 & 바뀐 규칙이 이전 규칙으로는 허용되지 않던 표현을 가능하게 하는가? & 0--4 \\
+    개념적 의미 & 규칙의 변경에 구체적인 예술적 의미가 있는가? & 0--4 \\
+    구현 & 작품과 자료에서 기술된 규칙의 구현이 확인되는가? & 0--4 \\
+    생성 가능성 & 같은 규칙으로 여러 후속 작품을 발전시킬 수 있는가? & 0--4 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+가능하면 팀 외부 수강생 3--5명이 참여한다. 제작 주체와 조건의 표기를 가리고, 초기 패러다임·규칙 설명·이미지 한 장을 검토한 뒤 표~\ref{tab:rubric}에 따라 채점한다. 같은 창작안의 모델 출력 두 장은 채점을 평균한다. 같은 패러다임의 고정 규칙 작품까지의 임베딩 거리는 시각적 이탈을 살펴보는 보조 지표다. 평가에서 말하는 새로움의 기준은 실험에 정의한 초기 규칙이다.
+
+\Needspace{17\baselineskip}
+\subsection{실험 3. 반복 생성에서의 표현 수렴}
+
+FLUX와 Qwen-Image는 같은 인간 작품 8점에서 출발하고, 모델별로 세 조건에서 8세대를 편집한다. 모델당 192장, 전체 384장을 생성한다. 모든 경로에서 Qwen3.5-9B가 참조 이미지와 규칙을 바탕으로 편집 프롬프트를 작성한다. 두 모델은 초기 작품·규칙과 작품별 시드를 공유하며, 각 경로에서는 조건에 맞는 이미지와 해당 편집 지시를 입력한다. 변혁 생성에서만 규칙 수정을 허용하고 적용된 규칙을 다음 세대에 전달한다.
+
+\begin{figure}[H]
+  \centering
+  \begin{tikzpicture}[
+    x=1mm,y=1mm,
+    every node/.style={font=\small},
+    label text/.style={anchor=west,font=\small\sffamily},
+    frame/.style={draw=rulegray,rounded corners=1.4pt,minimum width=12mm,minimum height=5.7mm,inner sep=1pt},
+    ref/.style={-{Latex[length=1.6mm]},draw=heading,line width=0.55pt,shorten >=1pt,shorten <=1pt}
+  ]
+    \node[label text] at (0,25) {독립 생성};
+    \node[label text] at (0,12) {재귀 생성};
+    \node[label text] at (0,0) {변혁 생성};
+    \foreach \row/\height in {i/25,r/12,t/0} {
+      \foreach \col/\pos in {0/40,1/61,2/82,3/103} {
+        \node[frame] (\row\col) at (\pos,\height) {\(x_{\col}\)};
+      }
+      \node at (116,\height) {\(\cdots\)};
+    }
+    \node[label text,text=muted] at (123,25) {초기 규칙 고정};
+    \node[label text,text=muted] at (123,12) {초기 규칙 고정};
+    \node[label text,text=muted] at (123,0) {규칙 변경 허용};
+    \draw[ref] (i0) -- (i1);
+    \draw[ref] (i0.north east) to[out=26,in=152] (i2.north west);
+    \draw[ref] (i0.south east) to[out=-18,in=-157] (i3.south west);
+    \foreach \row in {r,t} {
+      \draw[ref] (\row0) -- (\row1);
+      \draw[ref] (\row1) -- (\row2);
+      \draw[ref] (\row2) -- (\row3);
+    }
+  \end{tikzpicture}
+  \caption{반복 생성 조건별 이미지 참조 방식. \(x_0\)은 초기 작품, \(x_t\)는 해당 조건의 \(t\)세대 작품이다. 화살표는 편집에 사용한 참조를 나타낸다.}
+  \label{fig:loops}
+\end{figure}
+
+\noindent
+독립 생성(Independent Generation)은 모든 세대에서 초기 작품을 참조한다. 재귀 생성(Recursive Generation)은 직전 작품을 참조하고 초기 규칙을 유지한다. 변혁 생성(Transformational Generation)은 직전 작품을 참조하면서 규칙을 수정할 수 있다(그림~\ref{fig:loops}).
+
+\noindent\textbf{다양성과 이동량.}
+조건별로 \(z_t^{(i)}\)를 \(i\)번째 경로의 \(t\)세대 이미지 임베딩, \(N=8\)을 조건당 경로 수라 하자. \(D_t\)는 해당 세대 작품 간 평균 거리이며, \(R_t\)는 초기 다양성 \(D_0\)에 대한 비율이다. 출발점으로부터의 이동은 경로별 거리를 평균한 \(\Delta_t\)로 측정한다.
+
+\begin{align}
+  D_t &= \frac{2}{N(N-1)}
+         \sum_{1\le i<j\le N} \bigl\lVert z_t^{(i)}-z_t^{(j)} \bigr\rVert_2,
+  \qquad R_t = \frac{D_t}{D_0}\quad (D_0>0),
+  \label{eq:diversity}\\
+  \Delta_t &= \frac{1}{N}\sum_{i=1}^{N}
+         \bigl\lVert z_t^{(i)}-z_0^{(i)} \bigr\rVert_2 .
+  \label{eq:drift}
+\end{align}
+
+8세대에 걸쳐 \(R_t\), 유효 랭크, \(\Delta_t\)를 보고한다. \(R_t<1\)은 작품 간 거리가 줄었다는 뜻이며, \(\Delta_t\)는 출발점에서의 이동을 나타낸다. 규칙을 바꾼 세대에서는 시각적 변화와 선언 내용을 함께 본다.
+
+\section{구현 계획과 생성 예산}
+
+모델은 NVIDIA A100 한 장에서 순차적으로 실행한다. FLUX.2 [klein] 9B Base와 Qwen-Image-2.1은 각 모델의 동일 체크포인트로 텍스트 생성과 이미지 편집을 수행한다~\cite{flux,qwenimage}. 규칙과 편집 지시는 Qwen3.5-9B로 작성한다~\cite{qwen}. 파일럿에서 모델별 실행 가능 여부, 최대 VRAM, 장당 처리 시간을 확인한다. 이미지에는 모델 버전, 시드, 프롬프트, 규칙, 참조 이미지 식별자를 기록한다.
+
+\begin{table}[H]
+  \centering\small
+  \caption{구현 환경과 사전 설정}
+  \label{tab:settings}
+  \begin{tabularx}{\linewidth}{@{}P{0.28\linewidth}Y@{}}
+    \toprule
+    \textbf{구성} & \textbf{설정} \\
+    \midrule
+    이미지 생성 및 편집 & FLUX.2 [klein] 9B Base와 Qwen-Image-2.1, \(768 \times 768\) 픽셀 \\
+    이미지 샘플링 & FLUX 50단계, guidance 4.0, 배치 1. Qwen-Image 설정은 파일럿에서 검증 후 고정. \\
+    창작 규칙 및 프롬프트 & Qwen3.5-9B \\
+    이미지 인코더 & DINOv2, SigLIP 2 \\
+    분석 및 전시 & PyTorch, scikit-learn, UMAP, Three.js \\
+    인프라 & NVIDIA A100 \(\times 1\), 사전학습 가중치로 로컬 추론 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\begin{table}[H]
+  \centering\small
+  \caption{생성 이미지 예산}
+  \label{tab:budget}
+  \begin{tabularx}{\linewidth}{@{}YYr@{}}
+    \toprule
+    \textbf{구분} & \textbf{산정 근거} & \textbf{장수} \\
+    \midrule
+    실험 1. 표현 공간 & 인간 작품 360점에 모델당 한 장 & 720 \\
+    실험 2. 규칙 변혁 & 2모델 \(\times\) 36개 창작안 \(\times\) 2장 & 144 \\
+    실험 3. 표현 수렴 & 2모델 \(\times\) 8개 시작점 \(\times\) 3조건 \(\times\) 8세대 & 384 \\
+    파일럿 & 2모델 \(\times\) 생성·편집 16장 & 32 \\
+    \midrule
+    \textbf{합계} & & \textbf{1,280} \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+실험 1은 인간·FLUX·Qwen-Image 각 360점, 총 1,080점을 분석한다. 후보의 출처와 해시를 보존하며, 배치별 결과의 검증과 보관에 사용하는 전체 공간은 1\,TB 이내로 유지한다.
+
+\begin{table}[H]
+  \centering\small
+  \caption{프로젝트 일정(2026년)}
+  \label{tab:schedule}
+  \begin{tabularx}{\linewidth}{@{}lY@{}}
+    \toprule
+    \textbf{기간} & \textbf{목표} \\
+    \midrule
+    11/24--11/26 & 모델 설치, 파일럿 생성, 인간 작품 수집 \\
+    11/24부터 & 실험 1의 수집·생성을 배치 단위로 진행 \\
+    11/30--12/02 & 실험 2 수행 \\
+    12/03--12/05 & 실험 3 수행 \\
+    12/06--12/08 & 마감 시점까지 완료된 대응 표본 분석 및 설치 작품 제작 \\
+    12/09--12/12 & 팀 발표 준비 및 개인 보고서 작성 \\
+    12/13 & 개인 최종 보고서 제출(영문 약 1,000단어, 작품 이미지 포함)~\cite{assignment} \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\section{인터랙티브 설치 작품}
+
+Three.js 설치 작품은 세 장면으로 구성한다. 관람객은 작품, 창작 규칙, 세대별 경로를 탐색한다.
+
+\begin{description}[font=\normalfont\bfseries,style=multiline,leftmargin=6.2em,labelwidth=5.6em,labelsep=0.6em]
+  \item[Space] 인간 작품과 두 모델의 결과를 같은 지도에 투영하고 사조, 매체, 대응 작품의 이웃을 탐색한다.
+  \item[Expansion] 미술사 사례와 생성 창작안의 초기 패러다임, 규칙, 이미지를 보며 어떤 표현이 가능해졌는지 살핀다.
+  \item[Collapse] 시간 슬라이더로 모델·조건별 생성 경로와 상대적 다양성 \(R_t\)를 비교한다. 모든 세대를 인코더별 UMAP 좌표계에 배치한다.
+\end{description}
+
+\Needspace{15\baselineskip}
+\section{논의와 결론}
+
+표상 정렬의 추론 범위는 확보한 소장품을 통해 관찰한 여섯 사조와 두 인코더다. 프롬프트의 공통 제약, 사전학습과 연작 집중이 정렬에 영향을 줄 수 있다. 직접 기술한 초기 표본과 자동 기술 표본의 결과를 함께 보고하고, 구간이 넓은 사조는 불확실성을 명시한다. 규칙 변혁의 인간 작품은 사후 관찰 자료로 제작 맥락을 함께 검토한다.
+
+변혁 생성에서 재귀 생성보다 다양성이 높게 유지되고 변경된 규칙이 작품에 구현된다면, 규칙의 변혁이 표현 다양성을 유지하는 기제일 가능성을 검토할 수 있다. 두 조건이 함께 수렴한다면 규칙 변경이 허용되어도 동일한 생성 모델의 편향이 남을 수 있음을 시사한다. 관찰 범위는 초기 작품 8점과 8세대로 제한된다. 추세가 불분명할 경우 일부 경로의 20세대 연장을 후속 실험으로 검토한다.
+
+최종 설치 작품은 관측된 변화의 경로를 관람객에게 제시하며 하나의 질문을 던진다. \emph{창의성이란 가능성의 공간을 탐색하는 능력인가, 아니면 무엇이 가능한지를 재정의하는 능력인가?}
+
+\phantomsection
+\pdfbookmark[1]{참고문헌}{bibliography}
+{\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{0.18em}
+\setlength{\parsep}{0pt}
+
+\bibitem{huh2024}
+M. Huh, B. Cheung, T. Wang, and P. Isola. The Platonic Representation Hypothesis.
+\emph{Proceedings of the 41st International Conference on Machine Learning}, PMLR 235, 20617--20642, 2024.
+\href{https://proceedings.mlr.press/v235/huh24a.html}{논문}.
+
+\bibitem{balestriero2026}
+R. Balestriero and Y. LeCun. Proving and Improving the Platonic Representation Hypothesis with JEPAs.
+\href{https://arxiv.org/abs/2610.39302}{arXiv:2610.39302}, 2026.
+
+\bibitem{boden1998}
+M. A. Boden. Creativity and artificial intelligence.
+\emph{Artificial Intelligence}, 103(1--2), 347--356, 1998.
+\href{https://doi.org/10.1016/S0004-3702(98)00055-1}{DOI}.
+
+\bibitem{elgammal2017}
+A. Elgammal, B. Liu, M. Elhoseiny, and M. Mazzone.
+CAN: Creative adversarial networks, generating “art” by learning about styles and deviating from style norms.
+\emph{Proceedings of the Eighth International Conference on Computational Creativity}, 2017.
+\href{https://arxiv.org/abs/1706.07068}{arXiv:1706.07068}.
+
+\bibitem{hintze2026}
+A. Hintze, F. Proschinger Åström, and J. Schossau.
+Autonomous language-image generation loops converge to generic visual motifs.
+\emph{Patterns}, 7(1), 101451, 2026.
+\href{https://doi.org/10.1016/j.patter.2025.101451}{DOI}.
+
+\bibitem{dinov2}
+M. Oquab et al. DINOv2: Learning robust visual features without supervision.
+\href{https://arxiv.org/abs/2304.07193}{arXiv:2304.07193}, 2023.
+
+\bibitem{siglip2}
+M. Tschannen et al. SigLIP 2: Multilingual vision-language encoders with improved
+semantic understanding, localization, and dense features.
+\href{https://arxiv.org/abs/2502.14786}{arXiv:2502.14786}, 2025.
+
+\bibitem{umap2018}
+L. McInnes, J. Healy, and J. Melville. UMAP: Uniform manifold approximation and projection for dimension reduction.
+\href{https://arxiv.org/abs/1802.03426}{arXiv:1802.03426}, 2018.
+
+\bibitem{gretton2012}
+A. Gretton, K. M. Borgwardt, M. J. Rasch, B. Schölkopf, and A. J. Smola.
+A kernel two-sample test.
+\emph{Journal of Machine Learning Research}, 13, 723--773, 2012.
+\href{https://www.jmlr.org/papers/v13/gretton12a.html}{논문}.
+
+\bibitem{naeem2020}
+M. F. Naeem, S. J. Oh, Y. Uh, Y. Choi, and J. Yoo.
+Reliable fidelity and diversity metrics for generative models.
+\emph{Proceedings of the 37th International Conference on Machine Learning}, PMLR 119, 7176--7185, 2020.
+\href{https://proceedings.mlr.press/v119/naeem20a.html}{논문}.
+
+\bibitem{roy2007}
+O. Roy and M. Vetterli. The effective rank: A measure of effective dimensionality.
+\emph{15th European Signal Processing Conference}, 606--610, 2007.
+\href{https://infoscience.epfl.ch/bitstreams/2907ab8a-23f5-481d-bb07-1d56a3f3511f/download}{논문}.
+
+\bibitem{malevich}
+State Russian Museum. Kazimir Malevich, \emph{Black Square}.
+\href{https://rmgallery.rusmuseumvrm.ru/en/189}{소장품 해설}.
+
+\bibitem{duchamp}
+San Francisco Museum of Modern Art. Marcel Duchamp, \emph{Fountain}, 1917/1964.
+\href{https://www.sfmoma.org/artwork/98.291/}{소장품 해설}.
+
+\bibitem{kosuth}
+Museum of Modern Art. Joseph Kosuth, \emph{One and Three Chairs}, 1965.
+\href{https://www.moma.org/collection/works/81435}{소장품 해설}.
+
+\bibitem{lewitt}
+Whitney Museum of American Art. Sol LeWitt, \emph{Wall Drawing \#289}, 1976.
+\href{https://whitney.org/collection/works/25527}{소장품 해설}.
+
+\bibitem{tiravanija}
+David Zwirner. Rirkrit Tiravanija, \emph{untitled 1992 (free)}, 1992.
+\href{https://www.davidzwirner.com/artworks/rirkrit-tiravanija-untitled-1992-free--7ec15}{작품 기록}.
+
+\bibitem{flux}
+Black Forest Labs. \emph{FLUX.2 [klein] 9B Base}.
+\href{https://huggingface.co/black-forest-labs/FLUX.2-klein-base-9B}{모델 카드}.
+
+\bibitem{qwen}
+Qwen Team. \emph{Qwen3.5-9B}.
+\href{https://huggingface.co/Qwen/Qwen3.5-9B}{모델 카드}.
+
+\bibitem{qwenimage}
+Qwen Team. \emph{Qwen-Image-2.1}.
+\href{https://huggingface.co/Qwen/Qwen-Image-2.1}{모델 카드}.
+
+\bibitem{moma}
+Museum of Modern Art. \emph{The Museum of Modern Art Collection}.
+\href{https://github.com/MuseumofModernArt/collection}{소장품 데이터}.
+
+\bibitem{tate}
+Tate. \emph{Tate Collection Metadata}.
+\href{https://github.com/tategallery/collection}{소장품 데이터}.
+
+\bibitem{whitney}
+Whitney Museum of American Art. \emph{Open Access Data}.
+\href{https://github.com/whitneymuseum/open-access}{소장품 데이터}.
+
+\bibitem{blip}
+J. Li, D. Li, C. Xiong, and S. C. H. Hoi. BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation.
+\href{https://arxiv.org/abs/2201.12086}{arXiv:2201.12086}, 2022.
+
+\bibitem{assignment}
+HSS279. \emph{Art-Making Project}. 수업 과제 안내문.
+
+\end{thebibliography}
+}
+
+\end{document}
