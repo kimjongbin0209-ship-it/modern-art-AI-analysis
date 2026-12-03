@@ -2,7 +2,7 @@
 
 > 같은 규칙으로 한 그림을 여덟 번 고치면 무엇이 남을까?
 
-[작품 슬라이더](https://modern-art-ai-analysis.pages.dev/) · [연구 질문](#연구-질문) · [실험 결과](#매니폴드-분석과-결과-해석) · [결과 보고서 PDF](output/pdf/the_geometry_of_creativity_results.pdf)
+[작품 슬라이더](https://modern-art-ai-analysis.pages.dev/) · [연구 질문](#연구-질문) · [실험 결과](#매니폴드-분석과-결과-해석)
 
 ## 프로젝트 동기
 
